@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795905063
+ItemStorageDB_LastUpdate = 1795905104
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23322,10 +23322,10 @@ ItemStorageDB = {
     },
     {
         name = "Ювелирная",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-28 16:23:44",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-11-29 00:31:44",
         money = 194111,
-        empty = 55,
+        empty = 54,
         location = "Оргриммар",
         items = {
             {
@@ -23406,7 +23406,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13097:0:0:0:0:0:0:0:10|h[Кольцо грозного лика]|h|r",
                 name = "Кольцо грозного лика",
-                count = 2,
+                count = 3,
             },
             {
                 link = "|cff0070dd|Hitem:1713:0:0:0:0:0:0:0:10|h[Крест Жизни]|h|r",
@@ -23770,7 +23770,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795872216,
+            last_update = 1795905097,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -23810,7 +23810,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13097:0:0:0:0:0:0:0:10|h[Кольцо грозного лика]|h|r",
                     name = "Кольцо грозного лика",
-                    count = 2,
+                    count = 3,
                 },
                 {
                     link = "|cff0070dd|Hitem:20826:0:0:0:0:0:1015:0:10|h[Тяжелое серебряное кольцо со знаком кита]|h|r",
@@ -24070,7 +24070,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795872218,
+            last_update = 1795905098,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
