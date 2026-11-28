@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795903680
+ItemStorageDB_LastUpdate = 1795903839
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -3803,9 +3803,9 @@ ItemStorageDB = {
     {
         name = "Дробящая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-22 23:04:13",
+        updated_at = "2026-11-29 00:10:39",
         money = 158410,
-        empty = 131,
+        empty = 133,
         location = "Оргриммар",
         items = {
             {
@@ -3852,11 +3852,6 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:31200:0:0:0:0:0:0:0:10|h[Щит своенравного пехотинца]|h|r",
                 name = "Щит своенравного пехотинца",
                 count = 2,
-            },
-            {
-                link = "|cff0070dd|Hitem:31204:0:0:0:0:0:0:0:10|h[Ружье-клинок]|h|r",
-                name = "Ружье-клинок",
-                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:31234:0:0:0:0:0:0:0:10|h[Хрустальный дренейский клинок]|h|r",
@@ -3941,7 +3936,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:37806:0:0:0:0:0:0:0:10|h[Аномальный посох Забры]|h|r",
                 name = "Аномальный посох Забры",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:37807:0:0:0:0:0:0:0:10|h[Заостренный мечелом Линдии]|h|r",
@@ -4015,7 +4010,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795381413,
+            last_update = 1795903831,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23197:0:0:0:0:0:0:0:10|h[Идол Луны]|h|r",
@@ -4061,11 +4056,6 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:31200:0:0:0:0:0:0:0:10|h[Щит своенравного пехотинца]|h|r",
                     name = "Щит своенравного пехотинца",
                     count = 2,
-                },
-                {
-                    link = "|cff0070dd|Hitem:31204:0:0:0:0:0:0:0:10|h[Ружье-клинок]|h|r",
-                    name = "Ружье-клинок",
-                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:31234:0:0:0:0:0:0:0:10|h[Хрустальный дренейский клинок]|h|r",
@@ -4225,13 +4215,8 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795381414,
+            last_update = 1795903834,
             items = {
-                {
-                    link = "|cff0070dd|Hitem:37806:0:0:0:0:0:0:0:10|h[Аномальный посох Забры]|h|r",
-                    name = "Аномальный посох Забры",
-                    count = 1,
-                },
             },
         },
     },
