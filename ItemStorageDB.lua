@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795900584
+ItemStorageDB_LastUpdate = 1795900682
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -16833,7 +16833,7 @@ ItemStorageDB = {
     {
         name = "Свитковый",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-26 18:31:05",
+        updated_at = "2026-11-28 23:18:02",
         money = 214291,
         empty = 193,
         location = "Оргриммар",
@@ -17055,7 +17055,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795710649,
+            last_update = 1795900605,
             items = {
                 {
                     link = "|cffffffff|Hitem:10308:0:0:0:0:0:0:0:10|h[Свиток интеллекта IV]|h|r",
@@ -17160,7 +17160,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795710657,
+            last_update = 1795900669,
             items = {
                 {
                     link = "|cff0070dd|Hitem:38871:0:0:0:0:0:0:0:10|h[Свиток чар для оружия - похищение жизни]|h|r",
