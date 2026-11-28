@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795905239
+ItemStorageDB_LastUpdate = 1795905273
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -5232,8 +5232,8 @@ ItemStorageDB = {
     },
     {
         name = "Извечка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-28 16:36:25",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-11-29 00:34:33",
         money = 899680,
         empty = 90,
         location = "Оргриммар",
@@ -5321,7 +5321,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:24478:0:0:0:0:0:0:0:10|h[Жемчужина джаггала]|h|r",
                 name = "Жемчужина джаггала",
-                count = 16,
+                count = 17,
             },
             {
                 link = "|cff1eff00|Hitem:24479:0:0:0:0:0:0:0:10|h[Сумрачная жемчужина]|h|r",
@@ -5545,7 +5545,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795872976,
+            last_update = 1795905266,
             items = {
                 {
                     link = "|cff0070dd|Hitem:17010:0:0:0:0:0:0:0:10|h[Огненное ядро]|h|r",
@@ -5810,7 +5810,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795872978,
+            last_update = 1795905268,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
@@ -5825,7 +5825,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:24478:0:0:0:0:0:0:0:10|h[Жемчужина джаггала]|h|r",
                     name = "Жемчужина джаггала",
-                    count = 16,
+                    count = 17,
                 },
                 {
                     link = "|cff1eff00|Hitem:24479:0:0:0:0:0:0:0:10|h[Сумрачная жемчужина]|h|r",
