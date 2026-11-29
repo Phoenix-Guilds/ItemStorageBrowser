@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795964055
+ItemStorageDB_LastUpdate = 1795964090
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9533,7 +9533,7 @@ ItemStorageDB = {
     {
         name = "Мензурочка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 13:26:20",
+        updated_at = "2026-11-29 16:54:50",
         money = 208636,
         empty = 53,
         location = "Оргриммар",
@@ -9571,7 +9571,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:13444:0:0:0:0:0:0:0:10|h[Огромный флакон с зельем маны]|h|r",
                 name = "Огромный флакон с зельем маны",
-                count = 97,
+                count = 103,
             },
             {
                 link = "|cffffffff|Hitem:13445:0:0:0:0:0:0:0:10|h[Наилучший эликсир защиты]|h|r",
@@ -9950,7 +9950,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795951554,
+            last_update = 1795964080,
             items = {
                 {
                     link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -10265,7 +10265,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795951574,
+            last_update = 1795964084,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
@@ -10285,7 +10285,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:13444:0:0:0:0:0:0:0:10|h[Огромный флакон с зельем маны]|h|r",
                     name = "Огромный флакон с зельем маны",
-                    count = 97,
+                    count = 103,
                 },
                 {
                     link = "|cffffffff|Hitem:13446:0:0:0:0:0:0:0:10|h[Огромный флакон с лечебным зельем]|h|r",
