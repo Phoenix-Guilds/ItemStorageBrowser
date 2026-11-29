@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795963331
+ItemStorageDB_LastUpdate = 1795963383
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20508,9 +20508,9 @@ ItemStorageDB = {
     {
         name = "Шмотный",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 16:37:50",
+        updated_at = "2026-11-29 16:43:03",
         money = 336703,
-        empty = 81,
+        empty = 82,
         location = "Оргриммар",
         items = {
             {
@@ -21129,11 +21129,6 @@ ItemStorageDB = {
                 count = 1,
             },
             {
-                link = "|cff0070dd|Hitem:37796:0:0:0:0:0:0:0:10|h[Накидка связи с землей]|h|r",
-                name = "Накидка связи с землей",
-                count = 1,
-            },
-            {
                 link = "|cff0070dd|Hitem:37797:0:0:0:0:0:0:0:10|h[Плащ сообразительности]|h|r",
                 name = "Плащ сообразительности",
                 count = 1,
@@ -21420,7 +21415,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795963061,
+            last_update = 1795963362,
             items = {
                 {
                     link = "|cff0070dd|Hitem:28494:0:0:0:0:0:-52:41:10|h[Наголенники ворона-стража с символом похода]|h|r",
@@ -21968,11 +21963,6 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cff0070dd|Hitem:37796:0:0:0:0:0:0:0:10|h[Накидка связи с землей]|h|r",
-                    name = "Накидка связи с землей",
-                    count = 1,
-                },
-                {
                     link = "|cff0070dd|Hitem:37797:0:0:0:0:0:0:0:10|h[Плащ сообразительности]|h|r",
                     name = "Плащ сообразительности",
                     count = 1,
@@ -22255,7 +22245,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795963064,
+            last_update = 1795963370,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31136:0:0:0:0:0:0:0:10|h[Кираса отражения клинков]|h|r",
