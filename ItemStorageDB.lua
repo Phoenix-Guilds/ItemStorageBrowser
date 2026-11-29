@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795963070
+ItemStorageDB_LastUpdate = 1795963144
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -14658,9 +14658,9 @@ ItemStorageDB = {
     {
         name = "Рец",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-28 20:52:34",
+        updated_at = "2026-11-29 16:39:04",
         money = 64134,
-        empty = 23,
+        empty = 22,
         location = "Оргриммар",
         items = {
             {
@@ -14676,6 +14676,11 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:11611:0:0:0:0:0:0:0:10|h[Чертеж: рассекатель из черного железа]|h|r",
                 name = "Чертеж: рассекатель из черного железа",
+                count = 1,
+            },
+            {
+                link = "|cff0070dd|Hitem:12703:0:0:0:0:0:0:0:10|h[Чертеж: рукавицы Бури]|h|r",
+                name = "Чертеж: рукавицы Бури",
                 count = 1,
             },
             {
@@ -16640,7 +16645,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795891948,
+            last_update = 1795963125,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10608:0:0:0:0:0:0:0:10|h[Схема: снайперский прицел]|h|r",
@@ -16650,6 +16655,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:11611:0:0:0:0:0:0:0:10|h[Чертеж: рассекатель из черного железа]|h|r",
                     name = "Чертеж: рассекатель из черного железа",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:12703:0:0:0:0:0:0:0:10|h[Чертеж: рукавицы Бури]|h|r",
+                    name = "Чертеж: рукавицы Бури",
                     count = 1,
                 },
                 {
