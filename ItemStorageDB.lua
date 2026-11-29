@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795951746
+ItemStorageDB_LastUpdate = 1795951787
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -14058,9 +14058,9 @@ ItemStorageDB = {
     {
         name = "Пыляшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-26 19:53:08",
+        updated_at = "2026-11-29 13:29:47",
         money = 2157478,
-        empty = 105,
+        empty = 106,
         location = "Оргриммар",
         items = {
             {
@@ -14241,7 +14241,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:22522:0:0:0:0:0:0:0:10|h[Превосходное волшебное масло]|h|r",
                 name = "Превосходное волшебное масло",
-                count = 3,
+                count = 2,
             },
             {
                 link = "|cffffffff|Hitem:25843:0:0:0:0:0:0:0:10|h[Жезл из оскверненного железа]|h|r",
@@ -14280,7 +14280,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795715580,
+            last_update = 1795951763,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10978:0:0:0:0:0:0:0:10|h[Малый мерцающий осколок]|h|r",
@@ -14445,7 +14445,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:22522:0:0:0:0:0:0:0:10|h[Превосходное волшебное масло]|h|r",
                     name = "Превосходное волшебное масло",
-                    count = 3,
+                    count = 2,
                 },
                 {
                     link = "|cffffffff|Hitem:34054:0:0:0:0:0:0:0:10|h[Абсолютная пыль]|h|r",
@@ -14460,7 +14460,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795715583,
+            last_update = 1795951772,
             items = {
                 {
                     link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
