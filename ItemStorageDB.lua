@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795971304
+ItemStorageDB_LastUpdate = 1795975456
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22318,9 +22318,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 00:31:03",
+        updated_at = "2026-11-29 20:04:16",
         money = 203936,
-        empty = 56,
+        empty = 58,
         location = "Оргриммар",
         items = {
             {
@@ -22801,7 +22801,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:3844:0:0:0:0:0:0:0:10|h[Зеленый железный хауберк]|h|r",
                 name = "Зеленый железный хауберк",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:43515:0:0:0:0:0:0:0:10|h[Мистический том]|h|r",
@@ -22861,7 +22861,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:9435:0:0:0:0:0:0:0:10|h[Решетчатые костяные рукавицы]|h|r",
                 name = "Решетчатые костяные рукавицы",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:14589:0:0:0:0:0:0:0:10|h[Ботинки Соколиного Глаза]|h|r",
@@ -22940,7 +22940,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795905056,
+            last_update = 1795975396,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12978:0:0:0:0:0:0:0:10|h[Пояс вестника шторма]|h|r",
@@ -23455,7 +23455,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795905059,
+            last_update = 1795975450,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -23553,11 +23553,6 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cff0070dd|Hitem:3844:0:0:0:0:0:0:0:10|h[Зеленый железный хауберк]|h|r",
-                    name = "Зеленый железный хауберк",
-                    count = 1,
-                },
-                {
                     link = "|cff0070dd|Hitem:43515:0:0:0:0:0:0:0:10|h[Мистический том]|h|r",
                     name = "Мистический том",
                     count = 2,
@@ -23580,11 +23575,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:9405:0:0:0:0:0:0:0:10|h[Ремень силы голема]|h|r",
                     name = "Ремень силы голема",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:9435:0:0:0:0:0:0:0:10|h[Решетчатые костяные рукавицы]|h|r",
-                    name = "Решетчатые костяные рукавицы",
                     count = 1,
                 },
                 {
