@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795951630
+ItemStorageDB_LastUpdate = 1795951746
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -8253,7 +8253,7 @@ ItemStorageDB = {
     {
         name = "Колбасная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-28 23:13:57",
+        updated_at = "2026-11-29 13:29:06",
         money = 0,
         empty = 177,
         location = "Оргриммар",
@@ -8386,7 +8386,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:5479:0:0:0:0:0:0:0:10|h[Хрустящий хвост ящерицы]|h|r",
                 name = "Хрустящий хвост ящерицы",
-                count = 115,
+                count = 105,
             },
             {
                 link = "|cffffffff|Hitem:5525:0:0:0:0:0:0:0:10|h[Отварные мидии]|h|r",
@@ -8415,7 +8415,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795900377,
+            last_update = 1795951703,
             items = {
                 {
                     link = "|cffffffff|Hitem:12210:0:0:0:0:0:0:0:10|h[Жареный ящер]|h|r",
@@ -8515,7 +8515,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:34763:0:0:0:0:0:0:0:10|h[Копченый лосось]|h|r",
                     name = "Копченый лосось",
-                    count = 36,
+                    count = 16,
                 },
                 {
                     link = "|cffffffff|Hitem:35563:0:0:0:0:0:0:0:10|h[Кебаб из медвежатины на углях]|h|r",
@@ -8575,12 +8575,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795900378,
+            last_update = 1795951714,
             items = {
                 {
-                    link = "|cffffffff|Hitem:5479:0:0:0:0:0:0:0:10|h[Хрустящий хвост ящерицы]|h|r",
-                    name = "Хрустящий хвост ящерицы",
-                    count = 10,
+                    link = "|cffffffff|Hitem:34763:0:0:0:0:0:0:0:10|h[Копченый лосось]|h|r",
+                    name = "Копченый лосось",
+                    count = 20,
                 },
             },
         },
