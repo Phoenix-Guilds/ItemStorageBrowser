@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795951259
+ItemStorageDB_LastUpdate = 1795951277
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -19738,7 +19738,7 @@ ItemStorageDB = {
     {
         name = "Травяная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-28 23:06:05",
+        updated_at = "2026-11-29 13:21:17",
         money = 475064,
         empty = 112,
         location = "Оргриммар",
@@ -19781,7 +19781,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:13464:0:0:0:0:0:0:0:10|h[Золотой сансам]|h|r",
                 name = "Золотой сансам",
-                count = 188,
+                count = 192,
             },
             {
                 link = "|cffffffff|Hitem:13466:0:0:0:0:0:0:0:10|h[Чумоцвет]|h|r",
@@ -20000,7 +20000,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795899952,
+            last_update = 1795951265,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -20025,7 +20025,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:13464:0:0:0:0:0:0:0:10|h[Золотой сансам]|h|r",
                     name = "Золотой сансам",
-                    count = 188,
+                    count = 192,
                 },
                 {
                     link = "|cffffffff|Hitem:13466:0:0:0:0:0:0:0:10|h[Чумоцвет]|h|r",
@@ -20210,7 +20210,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795899960,
+            last_update = 1795951272,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
