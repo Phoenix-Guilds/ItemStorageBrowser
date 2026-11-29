@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795984103
+ItemStorageDB_LastUpdate = 1795984352
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -16183,9 +16183,9 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-28 23:11:13",
+        updated_at = "2026-11-29 22:32:32",
         money = 58852,
-        empty = 92,
+        empty = 93,
         location = "Оргриммар",
         items = {
             {
@@ -16466,11 +16466,6 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:2977:1892:0:0:0:0:0:0:10|h[Броня ветерана]|h|r",
                 name = "Броня ветерана",
-                count = 1,
-            },
-            {
-                link = "|cff1eff00|Hitem:2989:1892:0:0:0:0:0:0:10|h[Вороненый мундир]|h|r",
-                name = "Вороненый мундир",
                 count = 1,
             },
             {
@@ -16930,7 +16925,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795899950,
+            last_update = 1795984299,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10047:0:0:0:0:0:0:0:10|h[Простой килт]|h|r",
@@ -17140,11 +17135,6 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:2977:1892:0:0:0:0:0:0:10|h[Броня ветерана]|h|r",
                     name = "Броня ветерана",
-                    count = 1,
-                },
-                {
-                    link = "|cff1eff00|Hitem:2989:1892:0:0:0:0:0:0:10|h[Вороненый мундир]|h|r",
-                    name = "Вороненый мундир",
                     count = 1,
                 },
                 {
@@ -17395,7 +17385,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795899998,
+            last_update = 1795984345,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
