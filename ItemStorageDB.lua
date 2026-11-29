@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795951344
+ItemStorageDB_LastUpdate = 1795951580
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9388,7 +9388,7 @@ ItemStorageDB = {
     {
         name = "Мензурочка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 13:21:47",
+        updated_at = "2026-11-29 13:26:20",
         money = 208636,
         empty = 53,
         location = "Оргриммар",
@@ -9641,7 +9641,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:40070:0:0:0:0:0:0:0:10|h[Эликсир силы заклинаний]|h|r",
                 name = "Эликсир силы заклинаний",
-                count = 132,
+                count = 118,
             },
             {
                 link = "|cffffffff|Hitem:40073:0:0:0:0:0:0:0:10|h[Мощный эликсир силы]|h|r",
@@ -9711,7 +9711,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:44332:0:0:0:0:0:0:0:10|h[Мощный эликсир разума]|h|r",
                 name = "Мощный эликсир разума",
-                count = 7,
+                count = 2,
             },
             {
                 link = "|cffffffff|Hitem:44939:0:0:0:0:0:0:0:10|h[Малый настой сопротивления]|h|r",
@@ -9805,7 +9805,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795951300,
+            last_update = 1795951554,
             items = {
                 {
                     link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -9970,7 +9970,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:40070:0:0:0:0:0:0:0:10|h[Эликсир силы заклинаний]|h|r",
                     name = "Эликсир силы заклинаний",
-                    count = 132,
+                    count = 118,
                 },
                 {
                     link = "|cffffffff|Hitem:40073:0:0:0:0:0:0:0:10|h[Мощный эликсир силы]|h|r",
@@ -10040,7 +10040,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:44332:0:0:0:0:0:0:0:10|h[Мощный эликсир разума]|h|r",
                     name = "Мощный эликсир разума",
-                    count = 7,
+                    count = 2,
                 },
                 {
                     link = "|cffffffff|Hitem:44939:0:0:0:0:0:0:0:10|h[Малый настой сопротивления]|h|r",
@@ -10120,7 +10120,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795951302,
+            last_update = 1795951574,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
