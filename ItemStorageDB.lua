@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795975724
+ItemStorageDB_LastUpdate = 1795975851
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -14273,7 +14273,7 @@ ItemStorageDB = {
     {
         name = "Пыляшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 13:29:47",
+        updated_at = "2026-11-29 20:10:51",
         money = 2157478,
         empty = 106,
         location = "Оргриммар",
@@ -14366,7 +14366,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:11175:0:0:0:0:0:0:0:10|h[Великая субстанция Пустоты]|h|r",
                 name = "Великая субстанция Пустоты",
-                count = 17,
+                count = 7,
             },
             {
                 link = "|cff1eff00|Hitem:16202:0:0:0:0:0:0:0:10|h[Простая вечная субстанция]|h|r",
@@ -14495,7 +14495,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795951763,
+            last_update = 1795975836,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10978:0:0:0:0:0:0:0:10|h[Малый мерцающий осколок]|h|r",
@@ -14585,7 +14585,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:11175:0:0:0:0:0:0:0:10|h[Великая субстанция Пустоты]|h|r",
                     name = "Великая субстанция Пустоты",
-                    count = 17,
+                    count = 7,
                 },
                 {
                     link = "|cff1eff00|Hitem:16202:0:0:0:0:0:0:0:10|h[Простая вечная субстанция]|h|r",
@@ -14675,7 +14675,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795951772,
+            last_update = 1795975845,
             items = {
                 {
                     link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
