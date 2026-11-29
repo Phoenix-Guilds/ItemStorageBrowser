@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795965085
+ItemStorageDB_LastUpdate = 1795965412
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -3803,7 +3803,7 @@ ItemStorageDB = {
     {
         name = "Дробящая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 00:10:39",
+        updated_at = "2026-11-29 17:16:52",
         money = 158410,
         empty = 133,
         location = "Оргриммар",
@@ -4010,7 +4010,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795903831,
+            last_update = 1795965163,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23197:0:0:0:0:0:0:0:10|h[Идол Луны]|h|r",
@@ -4165,7 +4165,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:37811:0:0:0:0:0:0:0:10|h[Увещеватель капитана Карвера]|h|r",
                     name = "Увещеватель капитана Карвера",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:37812:0:0:0:0:0:0:0:10|h[Сокрушитель из окаменелого железного дерева]|h|r",
@@ -4215,8 +4215,13 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795903834,
+            last_update = 1795965167,
             items = {
+                {
+                    link = "|cff0070dd|Hitem:37811:0:0:0:0:0:0:0:10|h[Увещеватель капитана Карвера]|h|r",
+                    name = "Увещеватель капитана Карвера",
+                    count = 1,
+                },
             },
         },
     },
