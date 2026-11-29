@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795984352
+ItemStorageDB_LastUpdate = 1795984696
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20463,9 +20463,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 20:04:16",
+        updated_at = "2026-11-29 22:38:16",
         money = 203936,
-        empty = 58,
+        empty = 59,
         location = "Оргриммар",
         items = {
             {
@@ -20486,7 +20486,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:12982:0:0:0:0:0:0:0:10|h[Окованные серебром прочные ботинки]|h|r",
                 name = "Окованные серебром прочные ботинки",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:12987:0:0:0:0:0:0:0:10|h[Темнотканые брюки]|h|r",
@@ -21085,7 +21085,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795975396,
+            last_update = 1795984369,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12978:0:0:0:0:0:0:0:10|h[Пояс вестника шторма]|h|r",
@@ -21600,7 +21600,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795975450,
+            last_update = 1795984378,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -21610,11 +21610,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:12978:0:0:0:0:0:0:0:10|h[Пояс вестника шторма]|h|r",
                     name = "Пояс вестника шторма",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:12982:0:0:0:0:0:0:0:10|h[Окованные серебром прочные ботинки]|h|r",
-                    name = "Окованные серебром прочные ботинки",
                     count = 1,
                 },
                 {
