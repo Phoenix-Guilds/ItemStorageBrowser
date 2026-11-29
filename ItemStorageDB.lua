@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795951580
+ItemStorageDB_LastUpdate = 1795951630
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17133,9 +17133,9 @@ ItemStorageDB = {
     {
         name = "Свитковый",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-28 23:18:02",
+        updated_at = "2026-11-29 13:27:10",
         money = 214291,
-        empty = 193,
+        empty = 194,
         location = "Оргриммар",
         items = {
             {
@@ -17212,11 +17212,6 @@ ItemStorageDB = {
                 link = "|cffffffff|Hitem:33462:0:0:0:0:0:0:0:10|h[Свиток силы VI]|h|r",
                 name = "Свиток силы VI",
                 count = 34,
-            },
-            {
-                link = "|cffffffff|Hitem:37091:0:0:0:0:0:0:0:10|h[Свиток интеллекта VII]|h|r",
-                name = "Свиток интеллекта VII",
-                count = 9,
             },
             {
                 link = "|cffffffff|Hitem:38682:0:0:0:0:0:0:0:10|h[Материал для свитка брони]|h|r",
@@ -17355,7 +17350,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795900605,
+            last_update = 1795951603,
             items = {
                 {
                     link = "|cffffffff|Hitem:10308:0:0:0:0:0:0:0:10|h[Свиток интеллекта IV]|h|r",
@@ -17418,11 +17413,6 @@ ItemStorageDB = {
                     count = 34,
                 },
                 {
-                    link = "|cffffffff|Hitem:37091:0:0:0:0:0:0:0:10|h[Свиток интеллекта VII]|h|r",
-                    name = "Свиток интеллекта VII",
-                    count = 9,
-                },
-                {
                     link = "|cffffffff|Hitem:43463:0:0:0:0:0:0:0:10|h[Свиток ловкости VII]|h|r",
                     name = "Свиток ловкости VII",
                     count = 38,
@@ -17460,7 +17450,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795900669,
+            last_update = 1795951610,
             items = {
                 {
                     link = "|cff0070dd|Hitem:38871:0:0:0:0:0:0:0:10|h[Свиток чар для оружия - похищение жизни]|h|r",
