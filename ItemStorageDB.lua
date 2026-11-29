@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795906022
+ItemStorageDB_LastUpdate = 1795943364
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10497,10 +10497,10 @@ ItemStorageDB = {
     },
     {
         name = "Мясушко",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-27 10:59:45",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-11-29 11:09:24",
         money = 213874,
-        empty = 39,
+        empty = 41,
         location = "Оргриммар",
         items = {
             {
@@ -10786,7 +10786,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:5503:0:0:0:0:0:0:0:10|h[Мясо моллюска]|h|r",
                 name = "Мясо моллюска",
-                count = 199,
+                count = 100,
             },
             {
                 link = "|cffffffff|Hitem:5504:0:0:0:0:0:0:0:10|h[Пикантное мясо моллюска]|h|r",
@@ -10815,7 +10815,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795766352,
+            last_update = 1795941530,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11080,7 +11080,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:5503:0:0:0:0:0:0:0:10|h[Мясо моллюска]|h|r",
                     name = "Мясо моллюска",
-                    count = 150,
+                    count = 100,
                 },
                 {
                     link = "|cffffffff|Hitem:6889:0:0:0:0:0:0:0:10|h[Небольшое яйцо]|h|r",
@@ -11105,7 +11105,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795766361,
+            last_update = 1795941563,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
@@ -11196,11 +11196,6 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:43013:0:0:0:0:0:0:0:10|h[Охлажденное мясо]|h|r",
                     name = "Охлажденное мясо",
                     count = 1685,
-                },
-                {
-                    link = "|cffffffff|Hitem:5503:0:0:0:0:0:0:0:10|h[Мясо моллюска]|h|r",
-                    name = "Мясо моллюска",
-                    count = 49,
                 },
                 {
                     link = "|cffffffff|Hitem:5504:0:0:0:0:0:0:0:10|h[Пикантное мясо моллюска]|h|r",
