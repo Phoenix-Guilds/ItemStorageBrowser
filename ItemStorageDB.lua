@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795963951
+ItemStorageDB_LastUpdate = 1795964010
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -8403,9 +8403,9 @@ ItemStorageDB = {
     {
         name = "Колбасная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 13:29:06",
+        updated_at = "2026-11-29 16:53:30",
         money = 0,
-        empty = 177,
+        empty = 178,
         location = "Оргриммар",
         items = {
             {
@@ -8441,7 +8441,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:22788:0:0:0:0:0:0:0:10|h[Огненный зев]|h|r",
                 name = "Огненный зев",
-                count = 11,
+                count = 13,
             },
             {
                 link = "|cffffffff|Hitem:27651:0:0:0:0:0:0:0:10|h[Закуска из канюка]|h|r",
@@ -8506,7 +8506,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:34763:0:0:0:0:0:0:0:10|h[Копченый лосось]|h|r",
                 name = "Копченый лосось",
-                count = 36,
+                count = 16,
             },
             {
                 link = "|cffffffff|Hitem:35563:0:0:0:0:0:0:0:10|h[Кебаб из медвежатины на углях]|h|r",
@@ -8565,7 +8565,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795951703,
+            last_update = 1795964004,
             items = {
                 {
                     link = "|cffffffff|Hitem:12210:0:0:0:0:0:0:0:10|h[Жареный ящер]|h|r",
@@ -8600,7 +8600,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:22788:0:0:0:0:0:0:0:10|h[Огненный зев]|h|r",
                     name = "Огненный зев",
-                    count = 11,
+                    count = 13,
                 },
                 {
                     link = "|cffffffff|Hitem:27651:0:0:0:0:0:0:0:10|h[Закуска из канюка]|h|r",
@@ -8725,13 +8725,8 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795951714,
+            last_update = 1795964005,
             items = {
-                {
-                    link = "|cffffffff|Hitem:34763:0:0:0:0:0:0:0:10|h[Копченый лосось]|h|r",
-                    name = "Копченый лосось",
-                    count = 20,
-                },
             },
         },
     },
