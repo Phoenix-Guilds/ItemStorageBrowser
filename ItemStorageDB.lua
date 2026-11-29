@@ -1,9 +1,9 @@
-ItemStorageDB_LastUpdate = 1795963383
+ItemStorageDB_LastUpdate = 1795963467
 ItemStorageDB = {
     {
         name = "Бумажная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 14:35:44",
+        updated_at = "2026-11-29 16:44:27",
         money = 339404,
         empty = 90,
         location = "Оргриммар",
@@ -411,7 +411,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:42469:0:0:0:0:0:0:0:10|h[Символ вытягивания жизни]|h|r",
                 name = "Символ вытягивания жизни",
-                count = 4,
+                count = 3,
             },
             {
                 link = "|cffffffff|Hitem:42472:0:0:0:0:0:0:0:10|h[Символ нестабильного колдовства]|h|r",
@@ -1246,7 +1246,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:49084:0:0:0:0:0:0:0:10|h[Символ властности]|h|r",
                 name = "Символ властности",
-                count = 5,
+                count = 4,
             },
             {
                 link = "|cffffffff|Hitem:50045:0:0:0:0:0:0:0:10|h[Символ извечной воды]|h|r",
@@ -1265,7 +1265,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795955727,
+            last_update = 1795963416,
             items = {
                 {
                     link = "|cff1eff00|Hitem:45912:0:0:0:0:0:0:0:10|h[Книга познания символов]|h|r",
@@ -1670,7 +1670,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:42469:0:0:0:0:0:0:0:10|h[Символ вытягивания жизни]|h|r",
                     name = "Символ вытягивания жизни",
-                    count = 4,
+                    count = 3,
                 },
                 {
                     link = "|cffffffff|Hitem:42472:0:0:0:0:0:0:0:10|h[Символ нестабильного колдовства]|h|r",
@@ -2500,7 +2500,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:49084:0:0:0:0:0:0:0:10|h[Символ властности]|h|r",
                     name = "Символ властности",
-                    count = 5,
+                    count = 4,
                 },
                 {
                     link = "|cffffffff|Hitem:50045:0:0:0:0:0:0:0:10|h[Символ извечной воды]|h|r",
@@ -2520,7 +2520,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795955736,
+            last_update = 1795963430,
             items = {
                 {
                     link = "|cffffffff|Hitem:41536:0:0:0:0:0:0:0:10|h[Символ молнии]|h|r",
