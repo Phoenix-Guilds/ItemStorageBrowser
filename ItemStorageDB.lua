@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795965867
+ItemStorageDB_LastUpdate = 1795971304
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23643,9 +23643,9 @@ ItemStorageDB = {
     {
         name = "Ювелирная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 00:31:44",
+        updated_at = "2026-11-29 18:55:04",
         money = 194111,
-        empty = 54,
+        empty = 56,
         location = "Оргриммар",
         items = {
             {
@@ -23841,7 +23841,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:5266:0:0:0:0:0:0:0:10|h[Око Адегуса]|h|r",
                 name = "Око Адегуса",
-                count = 5,
+                count = 4,
             },
             {
                 link = "|cff0070dd|Hitem:7734:0:0:0:0:0:0:0:10|h[Сумка Шести Демонов]|h|r",
@@ -24086,11 +24086,11 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:942:0:0:0:0:0:0:0:10|h[Кольцо заморозки]|h|r",
                 name = "Кольцо заморозки",
-                count = 4,
+                count = 3,
             },
         },
         bank = {
-            last_update = 1795905097,
+            last_update = 1795971272,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -24225,7 +24225,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:5266:0:0:0:0:0:0:0:10|h[Око Адегуса]|h|r",
                     name = "Око Адегуса",
-                    count = 5,
+                    count = 4,
                 },
                 {
                     link = "|cff1eff00|Hitem:11984:0:0:0:0:0:847:0:10|h[Кобальтовое кольцо со знаком орла]|h|r",
@@ -24385,12 +24385,12 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:942:0:0:0:0:0:0:0:10|h[Кольцо заморозки]|h|r",
                     name = "Кольцо заморозки",
-                    count = 3,
+                    count = 2,
                 },
             },
         },
         bags = {
-            last_update = 1795905098,
+            last_update = 1795971281,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
