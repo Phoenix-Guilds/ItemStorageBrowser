@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795975456
+ItemStorageDB_LastUpdate = 1795975501
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2567,10 +2567,10 @@ ItemStorageDB = {
     },
     {
         name = "Дробяшка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-28 16:22:18",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-11-29 20:05:01",
         money = 92710,
-        empty = 59,
+        empty = 60,
         location = "Оргриммар",
         items = {
             {
@@ -3036,7 +3036,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:9718:0:0:0:0:0:0:0:10|h[Перекованный клинок Героев]|h|r",
                 name = "Перекованный клинок Героев",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:15233:0:0:0:0:0:508:0:10|h[Топор свирепости со знаком волка]|h|r",
@@ -3160,7 +3160,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795872130,
+            last_update = 1795975484,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3660,7 +3660,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795872132,
+            last_update = 1795975495,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3755,7 +3755,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:9718:0:0:0:0:0:0:0:10|h[Перекованный клинок Героев]|h|r",
                     name = "Перекованный клинок Героев",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:15233:0:0:0:0:0:508:0:10|h[Топор свирепости со знаком волка]|h|r",
