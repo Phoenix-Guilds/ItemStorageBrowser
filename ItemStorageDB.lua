@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795982776
+ItemStorageDB_LastUpdate = 1795984103
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17683,9 +17683,9 @@ ItemStorageDB = {
     {
         name = "Сумчатая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 13:20:16",
+        updated_at = "2026-11-29 22:28:23",
         money = 45,
-        empty = 63,
+        empty = 67,
         location = "Оргриммар",
         items = {
             {
@@ -17706,7 +17706,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:21841:0:0:0:0:0:0:0:10|h[Сумка из ткани Пустоты]|h|r",
                 name = "Сумка из ткани Пустоты",
-                count = 76,
+                count = 72,
             },
             {
                 link = "|cff1eff00|Hitem:30745:0:0:0:0:0:0:0:10|h[Тяжелый ящик с инструментами]|h|r",
@@ -17815,12 +17815,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795951199,
+            last_update = 1795984043,
             items = {
                 {
                     link = "|cff1eff00|Hitem:21841:0:0:0:0:0:0:0:10|h[Сумка из ткани Пустоты]|h|r",
                     name = "Сумка из ткани Пустоты",
-                    count = 48,
+                    count = 44,
                 },
                 {
                     link = "|cff1eff00|Hitem:41599:0:0:0:0:0:0:0:10|h[Сумка из ледяной ткани]|h|r",
