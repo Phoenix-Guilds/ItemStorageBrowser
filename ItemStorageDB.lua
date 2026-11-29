@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1795951307
+ItemStorageDB_LastUpdate = 1795951344
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -8847,10 +8847,10 @@ ItemStorageDB = {
     },
     {
         name = "Ларец",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-23 19:53:41",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-11-29 13:22:24",
         money = 3254,
-        empty = 102,
+        empty = 101,
         location = "Оргриммар",
         items = {
             {
@@ -8906,7 +8906,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:5760:0:0:0:0:0:0:0:10|h[Этерниевый сейф]|h|r",
                 name = "Этерниевый сейф",
-                count = 3,
+                count = 4,
             },
             {
                 link = "|cffffffff|Hitem:16883:0:0:0:0:0:0:0:10|h[Подержанный ларь]|h|r",
@@ -8930,7 +8930,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795452813,
+            last_update = 1795951337,
             items = {
                 {
                     link = "|cff1eff00|Hitem:31952:0:0:0:0:0:0:0:10|h[Кориевый сейф]|h|r",
@@ -8985,7 +8985,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:5760:0:0:0:0:0:0:0:10|h[Этерниевый сейф]|h|r",
                     name = "Этерниевый сейф",
-                    count = 3,
+                    count = 4,
                 },
                 {
                     link = "|cffffffff|Hitem:16883:0:0:0:0:0:0:0:10|h[Подержанный ларь]|h|r",
@@ -9010,7 +9010,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795452814,
+            last_update = 1795951338,
             items = {
             },
         },
