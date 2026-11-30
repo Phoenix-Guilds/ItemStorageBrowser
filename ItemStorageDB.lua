@@ -1,11 +1,11 @@
-ItemStorageDB_LastUpdate = 1796046650
+ItemStorageDB_LastUpdate = 1796046826
 ItemStorageDB = {
     {
         name = "Бумажная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-30 15:50:50",
+        updated_at = "2026-11-30 15:53:46",
         money = 339404,
-        empty = 90,
+        empty = 89,
         location = "Оргриммар",
         items = {
             {
@@ -757,6 +757,11 @@ ItemStorageDB = {
                 link = "|cffffffff|Hitem:43350:0:0:0:0:0:0:0:10|h[Символ лечения питомца]|h|r",
                 name = "Символ лечения питомца",
                 count = 6,
+            },
+            {
+                link = "|cffffffff|Hitem:43351:0:0:0:0:0:0:0:10|h[Символ ложной смерти]|h|r",
+                name = "Символ ложной смерти",
+                count = 10,
             },
             {
                 link = "|cffffffff|Hitem:43359:0:0:0:0:0:0:0:10|h[Символ морозного доспеха]|h|r",
@@ -2520,7 +2525,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796046643,
+            last_update = 1796046807,
             items = {
                 {
                     link = "|cffffffff|Hitem:41536:0:0:0:0:0:0:0:10|h[Символ молнии]|h|r",
@@ -2551,6 +2556,11 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:42960:0:0:0:0:0:0:0:10|h[Символ ускользания]|h|r",
                     name = "Символ ускользания",
                     count = 1,
+                },
+                {
+                    link = "|cffffffff|Hitem:43351:0:0:0:0:0:0:0:10|h[Символ ложной смерти]|h|r",
+                    name = "Символ ложной смерти",
+                    count = 10,
                 },
                 {
                     link = "|cffffffff|Hitem:43418:0:0:0:0:0:0:0:10|h[Символ удара героя]|h|r",
