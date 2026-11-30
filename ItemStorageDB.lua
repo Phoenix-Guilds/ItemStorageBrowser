@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796060235
+ItemStorageDB_LastUpdate = 1796060296
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22282,10 +22282,10 @@ ItemStorageDB = {
     },
     {
         name = "Шмоточка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-30 09:19:04",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-11-30 19:38:16",
         money = 203936,
-        empty = 59,
+        empty = 60,
         location = "Оргриммар",
         items = {
             {
@@ -22704,11 +22704,6 @@ ItemStorageDB = {
                 count = 2,
             },
             {
-                link = "|cff0070dd|Hitem:1718:0:0:0:0:0:0:0:10|h[Штаны из шкуры василиска]|h|r",
-                name = "Штаны из шкуры василиска",
-                count = 1,
-            },
-            {
                 link = "|cff0070dd|Hitem:18742:0:0:0:0:0:0:0:10|h[Наплечный щиток стратхольмского ополчения]|h|r",
                 name = "Наплечный щиток стратхольмского ополчения",
                 count = 1,
@@ -22910,7 +22905,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796019462,
+            last_update = 1796060272,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12978:0:0:0:0:0:0:0:10|h[Пояс вестника шторма]|h|r",
@@ -23298,11 +23293,6 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
-                    link = "|cff0070dd|Hitem:1718:0:0:0:0:0:0:0:10|h[Штаны из шкуры василиска]|h|r",
-                    name = "Штаны из шкуры василиска",
-                    count = 1,
-                },
-                {
                     link = "|cff0070dd|Hitem:18742:0:0:0:0:0:0:0:10|h[Наплечный щиток стратхольмского ополчения]|h|r",
                     name = "Наплечный щиток стратхольмского ополчения",
                     count = 1,
@@ -23425,7 +23415,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796019475,
+            last_update = 1796060282,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
