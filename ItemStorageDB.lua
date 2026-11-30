@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796049318
+ItemStorageDB_LastUpdate = 1796049406
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -5558,16 +5558,11 @@ ItemStorageDB = {
     {
         name = "Извечка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 23:23:13",
+        updated_at = "2026-11-30 16:36:46",
         money = 899680,
-        empty = 84,
+        empty = 85,
         location = "Оргриммар",
         items = {
-            {
-                link = "|cff0070dd|Hitem:17010:0:0:0:0:0:0:0:10|h[Огненное ядро]|h|r",
-                name = "Огненное ядро",
-                count = 1,
-            },
             {
                 link = "|cff0070dd|Hitem:31079:0:0:0:0:0:0:0:10|h[Переменчивый адамантит]|h|r",
                 name = "Переменчивый адамантит",
@@ -5711,7 +5706,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:7078:0:0:0:0:0:0:0:10|h[Субстанция Огня]|h|r",
                 name = "Субстанция Огня",
-                count = 5,
+                count = 6,
             },
             {
                 link = "|cff1eff00|Hitem:7080:0:0:0:0:0:0:0:10|h[Субстанция Воды]|h|r",
@@ -5811,7 +5806,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:7067:0:0:0:0:0:0:0:10|h[Первородная земля]|h|r",
                 name = "Первородная земля",
-                count = 69,
+                count = 70,
             },
             {
                 link = "|cffffffff|Hitem:7068:0:0:0:0:0:0:0:10|h[Первородный огонь]|h|r",
@@ -5870,13 +5865,8 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795987384,
+            last_update = 1796049397,
             items = {
-                {
-                    link = "|cff0070dd|Hitem:17010:0:0:0:0:0:0:0:10|h[Огненное ядро]|h|r",
-                    name = "Огненное ядро",
-                    count = 1,
-                },
                 {
                     link = "|cff0070dd|Hitem:31079:0:0:0:0:0:0:0:10|h[Переменчивый адамантит]|h|r",
                     name = "Переменчивый адамантит",
@@ -5985,7 +5975,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:7078:0:0:0:0:0:0:0:10|h[Субстанция Огня]|h|r",
                     name = "Субстанция Огня",
-                    count = 5,
+                    count = 6,
                 },
                 {
                     link = "|cff1eff00|Hitem:7080:0:0:0:0:0:0:0:10|h[Субстанция Воды]|h|r",
@@ -6080,7 +6070,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:7067:0:0:0:0:0:0:0:10|h[Первородная земля]|h|r",
                     name = "Первородная земля",
-                    count = 69,
+                    count = 70,
                 },
                 {
                     link = "|cffffffff|Hitem:7068:0:0:0:0:0:0:0:10|h[Первородный огонь]|h|r",
@@ -6135,7 +6125,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795987387,
+            last_update = 1796049400,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
