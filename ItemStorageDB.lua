@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796075836
+ItemStorageDB_LastUpdate = 1796076266
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-30 22:35:21",
+        updated_at = "2026-12-01 00:04:26",
         money = 92710,
-        empty = 56,
+        empty = 58,
         location = "Оргриммар",
         items = {
             {
@@ -2676,7 +2676,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13018:0:0:0:0:0:0:0:10|h[Колун палача]|h|r",
                 name = "Колун палача",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13024:0:0:0:0:0:0:0:10|h[Сокрушитель Безеля]|h|r",
@@ -3169,11 +3169,6 @@ ItemStorageDB = {
                 count = 2,
             },
             {
-                link = "|cffa335ee|Hitem:871:0:0:0:0:0:0:0:10|h[Топор шквала]|h|r",
-                name = "Топор шквала",
-                count = 1,
-            },
-            {
                 link = "|cffa335ee|Hitem:943:0:0:0:0:0:0:0:10|h[Посох тюремщика]|h|r",
                 name = "Посох тюремщика",
                 count = 2,
@@ -3185,7 +3180,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796070911,
+            last_update = 1796076060,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3265,7 +3260,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13018:0:0:0:0:0:0:0:10|h[Колун палача]|h|r",
                     name = "Колун палача",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13024:0:0:0:0:0:0:0:10|h[Сокрушитель Безеля]|h|r",
@@ -3685,7 +3680,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796070915,
+            last_update = 1796076144,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3840,11 +3835,6 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:811:0:0:0:0:0:0:0:10|h[Топор Лесных чащоб]|h|r",
                     name = "Топор Лесных чащоб",
-                    count = 1,
-                },
-                {
-                    link = "|cffa335ee|Hitem:871:0:0:0:0:0:0:0:10|h[Топор шквала]|h|r",
-                    name = "Топор шквала",
                     count = 1,
                 },
             },
