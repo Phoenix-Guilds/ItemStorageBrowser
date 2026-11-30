@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796060615
+ItemStorageDB_LastUpdate = 1796060648
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 20:06:51",
+        updated_at = "2026-11-30 19:44:08",
         money = 92710,
-        empty = 61,
+        empty = 59,
         location = "Оргриммар",
         items = {
             {
@@ -2751,7 +2751,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13045:0:0:0:0:0:0:0:10|h[Вязкий молот]|h|r",
                 name = "Вязкий молот",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13046:0:0:0:0:0:0:0:10|h[Отвага Бланчарда]|h|r",
@@ -2921,7 +2921,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:2912:0:0:0:0:0:0:0:10|h[Коготь Тенеманта]|h|r",
                 name = "Коготь Тенеманта",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:3203:0:0:0:0:0:0:0:10|h[Массивная треугольная палица]|h|r",
@@ -3670,7 +3670,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795975604,
+            last_update = 1796060642,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3706,6 +3706,11 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:13034:0:0:0:0:0:0:0:10|h[Рапира из быстростали]|h|r",
                     name = "Рапира из быстростали",
                     count = 2,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13045:0:0:0:0:0:0:0:10|h[Вязкий молот]|h|r",
+                    name = "Вязкий молот",
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13048:0:0:0:0:0:0:0:10|h[Маячащий чекан]|h|r",
@@ -3745,6 +3750,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:2877:0:0:0:0:0:0:0:10|h[Клеймор бойца]|h|r",
                     name = "Клеймор бойца",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:2912:0:0:0:0:0:0:0:10|h[Коготь Тенеманта]|h|r",
+                    name = "Коготь Тенеманта",
                     count = 1,
                 },
                 {
