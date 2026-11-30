@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796076266
+ItemStorageDB_LastUpdate = 1796076428
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6608,7 +6608,7 @@ ItemStorageDB = {
     {
         name = "Каменюшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-30 22:31:58",
+        updated_at = "2026-12-01 00:07:08",
         money = 778001,
         empty = 40,
         location = "Оргриммар",
@@ -6836,7 +6836,12 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:12404:0:0:0:0:0:0:0:10|h[Массивное точило]|h|r",
                 name = "Массивное точило",
-                count = 181,
+                count = 150,
+            },
+            {
+                link = "|cffffffff|Hitem:12643:0:0:0:0:0:0:0:10|h[Массивное грузило]|h|r",
+                name = "Массивное грузило",
+                count = 9,
             },
             {
                 link = "|cffffffff|Hitem:12644:0:0:0:0:0:0:0:10|h[Массивный шлифовальный камень]|h|r",
@@ -6945,7 +6950,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796070711,
+            last_update = 1796076282,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23436:0:0:0:0:0:0:0:10|h[Животворный рубин]|h|r",
@@ -7190,7 +7195,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796070713,
+            last_update = 1796076377,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41611:0:0:0:0:0:0:0:10|h[Извечная поясная пряжка]|h|r",
@@ -7240,7 +7245,12 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:12404:0:0:0:0:0:0:0:10|h[Массивное точило]|h|r",
                     name = "Массивное точило",
-                    count = 181,
+                    count = 150,
+                },
+                {
+                    link = "|cffffffff|Hitem:12643:0:0:0:0:0:0:0:10|h[Массивное грузило]|h|r",
+                    name = "Массивное грузило",
+                    count = 9,
                 },
                 {
                     link = "|cffffffff|Hitem:23528:0:0:0:0:0:0:0:10|h[Точило Скверны]|h|r",
