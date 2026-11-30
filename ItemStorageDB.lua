@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796076428
+ItemStorageDB_LastUpdate = 1796077652
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22343,9 +22343,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-30 23:57:16",
+        updated_at = "2026-12-01 00:27:32",
         money = 203936,
-        empty = 63,
+        empty = 64,
         location = "Оргриммар",
         items = {
             {
@@ -22606,11 +22606,6 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13127:0:0:0:0:0:0:0:10|h[Корона северного разбойника]|h|r",
                 name = "Корона северного разбойника",
-                count = 1,
-            },
-            {
-                link = "|cff0070dd|Hitem:13128:0:0:0:0:0:0:0:10|h[Шлем Большого Берга]|h|r",
-                name = "Шлем Большого Берга",
                 count = 1,
             },
             {
@@ -22960,7 +22955,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796075525,
+            last_update = 1796077569,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12978:0:0:0:0:0:0:0:10|h[Пояс вестника шторма]|h|r",
@@ -23200,11 +23195,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13127:0:0:0:0:0:0:0:10|h[Корона северного разбойника]|h|r",
                     name = "Корона северного разбойника",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:13128:0:0:0:0:0:0:0:10|h[Шлем Большого Берга]|h|r",
-                    name = "Шлем Большого Берга",
                     count = 1,
                 },
                 {
@@ -23465,7 +23455,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796075596,
+            last_update = 1796077591,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
