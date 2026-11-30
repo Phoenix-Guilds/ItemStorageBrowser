@@ -1,9 +1,9 @@
-ItemStorageDB_LastUpdate = 1796043303
+ItemStorageDB_LastUpdate = 1796046650
 ItemStorageDB = {
     {
         name = "Бумажная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 22:50:46",
+        updated_at = "2026-11-30 15:50:50",
         money = 339404,
         empty = 90,
         location = "Оргриммар",
@@ -526,7 +526,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:42897:0:0:0:0:0:0:0:10|h[Символ прицельного выстрела]|h|r",
                 name = "Символ прицельного выстрела",
-                count = 16,
+                count = 15,
             },
             {
                 link = "|cffffffff|Hitem:42898:0:0:0:0:0:0:0:10|h[Символ чародейского выстрела]|h|r",
@@ -756,7 +756,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:43350:0:0:0:0:0:0:0:10|h[Символ лечения питомца]|h|r",
                 name = "Символ лечения питомца",
-                count = 7,
+                count = 6,
             },
             {
                 link = "|cffffffff|Hitem:43359:0:0:0:0:0:0:0:10|h[Символ морозного доспеха]|h|r",
@@ -1076,7 +1076,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:45625:0:0:0:0:0:0:0:10|h[Символ выстрела химеры]|h|r",
                 name = "Символ выстрела химеры",
-                count = 4,
+                count = 3,
             },
             {
                 link = "|cffffffff|Hitem:45732:0:0:0:0:0:0:0:10|h[Символ убийственного выстрела]|h|r",
@@ -1265,7 +1265,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795985418,
+            last_update = 1796046600,
             items = {
                 {
                     link = "|cff1eff00|Hitem:45912:0:0:0:0:0:0:0:10|h[Книга познания символов]|h|r",
@@ -1780,7 +1780,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:42897:0:0:0:0:0:0:0:10|h[Символ прицельного выстрела]|h|r",
                     name = "Символ прицельного выстрела",
-                    count = 16,
+                    count = 15,
                 },
                 {
                     link = "|cffffffff|Hitem:42898:0:0:0:0:0:0:0:10|h[Символ чародейского выстрела]|h|r",
@@ -2010,7 +2010,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:43350:0:0:0:0:0:0:0:10|h[Символ лечения питомца]|h|r",
                     name = "Символ лечения питомца",
-                    count = 7,
+                    count = 6,
                 },
                 {
                     link = "|cffffffff|Hitem:43359:0:0:0:0:0:0:0:10|h[Символ морозного доспеха]|h|r",
@@ -2330,7 +2330,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:45625:0:0:0:0:0:0:0:10|h[Символ выстрела химеры]|h|r",
                     name = "Символ выстрела химеры",
-                    count = 4,
+                    count = 3,
                 },
                 {
                     link = "|cffffffff|Hitem:45732:0:0:0:0:0:0:0:10|h[Символ убийственного выстрела]|h|r",
@@ -2520,7 +2520,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795985427,
+            last_update = 1796046643,
             items = {
                 {
                     link = "|cffffffff|Hitem:41536:0:0:0:0:0:0:0:10|h[Символ молнии]|h|r",
