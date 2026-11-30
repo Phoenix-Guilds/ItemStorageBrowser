@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796020545
+ItemStorageDB_LastUpdate = 1796035494
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9538,10 +9538,10 @@ ItemStorageDB = {
     {
         name = "Мензурочка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 16:54:50",
+        updated_at = "2026-11-30 12:44:54",
         money = 208636,
         empty = 53,
-        location = "Оргриммар",
+        location = "",
         items = {
             {
                 link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -10270,7 +10270,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795964084,
+            last_update = 1796035486,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
