@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796142202
+ItemStorageDB_LastUpdate = 1796142993
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6207,8 +6207,8 @@ ItemStorageDB = {
     },
     {
         name = "Инженерная",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-23 19:32:57",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-01 18:36:33",
         money = 16160,
         empty = 138,
         location = "Оргриммар",
@@ -6405,7 +6405,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795451571,
+            last_update = 1796142221,
             items = {
                 {
                     link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
@@ -6510,7 +6510,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:40892:0:0:0:0:0:0:0:10|h[Кирка-молот]|h|r",
                     name = "Кирка-молот",
-                    count = 7,
+                    count = 6,
                 },
                 {
                     link = "|cffffffff|Hitem:40893:0:0:0:0:0:0:0:10|h[Заостренная кирка]|h|r",
@@ -6600,8 +6600,13 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795451571,
+            last_update = 1796142221,
             items = {
+                {
+                    link = "|cffffffff|Hitem:40892:0:0:0:0:0:0:0:10|h[Кирка-молот]|h|r",
+                    name = "Кирка-молот",
+                    count = 1,
+                },
             },
         },
     },
