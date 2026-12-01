@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796146365
+ItemStorageDB_LastUpdate = 1796149903
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13973,9 +13973,9 @@ ItemStorageDB = {
     {
         name = "Пуляша",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 00:47:02",
+        updated_at = "2026-12-01 20:31:43",
         money = 13104,
-        empty = 65,
+        empty = 66,
         location = "Оргриммар",
         items = {
             {
@@ -14041,7 +14041,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13062:0:0:0:0:0:0:0:10|h[Громодерево]|h|r",
                 name = "Громодерево",
-                count = 4,
+                count = 3,
             },
             {
                 link = "|cff0070dd|Hitem:13063:0:0:0:0:0:0:0:10|h[Звездопад]|h|r",
@@ -14145,7 +14145,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795906000,
+            last_update = 1796149673,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12984:0:0:0:0:0:0:0:10|h[Зов небес]|h|r",
@@ -14205,7 +14205,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13062:0:0:0:0:0:0:0:10|h[Громодерево]|h|r",
                     name = "Громодерево",
-                    count = 4,
+                    count = 3,
                 },
                 {
                     link = "|cff0070dd|Hitem:13063:0:0:0:0:0:0:0:10|h[Звездопад]|h|r",
@@ -14275,7 +14275,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795906012,
+            last_update = 1796149820,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11630:0:0:0:0:0:0:0:10|h[Каменноосколочная беспатронная пуля]|h|r",
