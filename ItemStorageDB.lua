@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796157678
+ItemStorageDB_LastUpdate = 1796159032
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10858,9 +10858,9 @@ ItemStorageDB = {
     {
         name = "Мясушко",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 11:09:24",
+        updated_at = "2026-12-01 23:03:52",
         money = 213874,
-        empty = 41,
+        empty = 42,
         location = "Оргриммар",
         items = {
             {
@@ -10911,7 +10911,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:12207:0:0:0:0:0:0:0:10|h[Гигантское яйцо]|h|r",
                 name = "Гигантское яйцо",
-                count = 93,
+                count = 83,
             },
             {
                 link = "|cffffffff|Hitem:12208:0:0:0:0:0:0:0:10|h[Нежная волчатина]|h|r",
@@ -11171,11 +11171,11 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:7974:0:0:0:0:0:0:0:10|h[Острое мясо моллюска]|h|r",
                 name = "Острое мясо моллюска",
-                count = 87,
+                count = 77,
             },
         },
         bank = {
-            last_update = 1795941530,
+            last_update = 1796158832,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11225,7 +11225,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:12207:0:0:0:0:0:0:0:10|h[Гигантское яйцо]|h|r",
                     name = "Гигантское яйцо",
-                    count = 90,
+                    count = 83,
                 },
                 {
                     link = "|cffffffff|Hitem:12208:0:0:0:0:0:0:0:10|h[Нежная волчатина]|h|r",
@@ -11465,7 +11465,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795941563,
+            last_update = 1796159026,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
@@ -11501,11 +11501,6 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:12206:0:0:0:0:0:0:0:10|h[Нежное крабовое мясо]|h|r",
                     name = "Нежное крабовое мясо",
                     count = 13,
-                },
-                {
-                    link = "|cffffffff|Hitem:12207:0:0:0:0:0:0:0:10|h[Гигантское яйцо]|h|r",
-                    name = "Гигантское яйцо",
-                    count = 3,
                 },
                 {
                     link = "|cffffffff|Hitem:12208:0:0:0:0:0:0:0:10|h[Нежная волчатина]|h|r",
@@ -11570,7 +11565,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:7974:0:0:0:0:0:0:0:10|h[Острое мясо моллюска]|h|r",
                     name = "Острое мясо моллюска",
-                    count = 37,
+                    count = 27,
                 },
             },
         },
