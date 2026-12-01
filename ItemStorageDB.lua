@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796141632
+ItemStorageDB_LastUpdate = 1796141738
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17822,8 +17822,8 @@ ItemStorageDB = {
     },
     {
         name = "Стартовая",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-01 18:47:53",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-01 18:15:38",
         money = 58852,
         empty = 103,
         location = "Оргриммар",
@@ -18229,6 +18229,11 @@ ItemStorageDB = {
                 count = 1,
             },
             {
+                link = "|cff1eff00|Hitem:4316:0:0:0:0:0:0:0:10|h[Тяжелые шерстяные штаны]|h|r",
+                name = "Тяжелые шерстяные штаны",
+                count = 1,
+            },
+            {
                 link = "|cff1eff00|Hitem:4562:0:0:0:0:0:1180:0:10|h[Сверхострый топор со знаком медведя]|h|r",
                 name = "Сверхострый топор со знаком медведя",
                 count = 1,
@@ -18331,7 +18336,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:5958:0:0:0:0:0:0:0:10|h[Тонкие кожаные штаны]|h|r",
                 name = "Тонкие кожаные штаны",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:6266:1892:0:0:0:0:754:0:10|h[Жилет Посвященного со знаком совы]|h|r",
@@ -18530,7 +18535,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796139929,
+            last_update = 1796141707,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10047:0:0:0:0:0:0:0:10|h[Простой килт]|h|r",
@@ -18818,6 +18823,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cff1eff00|Hitem:4316:0:0:0:0:0:0:0:10|h[Тяжелые шерстяные штаны]|h|r",
+                    name = "Тяжелые шерстяные штаны",
+                    count = 1,
+                },
+                {
                     link = "|cff1eff00|Hitem:4708:0:0:0:0:0:0:0:10|h[Яркий пояс]|h|r",
                     name = "Яркий пояс",
                     count = 1,
@@ -18830,7 +18840,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:5958:0:0:0:0:0:0:0:10|h[Тонкие кожаные штаны]|h|r",
                     name = "Тонкие кожаные штаны",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:6266:1892:0:0:0:0:754:0:10|h[Жилет Посвященного со знаком совы]|h|r",
@@ -18985,7 +18995,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796139942,
+            last_update = 1796141708,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
