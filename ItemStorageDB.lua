@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796229435
+ItemStorageDB_LastUpdate = 1796229475
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2577,10 +2577,10 @@ ItemStorageDB = {
     },
     {
         name = "Дробяшка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-01 00:04:26",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-02 19:37:55",
         money = 92710,
-        empty = 58,
+        empty = 56,
         location = "Оргриммар",
         items = {
             {
@@ -2916,7 +2916,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:2878:0:0:0:0:0:0:0:10|h[Зазубренный боевой топор]|h|r",
                 name = "Зазубренный боевой топор",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:2912:0:0:0:0:0:0:0:10|h[Коготь Тенеманта]|h|r",
@@ -3076,7 +3076,7 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:1169:0:0:0:0:0:0:0:10|h[Черночерепный щит]|h|r",
                 name = "Черночерепный щит",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cffa335ee|Hitem:1263:0:0:0:0:0:0:0:10|h[Мозгоруб]|h|r",
@@ -3180,7 +3180,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796076060,
+            last_update = 1796229467,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3593,6 +3593,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cffa335ee|Hitem:1169:0:0:0:0:0:0:0:10|h[Черночерепный щит]|h|r",
+                    name = "Черночерепный щит",
+                    count = 1,
+                },
+                {
                     link = "|cffa335ee|Hitem:1263:0:0:0:0:0:0:0:10|h[Мозгоруб]|h|r",
                     name = "Мозгоруб",
                     count = 2,
@@ -3680,7 +3685,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796076144,
+            last_update = 1796229469,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3760,6 +3765,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:2877:0:0:0:0:0:0:0:10|h[Клеймор бойца]|h|r",
                     name = "Клеймор бойца",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:2878:0:0:0:0:0:0:0:10|h[Зазубренный боевой топор]|h|r",
+                    name = "Зазубренный боевой топор",
                     count = 1,
                 },
                 {
