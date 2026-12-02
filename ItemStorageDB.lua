@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796230309
+ItemStorageDB_LastUpdate = 1796230347
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20638,9 +20638,9 @@ ItemStorageDB = {
     {
         name = "Шмотный",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 19:42:26",
+        updated_at = "2026-12-02 19:52:27",
         money = 336703,
-        empty = 89,
+        empty = 88,
         location = "Оргриммар",
         items = {
             {
@@ -21209,6 +21209,11 @@ ItemStorageDB = {
                 count = 1,
             },
             {
+                link = "|cff0070dd|Hitem:37785:0:0:0:0:0:0:0:10|h[Ремень ревущего берсеркера]|h|r",
+                name = "Ремень ревущего берсеркера",
+                count = 1,
+            },
+            {
                 link = "|cff0070dd|Hitem:37786:0:0:0:0:0:0:0:10|h[Набедренники моря отчаяния]|h|r",
                 name = "Набедренники моря отчаяния",
                 count = 1,
@@ -21510,7 +21515,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796229738,
+            last_update = 1796230339,
             items = {
                 {
                     link = "|cff0070dd|Hitem:28494:0:0:0:0:0:-52:41:10|h[Наголенники ворона-стража с символом похода]|h|r",
@@ -22305,7 +22310,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796229739,
+            last_update = 1796230341,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31136:0:0:0:0:0:0:0:10|h[Кираса отражения клинков]|h|r",
@@ -22370,6 +22375,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:37769:0:0:0:0:0:0:0:10|h[Наплеч из грубой шкуры черпоклыка]|h|r",
                     name = "Наплеч из грубой шкуры черпоклыка",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:37785:0:0:0:0:0:0:0:10|h[Ремень ревущего берсеркера]|h|r",
+                    name = "Ремень ревущего берсеркера",
                     count = 1,
                 },
                 {
