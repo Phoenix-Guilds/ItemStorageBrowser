@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796244978
+ItemStorageDB_LastUpdate = 1796245160
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23688,9 +23688,9 @@ ItemStorageDB = {
     {
         name = "Ювелирная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 23:25:49",
+        updated_at = "2026-12-02 23:59:20",
         money = 194111,
-        empty = 59,
+        empty = 61,
         location = "Оргриммар",
         items = {
             {
@@ -23701,7 +23701,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
                 name = "Кольцо защиты",
-                count = 4,
+                count = 3,
             },
             {
                 link = "|cff0070dd|Hitem:12996:0:0:0:0:0:0:0:10|h[Кольцо очищения]|h|r",
@@ -24071,7 +24071,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:21933:0:0:0:0:0:0:0:10|h[Толстое бронзовое ожерелье]|h|r",
                 name = "Толстое бронзовое ожерелье",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:25439:0:0:0:0:0:0:0:10|h[Кольцо с тигровым глазом]|h|r",
@@ -24125,12 +24125,12 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796243117,
+            last_update = 1796245047,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
                     name = "Кольцо защиты",
-                    count = 4,
+                    count = 3,
                 },
                 {
                     link = "|cff0070dd|Hitem:12996:0:0:0:0:0:0:0:10|h[Кольцо очищения]|h|r",
@@ -24420,7 +24420,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796243144,
+            last_update = 1796245060,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
@@ -24540,7 +24540,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:21933:0:0:0:0:0:0:0:10|h[Толстое бронзовое ожерелье]|h|r",
                     name = "Толстое бронзовое ожерелье",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:5079:0:0:0:0:0:0:0:10|h[Глаз ледяного василиска]|h|r",
