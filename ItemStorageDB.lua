@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796230698
+ItemStorageDB_LastUpdate = 1796230854
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 19:55:45",
+        updated_at = "2026-12-02 20:00:54",
         money = 92710,
-        empty = 54,
+        empty = 53,
         location = "Оргриммар",
         items = {
             {
@@ -3151,7 +3151,7 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:812:0:0:0:0:0:0:0:10|h[Светящийся посох Светлой рощи]|h|r",
                 name = "Светящийся посох Светлой рощи",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cffa335ee|Hitem:868:0:0:0:0:0:0:0:10|h[Ревностный хранитель]|h|r",
@@ -3185,7 +3185,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796230536,
+            last_update = 1796230840,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3690,7 +3690,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796230538,
+            last_update = 1796230848,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3855,6 +3855,11 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:811:0:0:0:0:0:0:0:10|h[Топор Лесных чащоб]|h|r",
                     name = "Топор Лесных чащоб",
+                    count = 1,
+                },
+                {
+                    link = "|cffa335ee|Hitem:812:0:0:0:0:0:0:0:10|h[Светящийся посох Светлой рощи]|h|r",
+                    name = "Светящийся посох Светлой рощи",
                     count = 1,
                 },
                 {
