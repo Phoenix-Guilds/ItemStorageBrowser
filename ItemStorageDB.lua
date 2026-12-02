@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796229530
+ItemStorageDB_LastUpdate = 1796229668
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 19:37:55",
+        updated_at = "2026-12-02 19:41:08",
         money = 92710,
-        empty = 56,
+        empty = 55,
         location = "Оргриммар",
         items = {
             {
@@ -3169,6 +3169,11 @@ ItemStorageDB = {
                 count = 2,
             },
             {
+                link = "|cffa335ee|Hitem:871:0:0:0:0:0:0:0:10|h[Топор шквала]|h|r",
+                name = "Топор шквала",
+                count = 1,
+            },
+            {
                 link = "|cffa335ee|Hitem:943:0:0:0:0:0:0:0:10|h[Посох тюремщика]|h|r",
                 name = "Посох тюремщика",
                 count = 2,
@@ -3180,7 +3185,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796229467,
+            last_update = 1796229662,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3685,7 +3690,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796229469,
+            last_update = 1796229662,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3845,6 +3850,11 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:811:0:0:0:0:0:0:0:10|h[Топор Лесных чащоб]|h|r",
                     name = "Топор Лесных чащоб",
+                    count = 1,
+                },
+                {
+                    link = "|cffa335ee|Hitem:871:0:0:0:0:0:0:0:10|h[Топор шквала]|h|r",
+                    name = "Топор шквала",
                     count = 1,
                 },
             },
