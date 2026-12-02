@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796229137
+ItemStorageDB_LastUpdate = 1796229177
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -5588,7 +5588,7 @@ ItemStorageDB = {
     {
         name = "Извечка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 19:31:32",
+        updated_at = "2026-12-02 19:32:57",
         money = 899680,
         empty = 84,
         location = "Оргриммар",
@@ -5886,7 +5886,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:8152:0:0:0:0:0:0:0:10|h[Настой большого колдунства]|h|r",
                 name = "Настой большого колдунства",
-                count = 105,
+                count = 106,
             },
             {
                 link = "|cffffffff|Hitem:9262:0:0:0:0:0:0:0:10|h[Черный купорос]|h|r",
@@ -5895,7 +5895,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796229086,
+            last_update = 1796229170,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31079:0:0:0:0:0:0:0:10|h[Переменчивый адамантит]|h|r",
@@ -6150,12 +6150,12 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:8152:0:0:0:0:0:0:0:10|h[Настой большого колдунства]|h|r",
                     name = "Настой большого колдунства",
-                    count = 105,
+                    count = 106,
                 },
             },
         },
         bags = {
-            last_update = 1796229087,
+            last_update = 1796229171,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
