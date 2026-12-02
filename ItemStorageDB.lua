@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796229507
+ItemStorageDB_LastUpdate = 1796229530
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17903,9 +17903,9 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 11:18:00",
+        updated_at = "2026-12-02 19:38:50",
         money = 58852,
-        empty = 102,
+        empty = 99,
         location = "Оргриммар",
         items = {
             {
@@ -18222,6 +18222,11 @@ ItemStorageDB = {
                 link = "|cff1eff00|Hitem:3287:0:0:0:0:0:0:0:10|h[Племенные штаны]|h|r",
                 name = "Племенные штаны",
                 count = 2,
+            },
+            {
+                link = "|cff1eff00|Hitem:3302:0:0:0:0:0:0:0:10|h[Сапоги недвижной воды]|h|r",
+                name = "Сапоги недвижной воды",
+                count = 3,
             },
             {
                 link = "|cff1eff00|Hitem:3313:1892:0:0:0:0:0:0:10|h[Парадная кожаная портупея]|h|r",
@@ -18610,7 +18615,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796199374,
+            last_update = 1796229522,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10047:0:0:0:0:0:0:0:10|h[Простой килт]|h|r",
@@ -19055,7 +19060,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796199431,
+            last_update = 1796229524,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
@@ -19141,6 +19146,11 @@ ItemStorageDB = {
                     link = "|cff1eff00|Hitem:3199:20319:0:0:0:0:851:0:10|h[Грозный Убийца со знаком орла]|h|r",
                     name = "Грозный Убийца со знаком орла",
                     count = 1,
+                },
+                {
+                    link = "|cff1eff00|Hitem:3302:0:0:0:0:0:0:0:10|h[Сапоги недвижной воды]|h|r",
+                    name = "Сапоги недвижной воды",
+                    count = 3,
                 },
                 {
                     link = "|cff1eff00|Hitem:3740:20239:0:0:0:0:22:0:10|h[Обезглавливающий меч с печатью выносливости]|h|r",
