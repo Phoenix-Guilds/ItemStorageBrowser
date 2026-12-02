@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796229475
+ItemStorageDB_LastUpdate = 1796229507
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22342,10 +22342,10 @@ ItemStorageDB = {
     },
     {
         name = "Шмоточка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-01 18:13:52",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-02 19:38:27",
         money = 203936,
-        empty = 65,
+        empty = 63,
         location = "Оргриммар",
         items = {
             {
@@ -22606,6 +22606,11 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13127:0:0:0:0:0:0:0:10|h[Корона северного разбойника]|h|r",
                 name = "Корона северного разбойника",
+                count = 2,
+            },
+            {
+                link = "|cff0070dd|Hitem:13128:0:0:0:0:0:0:0:10|h[Шлем Большого Берга]|h|r",
+                name = "Шлем Большого Берга",
                 count = 1,
             },
             {
@@ -22955,7 +22960,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796141609,
+            last_update = 1796229496,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12978:0:0:0:0:0:0:0:10|h[Пояс вестника шторма]|h|r",
@@ -23475,7 +23480,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796141625,
+            last_update = 1796229499,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -23510,6 +23515,16 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13115:0:0:0:0:0:0:0:10|h[Оплечье Бараньей стрижки]|h|r",
                     name = "Оплечье Бараньей стрижки",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13127:0:0:0:0:0:0:0:10|h[Корона северного разбойника]|h|r",
+                    name = "Корона северного разбойника",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13128:0:0:0:0:0:0:0:10|h[Шлем Большого Берга]|h|r",
+                    name = "Шлем Большого Берга",
                     count = 1,
                 },
                 {
