@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796244900
+ItemStorageDB_LastUpdate = 1796244978
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22403,7 +22403,7 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 22:55:21",
+        updated_at = "2026-12-02 23:56:18",
         money = 173936,
         empty = 63,
         location = "Оргриммар",
@@ -23010,7 +23010,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796241175,
+            last_update = 1796244920,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12978:0:0:0:0:0:0:0:10|h[Пояс вестника шторма]|h|r",
@@ -23525,7 +23525,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796241191,
+            last_update = 1796244954,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
