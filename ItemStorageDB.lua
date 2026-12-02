@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796199749
+ItemStorageDB_LastUpdate = 1796224389
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -19382,8 +19382,8 @@ ItemStorageDB = {
     },
     {
         name = "Тернистая",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-30 19:42:39",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-02 18:13:09",
         money = 283717,
         empty = 33,
         location = "Оргриммар",
@@ -19451,7 +19451,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2749:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 25]|h|r",
                 name = "Зеленые холмы Тернистой долины: стр. 25",
-                count = 43,
+                count = 42,
             },
             {
                 link = "|cffffffff|Hitem:2750:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 26]|h|r",
@@ -19465,7 +19465,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796060547,
+            last_update = 1796224377,
             items = {
                 {
                     link = "|cffffffff|Hitem:2725:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 1]|h|r",
@@ -19520,7 +19520,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2749:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 25]|h|r",
                     name = "Зеленые холмы Тернистой долины: стр. 25",
-                    count = 3,
+                    count = 2,
                 },
                 {
                     link = "|cffffffff|Hitem:2750:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 26]|h|r",
@@ -19535,7 +19535,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796060554,
+            last_update = 1796224383,
             items = {
                 {
                     link = "|cffffffff|Hitem:2725:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 1]|h|r",
