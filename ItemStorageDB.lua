@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796236691
+ItemStorageDB_LastUpdate = 1796239058
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22423,9 +22423,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 21:38:11",
-        money = 203936,
-        empty = 58,
+        updated_at = "2026-12-02 22:17:38",
+        money = 173936,
+        empty = 60,
         location = "Оргриммар",
         items = {
             {
@@ -22666,7 +22666,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13120:0:0:0:0:0:0:0:10|h[Наручи Гневливого]|h|r",
                 name = "Наручи Гневливого",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13122:0:0:0:0:0:0:0:10|h[Накидка черного призрака]|h|r",
@@ -22681,7 +22681,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13126:0:0:0:0:0:0:0:10|h[Рукавицы Зовущего битву]|h|r",
                 name = "Рукавицы Зовущего битву",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13127:0:0:0:0:0:0:0:10|h[Корона северного разбойника]|h|r",
@@ -23045,7 +23045,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796236564,
+            last_update = 1796238944,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12978:0:0:0:0:0:0:0:10|h[Пояс вестника шторма]|h|r",
@@ -23275,7 +23275,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13120:0:0:0:0:0:0:0:10|h[Наручи Гневливого]|h|r",
                     name = "Наручи Гневливого",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13122:0:0:0:0:0:0:0:10|h[Накидка черного призрака]|h|r",
@@ -23290,7 +23290,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13126:0:0:0:0:0:0:0:10|h[Рукавицы Зовущего битву]|h|r",
                     name = "Рукавицы Зовущего битву",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13127:0:0:0:0:0:0:0:10|h[Корона северного разбойника]|h|r",
@@ -23565,7 +23565,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796236586,
+            last_update = 1796238962,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
