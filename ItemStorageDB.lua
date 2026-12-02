@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796229668
+ItemStorageDB_LastUpdate = 1796229706
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22363,9 +22363,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 19:38:27",
+        updated_at = "2026-12-02 19:41:46",
         money = 203936,
-        empty = 63,
+        empty = 62,
         location = "Оргриммар",
         items = {
             {
@@ -22794,6 +22794,11 @@ ItemStorageDB = {
                 count = 1,
             },
             {
+                link = "|cff0070dd|Hitem:2276:0:0:0:0:0:0:0:10|h[Сапоги тиноброда]|h|r",
+                name = "Сапоги тиноброда",
+                count = 1,
+            },
+            {
                 link = "|cff0070dd|Hitem:2277:0:0:0:0:0:0:0:10|h[Поножи некроманта]|h|r",
                 name = "Поножи некроманта",
                 count = 2,
@@ -22980,7 +22985,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796229496,
+            last_update = 1796229699,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12978:0:0:0:0:0:0:0:10|h[Пояс вестника шторма]|h|r",
@@ -23500,7 +23505,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796229499,
+            last_update = 1796229700,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -23555,6 +23560,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:17061:0:0:0:0:0:0:0:10|h[Тень Джуно]|h|r",
                     name = "Тень Джуно",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:2276:0:0:0:0:0:0:0:10|h[Сапоги тиноброда]|h|r",
+                    name = "Сапоги тиноброда",
                     count = 1,
                 },
                 {
