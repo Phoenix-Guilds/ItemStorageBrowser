@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796230657
+ItemStorageDB_LastUpdate = 1796230698
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20648,9 +20648,9 @@ ItemStorageDB = {
     {
         name = "Шмотный",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 19:55:15",
+        updated_at = "2026-12-02 19:58:18",
         money = 336703,
-        empty = 86,
+        empty = 85,
         location = "Оргриммар",
         items = {
             {
@@ -20696,6 +20696,11 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:31138:0:0:0:0:0:0:0:10|h[Ремень лорда бури]|h|r",
                 name = "Ремень лорда бури",
+                count = 1,
+            },
+            {
+                link = "|cff0070dd|Hitem:31140:0:0:0:0:0:0:0:10|h[Плащ пустоты]|h|r",
+                name = "Плащ пустоты",
                 count = 1,
             },
             {
@@ -21535,7 +21540,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796230505,
+            last_update = 1796230688,
             items = {
                 {
                     link = "|cff0070dd|Hitem:28494:0:0:0:0:0:-52:41:10|h[Наголенники ворона-стража с символом похода]|h|r",
@@ -22330,11 +22335,16 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796230506,
+            last_update = 1796230691,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31136:0:0:0:0:0:0:0:10|h[Кираса отражения клинков]|h|r",
                     name = "Кираса отражения клинков",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:31140:0:0:0:0:0:0:0:10|h[Плащ пустоты]|h|r",
+                    name = "Плащ пустоты",
                     count = 1,
                 },
                 {
