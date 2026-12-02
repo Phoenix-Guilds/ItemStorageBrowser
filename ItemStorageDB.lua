@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796230545
+ItemStorageDB_LastUpdate = 1796230657
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22428,9 +22428,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 19:51:49",
+        updated_at = "2026-12-02 19:57:37",
         money = 203936,
-        empty = 60,
+        empty = 59,
         location = "Оргриммар",
         items = {
             {
@@ -22836,7 +22836,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:1715:0:0:0:0:0:0:0:10|h[Полированная джазерентская броня]|h|r",
                 name = "Полированная джазерентская броня",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:1716:0:0:0:0:0:0:0:10|h[Одеяние мага]|h|r",
@@ -23050,7 +23050,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796230299,
+            last_update = 1796230647,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12978:0:0:0:0:0:0:0:10|h[Пояс вестника шторма]|h|r",
@@ -23570,7 +23570,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796230301,
+            last_update = 1796230648,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -23630,6 +23630,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:17061:0:0:0:0:0:0:0:10|h[Тень Джуно]|h|r",
                     name = "Тень Джуно",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:1715:0:0:0:0:0:0:0:10|h[Полированная джазерентская броня]|h|r",
+                    name = "Полированная джазерентская броня",
                     count = 1,
                 },
                 {
