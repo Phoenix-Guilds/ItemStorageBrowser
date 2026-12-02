@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796229929
+ItemStorageDB_LastUpdate = 1796229954
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10908,9 +10908,9 @@ ItemStorageDB = {
     {
         name = "Мясушко",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 19:32:17",
+        updated_at = "2026-12-02 19:45:54",
         money = 213874,
-        empty = 38,
+        empty = 37,
         location = "Оргриммар",
         items = {
             {
@@ -10951,7 +10951,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:12205:0:0:0:0:0:0:0:10|h[Белое мясо паука]|h|r",
                 name = "Белое мясо паука",
-                count = 53,
+                count = 69,
             },
             {
                 link = "|cffffffff|Hitem:12206:0:0:0:0:0:0:0:10|h[Нежное крабовое мясо]|h|r",
@@ -11221,11 +11221,11 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:7974:0:0:0:0:0:0:0:10|h[Острое мясо моллюска]|h|r",
                 name = "Острое мясо моллюска",
-                count = 182,
+                count = 202,
             },
         },
         bank = {
-            last_update = 1796229129,
+            last_update = 1796229947,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11515,7 +11515,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796229131,
+            last_update = 1796229949,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
@@ -11545,7 +11545,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:12205:0:0:0:0:0:0:0:10|h[Белое мясо паука]|h|r",
                     name = "Белое мясо паука",
-                    count = 3,
+                    count = 19,
                 },
                 {
                     link = "|cffffffff|Hitem:12206:0:0:0:0:0:0:0:10|h[Нежное крабовое мясо]|h|r",
@@ -11620,7 +11620,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:7974:0:0:0:0:0:0:0:10|h[Острое мясо моллюска]|h|r",
                     name = "Острое мясо моллюска",
-                    count = 82,
+                    count = 102,
                 },
             },
         },
