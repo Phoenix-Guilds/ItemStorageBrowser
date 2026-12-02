@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796236583
+ItemStorageDB_LastUpdate = 1796236691
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22423,9 +22423,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 20:01:39",
+        updated_at = "2026-12-02 21:38:11",
         money = 203936,
-        empty = 57,
+        empty = 58,
         location = "Оргриммар",
         items = {
             {
@@ -22436,7 +22436,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:12978:0:0:0:0:0:0:0:10|h[Пояс вестника шторма]|h|r",
                 name = "Пояс вестника шторма",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:12979:0:0:0:0:0:0:0:10|h[Мертвопламенный плащ]|h|r",
@@ -23045,7 +23045,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796230878,
+            last_update = 1796236564,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12978:0:0:0:0:0:0:0:10|h[Пояс вестника шторма]|h|r",
@@ -23565,17 +23565,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796230879,
+            last_update = 1796236586,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
                     name = "Перчатки Волшебного кулака",
                     count = 2,
-                },
-                {
-                    link = "|cff0070dd|Hitem:12978:0:0:0:0:0:0:0:10|h[Пояс вестника шторма]|h|r",
-                    name = "Пояс вестника шторма",
-                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13066:0:0:0:0:0:0:0:10|h[Наплеч Змееубийцы]|h|r",
