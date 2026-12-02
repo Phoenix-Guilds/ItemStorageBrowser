@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796230138
+ItemStorageDB_LastUpdate = 1796230309
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22388,9 +22388,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 19:41:46",
+        updated_at = "2026-12-02 19:51:49",
         money = 203936,
-        empty = 62,
+        empty = 60,
         location = "Оргриммар",
         items = {
             {
@@ -22641,7 +22641,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13125:0:0:0:0:0:0:0:10|h[Эльфийские плетеные сапоги]|h|r",
                 name = "Эльфийские плетеные сапоги",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13126:0:0:0:0:0:0:0:10|h[Рукавицы Зовущего битву]|h|r",
@@ -23001,7 +23001,7 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:1981:0:0:0:0:0:0:0:10|h[Кольчужный ледяной жакет]|h|r",
                 name = "Кольчужный ледяной жакет",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cffa335ee|Hitem:940:0:0:0:0:0:0:0:10|h[Одеяния Прозрения]|h|r",
@@ -23010,7 +23010,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796229699,
+            last_update = 1796230299,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12978:0:0:0:0:0:0:0:10|h[Пояс вестника шторма]|h|r",
@@ -23530,7 +23530,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796229700,
+            last_update = 1796230301,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -23565,6 +23565,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13115:0:0:0:0:0:0:0:10|h[Оплечье Бараньей стрижки]|h|r",
                     name = "Оплечье Бараньей стрижки",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13125:0:0:0:0:0:0:0:10|h[Эльфийские плетеные сапоги]|h|r",
+                    name = "Эльфийские плетеные сапоги",
                     count = 1,
                 },
                 {
@@ -23680,6 +23685,11 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:14553:0:0:0:0:0:0:0:10|h[Кушак милосердия]|h|r",
                     name = "Кушак милосердия",
+                    count = 1,
+                },
+                {
+                    link = "|cffa335ee|Hitem:1981:0:0:0:0:0:0:0:10|h[Кольчужный ледяной жакет]|h|r",
+                    name = "Кольчужный ледяной жакет",
                     count = 1,
                 },
                 {
