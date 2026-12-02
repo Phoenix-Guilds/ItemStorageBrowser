@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796236413
+ItemStorageDB_LastUpdate = 1796236583
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17943,9 +17943,9 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 19:38:50",
+        updated_at = "2026-12-02 21:36:23",
         money = 58852,
-        empty = 99,
+        empty = 101,
         location = "Оргриммар",
         items = {
             {
@@ -18196,7 +18196,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:2854:929:0:0:0:0:0:0:10|h[Рунические медные наручи]|h|r",
                 name = "Рунические медные наручи",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:2962:0:0:0:0:0:0:0:10|h[Обгоревшие кожаные брюки]|h|r",
@@ -18221,11 +18221,6 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:2991:929:0:0:0:0:0:0:10|h[Вороненые сапоги]|h|r",
                 name = "Вороненые сапоги",
-                count = 1,
-            },
-            {
-                link = "|cff1eff00|Hitem:2992:856:0:0:0:0:0:0:10|h[Вороненые перчатки]|h|r",
-                name = "Вороненые перчатки",
                 count = 1,
             },
             {
@@ -18655,7 +18650,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796229522,
+            last_update = 1796236499,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10047:0:0:0:0:0:0:0:10|h[Простой килт]|h|r",
@@ -18845,7 +18840,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:2854:929:0:0:0:0:0:0:10|h[Рунические медные наручи]|h|r",
                     name = "Рунические медные наручи",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:2962:0:0:0:0:0:0:0:10|h[Обгоревшие кожаные брюки]|h|r",
@@ -18870,11 +18865,6 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:2991:929:0:0:0:0:0:0:10|h[Вороненые сапоги]|h|r",
                     name = "Вороненые сапоги",
-                    count = 1,
-                },
-                {
-                    link = "|cff1eff00|Hitem:2992:856:0:0:0:0:0:0:10|h[Вороненые перчатки]|h|r",
-                    name = "Вороненые перчатки",
                     count = 1,
                 },
                 {
@@ -19100,7 +19090,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796229524,
+            last_update = 1796236521,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
