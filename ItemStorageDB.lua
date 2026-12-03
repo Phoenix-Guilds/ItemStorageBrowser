@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796298401
+ItemStorageDB_LastUpdate = 1796298615
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -19803,9 +19803,9 @@ ItemStorageDB = {
     {
         name = "Тканюшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 19:43:27",
+        updated_at = "2026-12-03 14:50:15",
         money = 150602,
-        empty = 126,
+        empty = 127,
         location = "Оргриммар",
         items = {
             {
@@ -19861,12 +19861,12 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2589:0:0:0:0:0:0:0:10|h[Льняной материал]|h|r",
                 name = "Льняной материал",
-                count = 1184,
+                count = 1285,
             },
             {
                 link = "|cffffffff|Hitem:2592:0:0:0:0:0:0:0:10|h[Шерсть]|h|r",
                 name = "Шерсть",
-                count = 155,
+                count = 5,
             },
             {
                 link = "|cffffffff|Hitem:2996:0:0:0:0:0:0:0:10|h[Рулон льняной ткани]|h|r",
@@ -19935,7 +19935,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796229800,
+            last_update = 1796298600,
             items = {
                 {
                     link = "|cff1eff00|Hitem:21842:0:0:0:0:0:0:0:10|h[Рулон прочной ткани Пустоты]|h|r",
@@ -19980,12 +19980,12 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2589:0:0:0:0:0:0:0:10|h[Льняной материал]|h|r",
                     name = "Льняной материал",
-                    count = 1184,
+                    count = 1285,
                 },
                 {
                     link = "|cffffffff|Hitem:2592:0:0:0:0:0:0:0:10|h[Шерсть]|h|r",
                     name = "Шерсть",
-                    count = 155,
+                    count = 5,
                 },
                 {
                     link = "|cffffffff|Hitem:2996:0:0:0:0:0:0:0:10|h[Рулон льняной ткани]|h|r",
@@ -20055,7 +20055,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796229801,
+            last_update = 1796298606,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41601:0:0:0:0:0:0:0:10|h[Сияющая чародейская нить]|h|r",
