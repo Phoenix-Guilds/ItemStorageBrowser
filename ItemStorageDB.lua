@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796407388
+ItemStorageDB_LastUpdate = 1796407476
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -14248,9 +14248,9 @@ ItemStorageDB = {
     {
         name = "Пыляшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 20:10:51",
+        updated_at = "2026-12-04 20:04:36",
         money = 2157478,
-        empty = 106,
+        empty = 98,
         location = "Оргриммар",
         items = {
             {
@@ -14351,7 +14351,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:34055:0:0:0:0:0:0:0:10|h[Великая космическая субстанция]|h|r",
                 name = "Великая космическая субстанция",
-                count = 151,
+                count = 160,
             },
             {
                 link = "|cff1eff00|Hitem:34056:0:0:0:0:0:0:0:10|h[Малая космическая субстанция]|h|r",
@@ -14376,7 +14376,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
                 name = "Золотой жезл",
-                count = 11,
+                count = 13,
             },
             {
                 link = "|cffffffff|Hitem:11137:0:0:0:0:0:0:0:10|h[Пыль провидения]|h|r",
@@ -14386,7 +14386,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:11144:0:0:0:0:0:0:0:10|h[Жезл из истинного серебра]|h|r",
                 name = "Жезл из истинного серебра",
-                count = 5,
+                count = 7,
             },
             {
                 link = "|cffffffff|Hitem:11176:0:0:0:0:0:0:0:10|h[Сонная пыль]|h|r",
@@ -14436,7 +14436,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:25843:0:0:0:0:0:0:0:10|h[Жезл из оскверненного железа]|h|r",
                 name = "Жезл из оскверненного железа",
-                count = 7,
+                count = 9,
             },
             {
                 link = "|cffffffff|Hitem:25844:0:0:0:0:0:0:0:10|h[Адамантитовый жезл]|h|r",
@@ -14461,7 +14461,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:6338:0:0:0:0:0:0:0:10|h[Серебряный жезл]|h|r",
                 name = "Серебряный жезл",
-                count = 5,
+                count = 7,
             },
             {
                 link = "|cffffffff|Hitem:6339:0:0:0:0:0:0:0:10|h[Рунический серебряный жезл]|h|r",
@@ -14470,7 +14470,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795975836,
+            last_update = 1796407468,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10978:0:0:0:0:0:0:0:10|h[Малый мерцающий осколок]|h|r",
@@ -14570,7 +14570,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:34055:0:0:0:0:0:0:0:10|h[Великая космическая субстанция]|h|r",
                     name = "Великая космическая субстанция",
-                    count = 151,
+                    count = 160,
                 },
                 {
                     link = "|cff1eff00|Hitem:34056:0:0:0:0:0:0:0:10|h[Малая космическая субстанция]|h|r",
@@ -14650,17 +14650,17 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795975845,
+            last_update = 1796407471,
             items = {
                 {
                     link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
                     name = "Золотой жезл",
-                    count = 11,
+                    count = 13,
                 },
                 {
                     link = "|cffffffff|Hitem:11144:0:0:0:0:0:0:0:10|h[Жезл из истинного серебра]|h|r",
                     name = "Жезл из истинного серебра",
-                    count = 5,
+                    count = 7,
                 },
                 {
                     link = "|cffffffff|Hitem:16206:0:0:0:0:0:0:0:10|h[Арканитовый жезл]|h|r",
@@ -14670,7 +14670,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:25843:0:0:0:0:0:0:0:10|h[Жезл из оскверненного железа]|h|r",
                     name = "Жезл из оскверненного железа",
-                    count = 7,
+                    count = 9,
                 },
                 {
                     link = "|cffffffff|Hitem:25844:0:0:0:0:0:0:0:10|h[Адамантитовый жезл]|h|r",
@@ -14690,7 +14690,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:6338:0:0:0:0:0:0:0:10|h[Серебряный жезл]|h|r",
                     name = "Серебряный жезл",
-                    count = 5,
+                    count = 7,
                 },
             },
         },
