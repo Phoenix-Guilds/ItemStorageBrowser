@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796424136
+ItemStorageDB_LastUpdate = 1796424181
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-04 23:39:15",
+        updated_at = "2026-12-05 00:43:01",
         money = 72710,
-        empty = 56,
+        empty = 57,
         location = "Оргриммар",
         items = {
             {
@@ -2746,7 +2746,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13045:0:0:0:0:0:0:0:10|h[Вязкий молот]|h|r",
                 name = "Вязкий молот",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13046:0:0:0:0:0:0:0:10|h[Отвага Бланчарда]|h|r",
@@ -3175,7 +3175,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796420116,
+            last_update = 1796424165,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3675,7 +3675,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796420349,
+            last_update = 1796424175,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3706,11 +3706,6 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:13034:0:0:0:0:0:0:0:10|h[Рапира из быстростали]|h|r",
                     name = "Рапира из быстростали",
                     count = 2,
-                },
-                {
-                    link = "|cff0070dd|Hitem:13045:0:0:0:0:0:0:0:10|h[Вязкий молот]|h|r",
-                    name = "Вязкий молот",
-                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13048:0:0:0:0:0:0:0:10|h[Маячащий чекан]|h|r",
