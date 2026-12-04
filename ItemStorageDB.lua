@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796415058
+ItemStorageDB_LastUpdate = 1796415103
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -4282,10 +4282,10 @@ ItemStorageDB = {
     },
     {
         name = "Запределька",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-04 16:56:00",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-04 22:11:43",
         money = 13629,
-        empty = 88,
+        empty = 87,
         location = "Оргриммар",
         items = {
             {
@@ -4301,6 +4301,11 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:15282:0:0:0:0:0:2040:0:10|h[Драконий палец с печатью исцеления]|h|r",
                 name = "Драконий палец с печатью исцеления",
+                count = 1,
+            },
+            {
+                link = "|cff1eff00|Hitem:24575:0:0:0:0:0:-38:27:10|h[Ремень чужеземца с меткой пророка]|h|r",
+                name = "Ремень чужеземца с меткой пророка",
                 count = 1,
             },
             {
@@ -4905,7 +4910,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796392510,
+            last_update = 1796415097,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10270:0:0:0:0:0:793:0:10|h[Сапоги искусной работы со знаком совы]|h|r",
@@ -4915,6 +4920,11 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:14322:0:0:0:0:0:803:0:10|h[Ослепительный венец со знаком совы]|h|r",
                     name = "Ослепительный венец со знаком совы",
+                    count = 1,
+                },
+                {
+                    link = "|cff1eff00|Hitem:24575:0:0:0:0:0:-38:27:10|h[Ремень чужеземца с меткой пророка]|h|r",
+                    name = "Ремень чужеземца с меткой пророка",
                     count = 1,
                 },
                 {
@@ -5270,7 +5280,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796392554,
+            last_update = 1796415098,
             items = {
                 {
                     link = "|cff1eff00|Hitem:15282:0:0:0:0:0:2040:0:10|h[Драконий палец с печатью исцеления]|h|r",
