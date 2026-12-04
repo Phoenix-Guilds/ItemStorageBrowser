@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796415823
+ItemStorageDB_LastUpdate = 1796415858
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -3852,10 +3852,10 @@ ItemStorageDB = {
     },
     {
         name = "Дробящая",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 19:54:45",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-04 22:24:18",
         money = 158410,
-        empty = 133,
+        empty = 132,
         location = "Оргриммар",
         items = {
             {
@@ -3927,6 +3927,11 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:31292:0:0:0:0:0:0:0:10|h[Хрустальный вибрирующий щит]|h|r",
                 name = "Хрустальный вибрирующий щит",
                 count = 2,
+            },
+            {
+                link = "|cff0070dd|Hitem:31299:0:0:0:0:0:0:0:10|h[Клятвохранитель]|h|r",
+                name = "Клятвохранитель",
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:31303:0:0:0:0:0:0:0:10|h[Длинный лук Валаноса]|h|r",
@@ -4065,7 +4070,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796230479,
+            last_update = 1796415850,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23197:0:0:0:0:0:0:0:10|h[Идол Луны]|h|r",
@@ -4136,6 +4141,11 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:31292:0:0:0:0:0:0:0:10|h[Хрустальный вибрирующий щит]|h|r",
                     name = "Хрустальный вибрирующий щит",
                     count = 2,
+                },
+                {
+                    link = "|cff0070dd|Hitem:31299:0:0:0:0:0:0:0:10|h[Клятвохранитель]|h|r",
+                    name = "Клятвохранитель",
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:31303:0:0:0:0:0:0:0:10|h[Длинный лук Валаноса]|h|r",
@@ -4275,7 +4285,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796230480,
+            last_update = 1796415853,
             items = {
             },
         },
