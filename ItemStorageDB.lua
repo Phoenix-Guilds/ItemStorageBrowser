@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796348885
+ItemStorageDB_LastUpdate = 1796348938
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -8912,8 +8912,8 @@ ItemStorageDB = {
     },
     {
         name = "Крошшерный",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-03 21:04:55",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-04 04:48:58",
         money = 3895,
         empty = 169,
         location = "Оргриммар",
@@ -8980,7 +8980,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796324679,
+            last_update = 1796348910,
             items = {
                 {
                     link = "|cffffffff|Hitem:16645:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 1]|h|r",
@@ -9045,7 +9045,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796324680,
+            last_update = 1796348929,
             items = {
             },
         },
