@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796392243
+ItemStorageDB_LastUpdate = 1796392411
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20563,9 +20563,9 @@ ItemStorageDB = {
     {
         name = "Шмотный",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 19:58:18",
+        updated_at = "2026-12-04 16:53:31",
         money = 336703,
-        empty = 85,
+        empty = 86,
         location = "Оргриммар",
         items = {
             {
@@ -20591,7 +20591,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:31131:0:0:0:0:0:0:0:10|h[Кушак безмолвных лезвий]|h|r",
                 name = "Кушак безмолвных лезвий",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:31133:0:0:0:0:0:0:0:10|h[Поножи сгустка тьмы]|h|r",
@@ -21455,7 +21455,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796230688,
+            last_update = 1796392342,
             items = {
                 {
                     link = "|cff0070dd|Hitem:28494:0:0:0:0:0:-52:41:10|h[Наголенники ворона-стража с символом похода]|h|r",
@@ -21480,7 +21480,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:31131:0:0:0:0:0:0:0:10|h[Кушак безмолвных лезвий]|h|r",
                     name = "Кушак безмолвных лезвий",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:31133:0:0:0:0:0:0:0:10|h[Поножи сгустка тьмы]|h|r",
@@ -22250,7 +22250,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796230691,
+            last_update = 1796392387,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31136:0:0:0:0:0:0:0:10|h[Кираса отражения клинков]|h|r",
