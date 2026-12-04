@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796419035
+ItemStorageDB_LastUpdate = 1796419677
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -24063,9 +24063,9 @@ ItemStorageDB = {
     {
         name = "Ювелирная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-04 21:41:27",
+        updated_at = "2026-12-04 23:27:57",
         money = 194111,
-        empty = 62,
+        empty = 61,
         location = "Оргриммар",
         items = {
             {
@@ -24484,6 +24484,11 @@ ItemStorageDB = {
                 count = 1,
             },
             {
+                link = "|cff1eff00|Hitem:7553:0:0:0:0:0:0:0:10|h[Кольцо единорога]|h|r",
+                name = "Кольцо единорога",
+                count = 1,
+            },
+            {
                 link = "|cffa335ee|Hitem:1315:0:0:0:0:0:0:0:10|h[Гирлянда из лилий]|h|r",
                 name = "Гирлянда из лилий",
                 count = 5,
@@ -24505,7 +24510,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796413278,
+            last_update = 1796419068,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -24793,6 +24798,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cff1eff00|Hitem:7553:0:0:0:0:0:0:0:10|h[Кольцо единорога]|h|r",
+                    name = "Кольцо единорога",
+                    count = 1,
+                },
+                {
                     link = "|cffa335ee|Hitem:942:0:0:0:0:0:0:0:10|h[Кольцо заморозки]|h|r",
                     name = "Кольцо заморозки",
                     count = 2,
@@ -24800,7 +24810,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796413280,
+            last_update = 1796419672,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
