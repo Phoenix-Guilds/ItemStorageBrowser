@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796392094
+ItemStorageDB_LastUpdate = 1796392243
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-02 21:33:33",
-        money = 92710,
-        empty = 54,
+        updated_at = "2026-12-04 16:50:43",
+        money = 72710,
+        empty = 57,
         location = "Оргриммар",
         items = {
             {
@@ -2894,11 +2894,6 @@ ItemStorageDB = {
                 count = 2,
             },
             {
-                link = "|cff0070dd|Hitem:24222:0:0:0:0:0:0:0:10|h[Протыкатель Тенеследа]|h|r",
-                name = "Протыкатель Тенеследа",
-                count = 2,
-            },
-            {
                 link = "|cff0070dd|Hitem:2815:0:0:0:0:0:0:0:10|h[Изогнутый мясницкий нож]|h|r",
                 name = "Изогнутый мясницкий нож",
                 count = 2,
@@ -2946,7 +2941,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:5267:0:0:0:0:0:0:0:10|h[Алый крис]|h|r",
                 name = "Алый крис",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:5423:0:0:0:0:0:0:0:10|h[Клык Боана]|h|r",
@@ -3180,7 +3175,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796236354,
+            last_update = 1796392167,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3458,11 +3453,6 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
-                    link = "|cff0070dd|Hitem:24222:0:0:0:0:0:0:0:10|h[Протыкатель Тенеследа]|h|r",
-                    name = "Протыкатель Тенеследа",
-                    count = 2,
-                },
-                {
                     link = "|cff0070dd|Hitem:2815:0:0:0:0:0:0:0:10|h[Изогнутый мясницкий нож]|h|r",
                     name = "Изогнутый мясницкий нож",
                     count = 2,
@@ -3510,7 +3500,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:5267:0:0:0:0:0:0:0:10|h[Алый крис]|h|r",
                     name = "Алый крис",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:5423:0:0:0:0:0:0:0:10|h[Клык Боана]|h|r",
@@ -3685,7 +3675,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796236382,
+            last_update = 1796392226,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
