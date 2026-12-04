@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796424949
+ItemStorageDB_LastUpdate = 1796425193
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -18123,15 +18123,15 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-05 00:55:49",
+        updated_at = "2026-12-05 00:59:53",
         money = 48852,
-        empty = 93,
-        location = "",
+        empty = 95,
+        location = "Оргриммар",
         items = {
             {
                 link = "|cff1eff00|Hitem:10047:0:0:0:0:0:0:0:10|h[Простой килт]|h|r",
                 name = "Простой килт",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:10048:0:0:0:0:0:0:0:10|h[Многоцветный килт]|h|r",
@@ -18684,11 +18684,6 @@ ItemStorageDB = {
                 count = 1,
             },
             {
-                link = "|cff1eff00|Hitem:6266:1892:0:0:0:0:754:0:10|h[Жилет Посвященного со знаком совы]|h|r",
-                name = "Жилет Посвященного со знаком совы",
-                count = 1,
-            },
-            {
                 link = "|cff1eff00|Hitem:6466:884:0:0:0:0:0:0:10|h[Плащ из искаженной чешуи]|h|r",
                 name = "Плащ из искаженной чешуи",
                 count = 1,
@@ -18870,12 +18865,12 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796424004,
+            last_update = 1796425120,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10047:0:0:0:0:0:0:0:10|h[Простой килт]|h|r",
                     name = "Простой килт",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:10048:0:0:0:0:0:0:0:10|h[Многоцветный килт]|h|r",
@@ -19213,11 +19208,6 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cff1eff00|Hitem:6266:1892:0:0:0:0:754:0:10|h[Жилет Посвященного со знаком совы]|h|r",
-                    name = "Жилет Посвященного со знаком совы",
-                    count = 1,
-                },
-                {
                     link = "|cff1eff00|Hitem:6466:884:0:0:0:0:0:0:10|h[Плащ из искаженной чешуи]|h|r",
                     name = "Плащ из искаженной чешуи",
                     count = 1,
@@ -19345,7 +19335,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796424935,
+            last_update = 1796425183,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
