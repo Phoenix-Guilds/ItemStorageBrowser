@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796392560
+ItemStorageDB_LastUpdate = 1796392626
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23553,9 +23553,9 @@ ItemStorageDB = {
     {
         name = "Ювелирная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-03 14:50:26",
+        updated_at = "2026-12-04 16:57:06",
         money = 194111,
-        empty = 63,
+        empty = 64,
         location = "Оргриммар",
         items = {
             {
@@ -23911,7 +23911,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:21775:0:0:0:0:0:0:0:10|h[Кольцо нападения]|h|r",
                 name = "Кольцо нападения",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:21790:0:0:0:0:0:0:0:10|h[Сапфировая подвеска зимней ночи]|h|r",
@@ -23985,7 +23985,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796298486,
+            last_update = 1796392585,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -24230,7 +24230,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:21775:0:0:0:0:0:0:0:10|h[Кольцо нападения]|h|r",
                     name = "Кольцо нападения",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:21931:0:0:0:0:0:0:0:10|h[Плетеное медное кольцо]|h|r",
@@ -24275,7 +24275,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796298505,
+            last_update = 1796392615,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
