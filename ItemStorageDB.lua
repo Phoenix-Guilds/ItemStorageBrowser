@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796420074
+ItemStorageDB_LastUpdate = 1796420355
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2577,10 +2577,10 @@ ItemStorageDB = {
     },
     {
         name = "Дробяшка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-04 16:50:43",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-04 23:39:15",
         money = 72710,
-        empty = 57,
+        empty = 56,
         location = "Оргриммар",
         items = {
             {
@@ -2941,7 +2941,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:5267:0:0:0:0:0:0:0:10|h[Алый крис]|h|r",
                 name = "Алый крис",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:5423:0:0:0:0:0:0:0:10|h[Клык Боана]|h|r",
@@ -3175,7 +3175,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796392167,
+            last_update = 1796420116,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3255,7 +3255,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13018:0:0:0:0:0:0:0:10|h[Колун палача]|h|r",
                     name = "Колун палача",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:13024:0:0:0:0:0:0:0:10|h[Сокрушитель Безеля]|h|r",
@@ -3500,7 +3500,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:5267:0:0:0:0:0:0:0:10|h[Алый крис]|h|r",
                     name = "Алый крис",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:5423:0:0:0:0:0:0:0:10|h[Клык Боана]|h|r",
@@ -3645,7 +3645,7 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:812:0:0:0:0:0:0:0:10|h[Светящийся посох Светлой рощи]|h|r",
                     name = "Светящийся посох Светлой рощи",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cffa335ee|Hitem:868:0:0:0:0:0:0:0:10|h[Ревностный хранитель]|h|r",
@@ -3675,7 +3675,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796392226,
+            last_update = 1796420349,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3690,11 +3690,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13016:0:0:0:0:0:0:0:10|h[Убойная алебарда]|h|r",
                     name = "Убойная алебарда",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:13018:0:0:0:0:0:0:0:10|h[Колун палача]|h|r",
-                    name = "Колун палача",
                     count = 1,
                 },
                 {
@@ -3835,11 +3830,6 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:811:0:0:0:0:0:0:0:10|h[Топор Лесных чащоб]|h|r",
                     name = "Топор Лесных чащоб",
-                    count = 1,
-                },
-                {
-                    link = "|cffa335ee|Hitem:812:0:0:0:0:0:0:0:10|h[Светящийся посох Светлой рощи]|h|r",
-                    name = "Светящийся посох Светлой рощи",
                     count = 1,
                 },
                 {
