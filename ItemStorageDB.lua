@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796410176
+ItemStorageDB_LastUpdate = 1796410230
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -8398,9 +8398,9 @@ ItemStorageDB = {
     {
         name = "Колбасная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-11-29 16:53:30",
+        updated_at = "2026-12-04 20:50:30",
         money = 0,
-        empty = 178,
+        empty = 177,
         location = "Оргриммар",
         items = {
             {
@@ -8511,7 +8511,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3665:0:0:0:0:0:0:0:10|h[Невероятно вкусный омлет]|h|r",
                 name = "Невероятно вкусный омлет",
-                count = 37,
+                count = 51,
             },
             {
                 link = "|cffffffff|Hitem:39691:0:0:0:0:0:0:0:10|h[Наваристая похлебка из косатки]|h|r",
@@ -8531,7 +8531,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:5479:0:0:0:0:0:0:0:10|h[Хрустящий хвост ящерицы]|h|r",
                 name = "Хрустящий хвост ящерицы",
-                count = 105,
+                count = 125,
             },
             {
                 link = "|cffffffff|Hitem:5525:0:0:0:0:0:0:0:10|h[Отварные мидии]|h|r",
@@ -8560,7 +8560,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1795964004,
+            last_update = 1796410225,
             items = {
                 {
                     link = "|cffffffff|Hitem:12210:0:0:0:0:0:0:0:10|h[Жареный ящер]|h|r",
@@ -8670,7 +8670,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3665:0:0:0:0:0:0:0:10|h[Невероятно вкусный омлет]|h|r",
                     name = "Невероятно вкусный омлет",
-                    count = 37,
+                    count = 51,
                 },
                 {
                     link = "|cffffffff|Hitem:39691:0:0:0:0:0:0:0:10|h[Наваристая похлебка из косатки]|h|r",
@@ -8690,7 +8690,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:5479:0:0:0:0:0:0:0:10|h[Хрустящий хвост ящерицы]|h|r",
                     name = "Хрустящий хвост ящерицы",
-                    count = 105,
+                    count = 125,
                 },
                 {
                     link = "|cffffffff|Hitem:5525:0:0:0:0:0:0:0:10|h[Отварные мидии]|h|r",
@@ -8720,7 +8720,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1795964005,
+            last_update = 1796410226,
             items = {
             },
         },
