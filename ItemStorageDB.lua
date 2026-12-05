@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796513944
+ItemStorageDB_LastUpdate = 1796514079
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9242,10 +9242,10 @@ ItemStorageDB = {
     },
     {
         name = "Медяшка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-06 01:29:30",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-06 02:41:19",
         money = 41967,
-        empty = 134,
+        empty = 133,
         location = "Оргриммар",
         items = {
             {
@@ -9420,7 +9420,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796513362,
+            last_update = 1796514038,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9460,7 +9460,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:2842:0:0:0:0:0:0:0:10|h[Серебряный слиток]|h|r",
                     name = "Серебряный слиток",
-                    count = 500,
+                    count = 491,
                 },
                 {
                     link = "|cff1eff00|Hitem:3577:0:0:0:0:0:0:0:10|h[Золотой слиток]|h|r",
@@ -9595,8 +9595,13 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796513365,
+            last_update = 1796514040,
             items = {
+                {
+                    link = "|cff1eff00|Hitem:2842:0:0:0:0:0:0:0:10|h[Серебряный слиток]|h|r",
+                    name = "Серебряный слиток",
+                    count = 9,
+                },
             },
         },
     },
