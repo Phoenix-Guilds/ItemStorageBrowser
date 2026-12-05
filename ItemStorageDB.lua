@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796514079
+ItemStorageDB_LastUpdate = 1796514193
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6242,10 +6242,10 @@ ItemStorageDB = {
     },
     {
         name = "Инженерная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-01 18:36:33",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-06 02:43:13",
         money = 16160,
-        empty = 138,
+        empty = 137,
         location = "Оргриммар",
         items = {
             {
@@ -6351,7 +6351,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:40892:0:0:0:0:0:0:0:10|h[Кирка-молот]|h|r",
                 name = "Кирка-молот",
-                count = 7,
+                count = 6,
             },
             {
                 link = "|cffffffff|Hitem:40893:0:0:0:0:0:0:0:10|h[Заостренная кирка]|h|r",
@@ -6440,7 +6440,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796142221,
+            last_update = 1796514138,
             items = {
                 {
                     link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
@@ -6580,12 +6580,12 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:4371:0:0:0:0:0:0:0:10|h[Бронзовая трубка]|h|r",
                     name = "Бронзовая трубка",
-                    count = 46,
+                    count = 40,
                 },
                 {
                     link = "|cffffffff|Hitem:4375:0:0:0:0:0:0:0:10|h[Трещащий бронзовый механизм]|h|r",
                     name = "Трещащий бронзовый механизм",
-                    count = 28,
+                    count = 22,
                 },
                 {
                     link = "|cffffffff|Hitem:4377:0:0:0:0:0:0:0:10|h[Тяжелое взрывчатое вещество]|h|r",
@@ -6635,12 +6635,17 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796142221,
+            last_update = 1796514140,
             items = {
                 {
-                    link = "|cffffffff|Hitem:40892:0:0:0:0:0:0:0:10|h[Кирка-молот]|h|r",
-                    name = "Кирка-молот",
-                    count = 1,
+                    link = "|cffffffff|Hitem:4371:0:0:0:0:0:0:0:10|h[Бронзовая трубка]|h|r",
+                    name = "Бронзовая трубка",
+                    count = 6,
+                },
+                {
+                    link = "|cffffffff|Hitem:4375:0:0:0:0:0:0:0:10|h[Трещащий бронзовый механизм]|h|r",
+                    name = "Трещащий бронзовый механизм",
+                    count = 6,
                 },
             },
         },
