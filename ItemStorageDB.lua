@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796497454
+ItemStorageDB_LastUpdate = 1796498492
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22753,9 +22753,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-04 23:34:34",
+        updated_at = "2026-12-05 21:21:32",
         money = 173936,
-        empty = 60,
+        empty = 62,
         location = "Оргриммар",
         items = {
             {
@@ -22851,7 +22851,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13066:0:0:0:0:0:0:0:10|h[Наплеч Змееубийцы]|h|r",
                 name = "Наплеч Змееубийцы",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13067:0:0:0:0:0:0:0:10|h[Броня гидролиска]|h|r",
@@ -22871,7 +22871,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13073:0:0:0:0:0:0:0:10|h[Шлем Маг-Тола]|h|r",
                 name = "Шлем Маг-Тола",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13074:0:0:0:0:0:0:0:10|h[Поножи осколка голема]|h|r",
@@ -23370,7 +23370,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796419717,
+            last_update = 1796498308,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -23463,11 +23463,6 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
-                    link = "|cff0070dd|Hitem:13066:0:0:0:0:0:0:0:10|h[Наплеч Змееубийцы]|h|r",
-                    name = "Наплеч Змееубийцы",
-                    count = 1,
-                },
-                {
                     link = "|cff0070dd|Hitem:13067:0:0:0:0:0:0:0:10|h[Броня гидролиска]|h|r",
                     name = "Броня гидролиска",
                     count = 2,
@@ -23485,7 +23480,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13073:0:0:0:0:0:0:0:10|h[Шлем Маг-Тола]|h|r",
                     name = "Шлем Маг-Тола",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13074:0:0:0:0:0:0:0:10|h[Поножи осколка голема]|h|r",
@@ -23885,7 +23880,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796419719,
+            last_update = 1796498328,
             items = {
                 {
                     link = "|cff0070dd|Hitem:13010:0:0:0:0:0:0:0:10|h[Набедренники Снопевца]|h|r",
