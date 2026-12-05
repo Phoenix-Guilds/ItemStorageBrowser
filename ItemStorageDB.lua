@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796507777
+ItemStorageDB_LastUpdate = 1796507961
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -7772,8 +7772,8 @@ ItemStorageDB = {
     },
     {
         name = "Кожистая",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-04 23:41:42",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-06 00:59:21",
         money = 324084,
         empty = 105,
         location = "Оргриммар",
@@ -7791,7 +7791,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:38372:0:0:0:0:0:0:0:10|h[Нерубские накладки для поножей]|h|r",
                 name = "Нерубские накладки для поножей",
-                count = 13,
+                count = 12,
             },
             {
                 link = "|cff0070dd|Hitem:44128:0:0:0:0:0:0:0:10|h[Арктический мех]|h|r",
@@ -7806,7 +7806,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:38376:0:0:0:0:0:0:0:10|h[Накладки из толстой борейской кожи]|h|r",
                 name = "Накладки из толстой борейской кожи",
-                count = 15,
+                count = 10,
             },
             {
                 link = "|cffffffff|Hitem:15407:0:0:0:0:0:0:0:10|h[Обработанная грубая шкура]|h|r",
@@ -8110,7 +8110,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796420494,
+            last_update = 1796507871,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12607:0:0:0:0:0:0:0:10|h[Сверкающая многоцветная чешуя]|h|r",
@@ -8365,7 +8365,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796420496,
+            last_update = 1796507917,
             items = {
                 {
                     link = "|cff0070dd|Hitem:29534:0:0:0:0:0:0:0:10|h[Накладки для поножей из шкуры копытня]|h|r",
@@ -8375,7 +8375,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:38372:0:0:0:0:0:0:0:10|h[Нерубские накладки для поножей]|h|r",
                     name = "Нерубские накладки для поножей",
-                    count = 13,
+                    count = 12,
                 },
                 {
                     link = "|cff1eff00|Hitem:34207:0:0:0:0:0:0:0:10|h[Упрочнения для перчаток]|h|r",
@@ -8385,7 +8385,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:38376:0:0:0:0:0:0:0:10|h[Накладки из толстой борейской кожи]|h|r",
                     name = "Накладки из толстой борейской кожи",
-                    count = 15,
+                    count = 10,
                 },
                 {
                     link = "|cffffffff|Hitem:17056:0:0:0:0:0:0:0:10|h[Легкое перышко]|h|r",
