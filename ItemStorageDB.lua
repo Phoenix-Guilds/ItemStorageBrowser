@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796515042
+ItemStorageDB_LastUpdate = 1796515131
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -18127,10 +18127,10 @@ ItemStorageDB = {
     },
     {
         name = "Стартовая",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-06 01:23:18",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-06 02:58:51",
         money = 48852,
-        empty = 80,
+        empty = 81,
         location = "Оргриммар",
         items = {
             {
@@ -18691,7 +18691,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:4577:0:0:0:0:0:0:0:10|h[Компактный дробовик]|h|r",
                 name = "Компактный дробовик",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:4708:0:0:0:0:0:0:0:10|h[Яркий пояс]|h|r",
@@ -18945,7 +18945,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796512988,
+            last_update = 1796515074,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10047:0:0:0:0:0:0:0:10|h[Простой килт]|h|r",
@@ -19490,7 +19490,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796512992,
+            last_update = 1796515099,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
@@ -19675,7 +19675,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:4577:0:0:0:0:0:0:0:10|h[Компактный дробовик]|h|r",
                     name = "Компактный дробовик",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:4777:20319:0:0:0:0:0:0:10|h[Кувалда железного дерева]|h|r",
