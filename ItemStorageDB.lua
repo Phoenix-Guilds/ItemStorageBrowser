@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796493085
+ItemStorageDB_LastUpdate = 1796493611
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9607,10 +9607,10 @@ ItemStorageDB = {
     },
     {
         name = "Мензурочка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-04 23:44:52",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-05 21:00:11",
         money = 188636,
-        empty = 51,
+        empty = 54,
         location = "Оргриммар",
         items = {
             {
@@ -9706,12 +9706,12 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:22829:0:0:0:0:0:0:0:10|h[Гигантский флакон с лечебным зельем]|h|r",
                 name = "Гигантский флакон с лечебным зельем",
-                count = 200,
+                count = 150,
             },
             {
                 link = "|cffffffff|Hitem:22832:0:0:0:0:0:0:0:10|h[Гигантский флакон с зельем маны]|h|r",
                 name = "Гигантский флакон с зельем маны",
-                count = 150,
+                count = 100,
             },
             {
                 link = "|cffffffff|Hitem:2454:0:0:0:0:0:0:0:10|h[Эликсир львиной силы]|h|r",
@@ -9747,11 +9747,6 @@ ItemStorageDB = {
                 link = "|cffffffff|Hitem:28101:0:0:0:0:0:0:0:10|h[Флакон с нестойким зельем маны]|h|r",
                 name = "Флакон с нестойким зельем маны",
                 count = 27,
-            },
-            {
-                link = "|cffffffff|Hitem:28102:0:0:0:0:0:0:0:10|h[Эликсир натиска]|h|r",
-                name = "Эликсир натиска",
-                count = 11,
             },
             {
                 link = "|cffffffff|Hitem:28103:0:0:0:0:0:0:0:10|h[Эликсир адепта]|h|r",
@@ -10035,7 +10030,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796420682,
+            last_update = 1796493584,
             items = {
                 {
                     link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -10116,11 +10111,6 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:2459:0:0:0:0:0:0:0:10|h[Зелье скорости]|h|r",
                     name = "Зелье скорости",
                     count = 20,
-                },
-                {
-                    link = "|cffffffff|Hitem:28102:0:0:0:0:0:0:0:10|h[Эликсир натиска]|h|r",
-                    name = "Эликсир натиска",
-                    count = 11,
                 },
                 {
                     link = "|cffffffff|Hitem:28103:0:0:0:0:0:0:0:10|h[Эликсир адепта]|h|r",
@@ -10360,7 +10350,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796420685,
+            last_update = 1796493596,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
@@ -10395,12 +10385,12 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:22829:0:0:0:0:0:0:0:10|h[Гигантский флакон с лечебным зельем]|h|r",
                     name = "Гигантский флакон с лечебным зельем",
-                    count = 200,
+                    count = 150,
                 },
                 {
                     link = "|cffffffff|Hitem:22832:0:0:0:0:0:0:0:10|h[Гигантский флакон с зельем маны]|h|r",
                     name = "Гигантский флакон с зельем маны",
-                    count = 150,
+                    count = 100,
                 },
                 {
                     link = "|cffffffff|Hitem:2455:0:0:0:0:0:0:0:10|h[Крохотный флакон с зельем маны]|h|r",
