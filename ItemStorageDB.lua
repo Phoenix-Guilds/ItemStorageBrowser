@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796508559
+ItemStorageDB_LastUpdate = 1796508622
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6632,10 +6632,10 @@ ItemStorageDB = {
     },
     {
         name = "Каменюшка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-04 22:10:58",
-        money = 758001,
-        empty = 46,
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-06 01:10:22",
+        money = 761001,
+        empty = 48,
         location = "Оргриммар",
         items = {
             {
@@ -6879,11 +6879,6 @@ ItemStorageDB = {
                 count = 25,
             },
             {
-                link = "|cffffffff|Hitem:2835:0:0:0:0:0:0:0:10|h[Грубый камень]|h|r",
-                name = "Грубый камень",
-                count = 52,
-            },
-            {
                 link = "|cffffffff|Hitem:2836:0:0:0:0:0:0:0:10|h[Необработанный камень]|h|r",
                 name = "Необработанный камень",
                 count = 2,
@@ -6975,7 +6970,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796414998,
+            last_update = 1796508587,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23436:0:0:0:0:0:0:0:10|h[Животворный рубин]|h|r",
@@ -7178,11 +7173,6 @@ ItemStorageDB = {
                     count = 400,
                 },
                 {
-                    link = "|cffffffff|Hitem:2835:0:0:0:0:0:0:0:10|h[Грубый камень]|h|r",
-                    name = "Грубый камень",
-                    count = 52,
-                },
-                {
                     link = "|cffffffff|Hitem:2836:0:0:0:0:0:0:0:10|h[Необработанный камень]|h|r",
                     name = "Необработанный камень",
                     count = 2,
@@ -7220,7 +7210,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796415019,
+            last_update = 1796508600,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41611:0:0:0:0:0:0:0:10|h[Извечная поясная пряжка]|h|r",
