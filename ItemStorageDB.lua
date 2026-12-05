@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796501425
+ItemStorageDB_LastUpdate = 1796502283
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20023,7 +20023,7 @@ ItemStorageDB = {
     {
         name = "Тканюшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-04 23:40:55",
+        updated_at = "2026-12-05 22:24:43",
         money = 150602,
         empty = 110,
         location = "Оргриммар",
@@ -20066,7 +20066,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:14256:0:0:0:0:0:0:0:10|h[Ткань Скверны]|h|r",
                 name = "Ткань Скверны",
-                count = 27,
+                count = 26,
             },
             {
                 link = "|cffffffff|Hitem:21881:0:0:0:0:0:0:0:10|h[Шелковая паутина Пустоты]|h|r",
@@ -20150,7 +20150,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796420448,
+            last_update = 1796501978,
             items = {
                 {
                     link = "|cff1eff00|Hitem:21842:0:0:0:0:0:0:0:10|h[Рулон прочной ткани Пустоты]|h|r",
@@ -20180,7 +20180,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:14256:0:0:0:0:0:0:0:10|h[Ткань Скверны]|h|r",
                     name = "Ткань Скверны",
-                    count = 27,
+                    count = 26,
                 },
                 {
                     link = "|cffffffff|Hitem:21881:0:0:0:0:0:0:0:10|h[Шелковая паутина Пустоты]|h|r",
@@ -20265,7 +20265,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796420450,
+            last_update = 1796502270,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41601:0:0:0:0:0:0:0:10|h[Сияющая чародейская нить]|h|r",
