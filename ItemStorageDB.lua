@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796511687
+ItemStorageDB_LastUpdate = 1796512290
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9218,9 +9218,9 @@ ItemStorageDB = {
     {
         name = "Медяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-06 01:09:19",
+        updated_at = "2026-12-06 02:11:30",
         money = 41967,
-        empty = 132,
+        empty = 134,
         location = "Оргриммар",
         items = {
             {
@@ -9349,11 +9349,6 @@ ItemStorageDB = {
                 count = 874,
             },
             {
-                link = "|cffffffff|Hitem:2840:0:0:0:0:0:0:0:10|h[Медный слиток]|h|r",
-                name = "Медный слиток",
-                count = 100,
-            },
-            {
                 link = "|cffffffff|Hitem:2841:0:0:0:0:0:0:0:10|h[Бронзовый слиток]|h|r",
                 name = "Бронзовый слиток",
                 count = 46,
@@ -9395,7 +9390,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796508505,
+            last_update = 1796511874,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9435,7 +9430,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:2842:0:0:0:0:0:0:0:10|h[Серебряный слиток]|h|r",
                     name = "Серебряный слиток",
-                    count = 555,
+                    count = 500,
                 },
                 {
                     link = "|cff1eff00|Hitem:3577:0:0:0:0:0:0:0:10|h[Золотой слиток]|h|r",
@@ -9565,12 +9560,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796508509,
+            last_update = 1796511876,
             items = {
                 {
-                    link = "|cffffffff|Hitem:2840:0:0:0:0:0:0:0:10|h[Медный слиток]|h|r",
-                    name = "Медный слиток",
-                    count = 100,
+                    link = "|cff1eff00|Hitem:2842:0:0:0:0:0:0:0:10|h[Серебряный слиток]|h|r",
+                    name = "Серебряный слиток",
+                    count = 55,
                 },
             },
         },
