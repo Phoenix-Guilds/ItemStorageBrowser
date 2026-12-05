@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796512471
+ItemStorageDB_LastUpdate = 1796512706
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -5598,7 +5598,7 @@ ItemStorageDB = {
     {
         name = "Извечка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-04 23:43:15",
+        updated_at = "2026-12-06 01:18:26",
         money = 899680,
         empty = 82,
         location = "Оргриммар",
@@ -5766,7 +5766,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:8153:0:0:0:0:0:0:0:10|h[Дикая лоза]|h|r",
                 name = "Дикая лоза",
-                count = 22,
+                count = 10,
             },
             {
                 link = "|cffffffff|Hitem:10286:0:0:0:0:0:0:0:10|h[Сердце дикой природы]|h|r",
@@ -5905,7 +5905,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796420588,
+            last_update = 1796512685,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31079:0:0:0:0:0:0:0:10|h[Переменчивый адамантит]|h|r",
@@ -6030,7 +6030,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:8153:0:0:0:0:0:0:0:10|h[Дикая лоза]|h|r",
                     name = "Дикая лоза",
-                    count = 22,
+                    count = 10,
                 },
                 {
                     link = "|cffffffff|Hitem:10286:0:0:0:0:0:0:0:10|h[Сердце дикой природы]|h|r",
@@ -6165,7 +6165,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796420589,
+            last_update = 1796512694,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
