@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796497171
+ItemStorageDB_LastUpdate = 1796497257
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -3837,8 +3837,8 @@ ItemStorageDB = {
     },
     {
         name = "Дробящая",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-04 22:24:18",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-05 22:00:57",
         money = 158410,
         empty = 132,
         location = "Оргриммар",
@@ -4055,7 +4055,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796415850,
+            last_update = 1796497202,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23197:0:0:0:0:0:0:0:10|h[Идол Луны]|h|r",
@@ -4090,11 +4090,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:31186:0:0:0:0:0:0:0:10|h[Посох дремы Браксиса]|h|r",
                     name = "Посох дремы Браксиса",
-                    count = 2,
-                },
-                {
-                    link = "|cff0070dd|Hitem:31193:0:0:0:0:0:0:0:10|h[Клинок Неутолимой Жажды]|h|r",
-                    name = "Клинок Неутолимой Жажды",
                     count = 2,
                 },
                 {
@@ -4270,8 +4265,13 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796415853,
+            last_update = 1796497224,
             items = {
+                {
+                    link = "|cff0070dd|Hitem:31193:0:0:0:0:0:0:0:10|h[Клинок Неутолимой Жажды]|h|r",
+                    name = "Клинок Неутолимой Жажды",
+                    count = 2,
+                },
             },
         },
     },
