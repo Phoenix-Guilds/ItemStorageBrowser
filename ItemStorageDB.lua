@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796511392
+ItemStorageDB_LastUpdate = 1796511687
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10857,10 +10857,10 @@ ItemStorageDB = {
     },
     {
         name = "Мясушко",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-04 23:44:02",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-06 02:01:27",
         money = 193874,
-        empty = 36,
+        empty = 38,
         location = "Оргриммар",
         items = {
             {
@@ -10952,11 +10952,6 @@ ItemStorageDB = {
                 link = "|cffffffff|Hitem:2672:0:0:0:0:0:0:0:10|h[Жилистая волчатина]|h|r",
                 name = "Жилистая волчатина",
                 count = 41,
-            },
-            {
-                link = "|cffffffff|Hitem:2674:0:0:0:0:0:0:0:10|h[Крабовое мясо]|h|r",
-                name = "Крабовое мясо",
-                count = 7,
             },
             {
                 link = "|cffffffff|Hitem:2675:0:0:0:0:0:0:0:10|h[Клешня краба]|h|r",
@@ -11146,7 +11141,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:5503:0:0:0:0:0:0:0:10|h[Мясо моллюска]|h|r",
                 name = "Мясо моллюска",
-                count = 100,
+                count = 50,
             },
             {
                 link = "|cffffffff|Hitem:5504:0:0:0:0:0:0:0:10|h[Пикантное мясо моллюска]|h|r",
@@ -11175,7 +11170,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796420622,
+            last_update = 1796511667,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11261,11 +11256,6 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:2672:0:0:0:0:0:0:0:10|h[Жилистая волчатина]|h|r",
                     name = "Жилистая волчатина",
                     count = 41,
-                },
-                {
-                    link = "|cffffffff|Hitem:2674:0:0:0:0:0:0:0:10|h[Крабовое мясо]|h|r",
-                    name = "Крабовое мясо",
-                    count = 7,
                 },
                 {
                     link = "|cffffffff|Hitem:2675:0:0:0:0:0:0:0:10|h[Клешня краба]|h|r",
@@ -11440,7 +11430,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:5503:0:0:0:0:0:0:0:10|h[Мясо моллюска]|h|r",
                     name = "Мясо моллюска",
-                    count = 100,
+                    count = 50,
                 },
                 {
                     link = "|cffffffff|Hitem:6889:0:0:0:0:0:0:0:10|h[Небольшое яйцо]|h|r",
@@ -11465,7 +11455,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796420636,
+            last_update = 1796511677,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
