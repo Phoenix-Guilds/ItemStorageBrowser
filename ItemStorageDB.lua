@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796489044
+ItemStorageDB_LastUpdate = 1796493085
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20287,10 +20287,10 @@ ItemStorageDB = {
     },
     {
         name = "Травяная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-04 23:42:45",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-05 20:51:25",
         money = 475064,
-        empty = 101,
+        empty = 104,
         location = "Оргриммар",
         items = {
             {
@@ -20331,7 +20331,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:13464:0:0:0:0:0:0:0:10|h[Золотой сансам]|h|r",
                 name = "Золотой сансам",
-                count = 239,
+                count = 189,
             },
             {
                 link = "|cffffffff|Hitem:13466:0:0:0:0:0:0:0:10|h[Чумоцвет]|h|r",
@@ -20346,12 +20346,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:22785:0:0:0:0:0:0:0:10|h[Сквернопля]|h|r",
                 name = "Сквернопля",
-                count = 59,
-            },
-            {
-                link = "|cffffffff|Hitem:22786:0:0:0:0:0:0:0:10|h[Сияние грез]|h|r",
-                name = "Сияние грез",
-                count = 20,
+                count = 9,
             },
             {
                 link = "|cffffffff|Hitem:22790:0:0:0:0:0:0:0:10|h[Древний лишайник]|h|r",
@@ -20550,7 +20545,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796420557,
+            last_update = 1796493042,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -20575,7 +20570,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:13464:0:0:0:0:0:0:0:10|h[Золотой сансам]|h|r",
                     name = "Золотой сансам",
-                    count = 239,
+                    count = 189,
                 },
                 {
                     link = "|cffffffff|Hitem:13466:0:0:0:0:0:0:0:10|h[Чумоцвет]|h|r",
@@ -20590,12 +20585,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:22785:0:0:0:0:0:0:0:10|h[Сквернопля]|h|r",
                     name = "Сквернопля",
-                    count = 59,
-                },
-                {
-                    link = "|cffffffff|Hitem:22786:0:0:0:0:0:0:0:10|h[Сияние грез]|h|r",
-                    name = "Сияние грез",
-                    count = 20,
+                    count = 9,
                 },
                 {
                     link = "|cffffffff|Hitem:22790:0:0:0:0:0:0:0:10|h[Древний лишайник]|h|r",
@@ -20760,7 +20750,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796420560,
+            last_update = 1796493079,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
