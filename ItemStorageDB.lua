@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796587532
+ItemStorageDB_LastUpdate = 1796587561
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9753,10 +9753,10 @@ ItemStorageDB = {
     {
         name = "Мушкетон",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-06 21:35:39",
+        updated_at = "2026-12-06 22:06:01",
         money = 14062,
         empty = 98,
-        location = "Оргриммар",
+        location = "",
         items = {
             {
                 link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -10155,7 +10155,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796585723,
+            last_update = 1796587542,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
