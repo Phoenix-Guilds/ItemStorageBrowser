@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796598536
+ItemStorageDB_LastUpdate = 1796598649
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -16408,9 +16408,9 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 02:07:43",
+        updated_at = "2026-12-07 02:10:49",
         money = 48852,
-        empty = 85,
+        empty = 84,
         location = "Оргриммар",
         items = {
             {
@@ -16766,6 +16766,11 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:2986:0:0:0:0:0:0:0:10|h[Покрытые письменами кожаные штаны]|h|r",
                 name = "Покрытые письменами кожаные штаны",
+                count = 1,
+            },
+            {
+                link = "|cff1eff00|Hitem:2991:929:0:0:0:0:0:0:10|h[Вороненые сапоги]|h|r",
+                name = "Вороненые сапоги",
                 count = 1,
             },
             {
@@ -17205,7 +17210,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796598420,
+            last_update = 1796598586,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10047:0:0:0:0:0:0:0:10|h[Простой килт]|h|r",
@@ -17488,6 +17493,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cff1eff00|Hitem:2991:929:0:0:0:0:0:0:10|h[Вороненые сапоги]|h|r",
+                    name = "Вороненые сапоги",
+                    count = 1,
+                },
+                {
                     link = "|cff1eff00|Hitem:3066:931:0:0:0:0:0:0:10|h[Яркие перчатки]|h|r",
                     name = "Яркие перчатки",
                     count = 1,
@@ -17730,7 +17740,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796598433,
+            last_update = 1796598640,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
