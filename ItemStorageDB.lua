@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796595218
+ItemStorageDB_LastUpdate = 1796595279
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6033,9 +6033,9 @@ ItemStorageDB = {
     {
         name = "Каменюшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-06 23:18:20",
+        updated_at = "2026-12-07 01:14:39",
         money = 761001,
-        empty = 49,
+        empty = 47,
         location = "Оргриммар",
         items = {
             {
@@ -6279,6 +6279,11 @@ ItemStorageDB = {
                 count = 25,
             },
             {
+                link = "|cffffffff|Hitem:2835:0:0:0:0:0:0:0:10|h[Грубый камень]|h|r",
+                name = "Грубый камень",
+                count = 96,
+            },
+            {
                 link = "|cffffffff|Hitem:2836:0:0:0:0:0:0:0:10|h[Необработанный камень]|h|r",
                 name = "Необработанный камень",
                 count = 19,
@@ -6370,7 +6375,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796588265,
+            last_update = 1796595246,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23436:0:0:0:0:0:0:0:10|h[Животворный рубин]|h|r",
@@ -6610,7 +6615,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796588276,
+            last_update = 1796595266,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41611:0:0:0:0:0:0:0:10|h[Извечная поясная пряжка]|h|r",
@@ -6651,6 +6656,11 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:23528:0:0:0:0:0:0:0:10|h[Точило Скверны]|h|r",
                     name = "Точило Скверны",
                     count = 25,
+                },
+                {
+                    link = "|cffffffff|Hitem:2835:0:0:0:0:0:0:0:10|h[Грубый камень]|h|r",
+                    name = "Грубый камень",
+                    count = 96,
                 },
                 {
                     link = "|cffffffff|Hitem:28420:0:0:0:0:0:0:0:10|h[Грузило Скверны]|h|r",
