@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796598649
+ItemStorageDB_LastUpdate = 1796598720
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6722,10 +6722,10 @@ ItemStorageDB = {
     },
     {
         name = "Карточка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-06 21:52:07",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-07 02:12:00",
         money = 374282,
-        empty = 151,
+        empty = 152,
         location = "Оргриммар",
         items = {
             {
@@ -6864,11 +6864,6 @@ ItemStorageDB = {
                 count = 4,
             },
             {
-                link = "|cff1eff00|Hitem:37163:0:0:0:0:0:0:0:10|h[Колода Разбойников]|h|r",
-                name = "Колода Разбойников",
-                count = 1,
-            },
-            {
                 link = "|cffffffff|Hitem:37140:0:0:0:0:0:0:0:10|h[Туз из колоды Разбойников]|h|r",
                 name = "Туз из колоды Разбойников",
                 count = 41,
@@ -6940,7 +6935,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796586721,
+            last_update = 1796598689,
             items = {
                 {
                     link = "|cff0070dd|Hitem:19230:0:0:0:0:0:0:0:10|h[Двойка из колоды Зверей]|h|r",
@@ -7075,17 +7070,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796586723,
+            last_update = 1796598703,
             items = {
                 {
                     link = "|cff0070dd|Hitem:44158:0:0:0:0:0:0:0:10|h[Колода Демонов]|h|r",
                     name = "Колода Демонов",
                     count = 4,
-                },
-                {
-                    link = "|cff1eff00|Hitem:37163:0:0:0:0:0:0:0:10|h[Колода Разбойников]|h|r",
-                    name = "Колода Разбойников",
-                    count = 1,
                 },
                 {
                     link = "|cffffffff|Hitem:37140:0:0:0:0:0:0:0:10|h[Туз из колоды Разбойников]|h|r",
