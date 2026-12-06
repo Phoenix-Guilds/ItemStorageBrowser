@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796595279
+ItemStorageDB_LastUpdate = 1796595397
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13107,8 +13107,8 @@ ItemStorageDB = {
     },
     {
         name = "Рец",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 00:06:42",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-07 01:16:37",
         money = 64134,
         empty = 11,
         location = "Оргриммар",
@@ -14325,7 +14325,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796594584,
+            last_update = 1796595362,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10605:0:0:0:0:0:0:0:10|h[Чертеж: экстремальные очки магической силы]|h|r",
@@ -15145,7 +15145,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796594593,
+            last_update = 1796595376,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10608:0:0:0:0:0:0:0:10|h[Схема: снайперский прицел]|h|r",
