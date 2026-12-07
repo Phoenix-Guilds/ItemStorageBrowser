@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796677653
+ItemStorageDB_LastUpdate = 1796677860
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9217,21 +9217,21 @@ ItemStorageDB = {
     },
     {
         name = "Ларец",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-08-10 19:52:54",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-07 23:11:00",
         money = 3254,
-        empty = 128,
+        empty = 96,
         location = "Оргриммар",
         items = {
             {
                 link = "|cff1eff00|Hitem:31952:0:0:0:0:0:0:0:10|h[Кориевый сейф]|h|r",
                 name = "Кориевый сейф",
-                count = 10,
+                count = 13,
             },
             {
                 link = "|cff1eff00|Hitem:43622:0:0:0:0:0:0:0:10|h[Сейф из ледяной стали]|h|r",
                 name = "Сейф из ледяной стали",
-                count = 7,
+                count = 10,
             },
             {
                 link = "|cff1eff00|Hitem:4632:0:0:0:0:0:0:0:10|h[Изысканный бронзовый сейф]|h|r",
@@ -9241,42 +9241,42 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:4633:0:0:0:0:0:0:0:10|h[Тяжелый бронзовый сейф]|h|r",
                 name = "Тяжелый бронзовый сейф",
-                count = 10,
+                count = 17,
             },
             {
                 link = "|cff1eff00|Hitem:4634:0:0:0:0:0:0:0:10|h[Железный сейф]|h|r",
                 name = "Железный сейф",
-                count = 5,
+                count = 8,
             },
             {
                 link = "|cff1eff00|Hitem:4636:0:0:0:0:0:0:0:10|h[Прочный железный сейф]|h|r",
                 name = "Прочный железный сейф",
-                count = 4,
+                count = 7,
             },
             {
                 link = "|cff1eff00|Hitem:4637:0:0:0:0:0:0:0:10|h[Стальной сейф]|h|r",
                 name = "Стальной сейф",
-                count = 2,
+                count = 3,
             },
             {
                 link = "|cff1eff00|Hitem:4638:0:0:0:0:0:0:0:10|h[Укрепленный стальной сейф]|h|r",
                 name = "Укрепленный стальной сейф",
-                count = 6,
+                count = 11,
             },
             {
                 link = "|cff1eff00|Hitem:5758:0:0:0:0:0:0:0:10|h[Мифриловый сейф]|h|r",
                 name = "Мифриловый сейф",
-                count = 10,
+                count = 13,
             },
             {
                 link = "|cff1eff00|Hitem:5759:0:0:0:0:0:0:0:10|h[Ториевый сейф]|h|r",
                 name = "Ториевый сейф",
-                count = 9,
+                count = 10,
             },
             {
                 link = "|cff1eff00|Hitem:5760:0:0:0:0:0:0:0:10|h[Этерниевый сейф]|h|r",
                 name = "Этерниевый сейф",
-                count = 3,
+                count = 5,
             },
             {
                 link = "|cffffffff|Hitem:16883:0:0:0:0:0:0:0:10|h[Подержанный ларь]|h|r",
@@ -9293,19 +9293,24 @@ ItemStorageDB = {
                 name = "Прочный ларь",
                 count = 23,
             },
+            {
+                link = "|cffffffff|Hitem:6354:0:0:0:0:0:0:0:10|h[Маленький запертый сундук]|h|r",
+                name = "Маленький запертый сундук",
+                count = 1,
+            },
         },
         bank = {
-            last_update = 1786380769,
+            last_update = 1796677683,
             items = {
                 {
                     link = "|cff1eff00|Hitem:31952:0:0:0:0:0:0:0:10|h[Кориевый сейф]|h|r",
                     name = "Кориевый сейф",
-                    count = 10,
+                    count = 13,
                 },
                 {
                     link = "|cff1eff00|Hitem:43622:0:0:0:0:0:0:0:10|h[Сейф из ледяной стали]|h|r",
                     name = "Сейф из ледяной стали",
-                    count = 7,
+                    count = 10,
                 },
                 {
                     link = "|cff1eff00|Hitem:4632:0:0:0:0:0:0:0:10|h[Изысканный бронзовый сейф]|h|r",
@@ -9315,42 +9320,42 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:4633:0:0:0:0:0:0:0:10|h[Тяжелый бронзовый сейф]|h|r",
                     name = "Тяжелый бронзовый сейф",
-                    count = 10,
+                    count = 17,
                 },
                 {
                     link = "|cff1eff00|Hitem:4634:0:0:0:0:0:0:0:10|h[Железный сейф]|h|r",
                     name = "Железный сейф",
-                    count = 5,
+                    count = 8,
                 },
                 {
                     link = "|cff1eff00|Hitem:4636:0:0:0:0:0:0:0:10|h[Прочный железный сейф]|h|r",
                     name = "Прочный железный сейф",
-                    count = 4,
+                    count = 7,
                 },
                 {
                     link = "|cff1eff00|Hitem:4637:0:0:0:0:0:0:0:10|h[Стальной сейф]|h|r",
                     name = "Стальной сейф",
-                    count = 2,
+                    count = 3,
                 },
                 {
                     link = "|cff1eff00|Hitem:4638:0:0:0:0:0:0:0:10|h[Укрепленный стальной сейф]|h|r",
                     name = "Укрепленный стальной сейф",
-                    count = 6,
+                    count = 11,
                 },
                 {
                     link = "|cff1eff00|Hitem:5758:0:0:0:0:0:0:0:10|h[Мифриловый сейф]|h|r",
                     name = "Мифриловый сейф",
-                    count = 10,
+                    count = 13,
                 },
                 {
                     link = "|cff1eff00|Hitem:5759:0:0:0:0:0:0:0:10|h[Ториевый сейф]|h|r",
                     name = "Ториевый сейф",
-                    count = 9,
+                    count = 10,
                 },
                 {
                     link = "|cff1eff00|Hitem:5760:0:0:0:0:0:0:0:10|h[Этерниевый сейф]|h|r",
                     name = "Этерниевый сейф",
-                    count = 3,
+                    count = 5,
                 },
                 {
                     link = "|cffffffff|Hitem:16883:0:0:0:0:0:0:0:10|h[Подержанный ларь]|h|r",
@@ -9367,10 +9372,15 @@ ItemStorageDB = {
                     name = "Прочный ларь",
                     count = 23,
                 },
+                {
+                    link = "|cffffffff|Hitem:6354:0:0:0:0:0:0:0:10|h[Маленький запертый сундук]|h|r",
+                    name = "Маленький запертый сундук",
+                    count = 1,
+                },
             },
         },
         bags = {
-            last_update = 1786380770,
+            last_update = 1796677850,
             items = {
             },
         },
