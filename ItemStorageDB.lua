@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796671341
+ItemStorageDB_LastUpdate = 1796672256
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20427,8 +20427,8 @@ ItemStorageDB = {
     },
     {
         name = "Шмотный",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 22:11:32",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-07 21:37:36",
         money = 336703,
         empty = 79,
         location = "Оргриммар",
@@ -21350,7 +21350,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796670667,
+            last_update = 1796672120,
             items = {
                 {
                     link = "|cff0070dd|Hitem:28494:0:0:0:0:0:-52:41:10|h[Наголенники ворона-стража с символом похода]|h|r",
@@ -22170,7 +22170,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796670681,
+            last_update = 1796672242,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31136:0:0:0:0:0:0:0:10|h[Кираса отражения клинков]|h|r",
