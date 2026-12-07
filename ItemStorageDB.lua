@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796631702
+ItemStorageDB_LastUpdate = 1796631734
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -21203,9 +21203,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 03:52:00",
+        updated_at = "2026-12-07 11:22:14",
         money = 173936,
-        empty = 69,
+        empty = 67,
         location = "Оргриммар",
         items = {
             {
@@ -21221,7 +21221,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:12982:0:0:0:0:0:0:0:10|h[Окованные серебром прочные ботинки]|h|r",
                 name = "Окованные серебром прочные ботинки",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:12987:0:0:0:0:0:0:0:10|h[Темнотканые брюки]|h|r",
@@ -21616,7 +21616,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:2277:0:0:0:0:0:0:0:10|h[Поножи некроманта]|h|r",
                 name = "Поножи некроманта",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:2314:0:0:0:0:0:0:0:10|h[Укрепленный кожаный доспех]|h|r",
@@ -21815,7 +21815,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796604574,
+            last_update = 1796631727,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -21830,7 +21830,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:12982:0:0:0:0:0:0:0:10|h[Окованные серебром прочные ботинки]|h|r",
                     name = "Окованные серебром прочные ботинки",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:12987:0:0:0:0:0:0:0:10|h[Темнотканые брюки]|h|r",
@@ -22215,7 +22215,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:2277:0:0:0:0:0:0:0:10|h[Поножи некроманта]|h|r",
                     name = "Поножи некроманта",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:2314:0:0:0:0:0:0:0:10|h[Укрепленный кожаный доспех]|h|r",
@@ -22325,7 +22325,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796604676,
+            last_update = 1796631728,
             items = {
                 {
                     link = "|cff0070dd|Hitem:13010:0:0:0:0:0:0:0:10|h[Набедренники Снопевца]|h|r",
