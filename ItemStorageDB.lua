@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796633500
+ItemStorageDB_LastUpdate = 1796633534
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22613,15 +22613,15 @@ ItemStorageDB = {
     {
         name = "Ювелирная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 11:46:03",
+        updated_at = "2026-12-07 11:52:14",
         money = 194111,
-        empty = 53,
+        empty = 50,
         location = "Оргриммар",
         items = {
             {
                 link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
                 name = "Сила Утера",
-                count = 3,
+                count = 4,
             },
             {
                 link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -22676,7 +22676,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13093:0:0:0:0:0:0:0:10|h[Кольцо тлеющих углей]|h|r",
                 name = "Кольцо тлеющих углей",
-                count = 4,
+                count = 5,
             },
             {
                 link = "|cff0070dd|Hitem:13094:0:0:0:0:0:0:0:10|h[Самоцвет Королевы]|h|r",
@@ -22801,7 +22801,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:5266:0:0:0:0:0:0:0:10|h[Око Адегуса]|h|r",
                 name = "Око Адегуса",
-                count = 4,
+                count = 5,
             },
             {
                 link = "|cff0070dd|Hitem:7734:0:0:0:0:0:0:0:10|h[Сумка Шести Демонов]|h|r",
@@ -23060,7 +23060,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796633157,
+            last_update = 1796633528,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -23080,7 +23080,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13093:0:0:0:0:0:0:0:10|h[Кольцо тлеющих углей]|h|r",
                     name = "Кольцо тлеющих углей",
-                    count = 4,
+                    count = 5,
                 },
                 {
                     link = "|cff0070dd|Hitem:13094:0:0:0:0:0:0:0:10|h[Самоцвет Королевы]|h|r",
@@ -23185,7 +23185,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:5266:0:0:0:0:0:0:0:10|h[Око Адегуса]|h|r",
                     name = "Око Адегуса",
-                    count = 4,
+                    count = 5,
                 },
                 {
                     link = "|cff1eff00|Hitem:11984:0:0:0:0:0:847:0:10|h[Кобальтовое кольцо со знаком орла]|h|r",
@@ -23360,12 +23360,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796633157,
+            last_update = 1796633529,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
                     name = "Сила Утера",
-                    count = 3,
+                    count = 4,
                 },
                 {
                     link = "|cff0070dd|Hitem:13002:0:0:0:0:0:0:0:10|h[Подвеска леди Ализабет]|h|r",
