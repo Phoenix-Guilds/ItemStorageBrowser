@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796633163
+ItemStorageDB_LastUpdate = 1796633197
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -21268,9 +21268,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 11:43:06",
+        updated_at = "2026-12-07 11:46:37",
         money = 173936,
-        empty = 58,
+        empty = 56,
         location = "Оргриммар",
         items = {
             {
@@ -21366,7 +21366,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13066:0:0:0:0:0:0:0:10|h[Наплеч Змееубийцы]|h|r",
                 name = "Наплеч Змееубийцы",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13067:0:0:0:0:0:0:0:10|h[Броня гидролиска]|h|r",
@@ -21496,7 +21496,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13118:0:0:0:0:0:0:0:10|h[Змеиный кушак]|h|r",
                 name = "Змеиный кушак",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13119:0:0:0:0:0:0:0:10|h[Зачарованные наручи кодо]|h|r",
@@ -21890,7 +21890,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796632980,
+            last_update = 1796633189,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -22410,7 +22410,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796632980,
+            last_update = 1796633190,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12994:0:0:0:0:0:0:0:10|h[Рукавицы Торбии]|h|r",
@@ -22430,6 +22430,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13066:0:0:0:0:0:0:0:10|h[Наплеч Змееубийцы]|h|r",
                     name = "Наплеч Змееубийцы",
+                    count = 2,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13118:0:0:0:0:0:0:0:10|h[Змеиный кушак]|h|r",
+                    name = "Змеиный кушак",
                     count = 1,
                 },
                 {
