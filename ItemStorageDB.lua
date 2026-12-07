@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796657521
+ItemStorageDB_LastUpdate = 1796659365
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -16498,9 +16498,9 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 11:31:46",
+        updated_at = "2026-12-07 19:02:45",
         money = 48852,
-        empty = 65,
+        empty = 66,
         location = "Оргриммар",
         items = {
             {
@@ -16522,11 +16522,6 @@ ItemStorageDB = {
                 link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
                 name = "Малый магический жезл",
                 count = 2,
-            },
-            {
-                link = "|cff1eff00|Hitem:11288:0:0:0:0:0:0:0:10|h[Большой магический жезл]|h|r",
-                name = "Большой магический жезл",
-                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:11304:0:0:0:0:0:0:0:10|h[Тонкий длинный лук]|h|r",
@@ -17365,7 +17360,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796632286,
+            last_update = 1796659291,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10047:0:0:0:0:0:0:0:10|h[Простой килт]|h|r",
@@ -17895,17 +17890,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796632288,
+            last_update = 1796659294,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
                     name = "Малый магический жезл",
                     count = 2,
-                },
-                {
-                    link = "|cff1eff00|Hitem:11288:0:0:0:0:0:0:0:10|h[Большой магический жезл]|h|r",
-                    name = "Большой магический жезл",
-                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:11304:0:0:0:0:0:0:0:10|h[Тонкий длинный лук]|h|r",
