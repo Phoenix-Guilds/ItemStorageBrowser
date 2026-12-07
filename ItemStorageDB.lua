@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796633197
+ItemStorageDB_LastUpdate = 1796633241
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -3843,9 +3843,9 @@ ItemStorageDB = {
     {
         name = "Дробящая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 11:41:39",
+        updated_at = "2026-12-07 11:47:21",
         money = 158410,
-        empty = 135,
+        empty = 134,
         location = "Оргриммар",
         items = {
             {
@@ -4026,7 +4026,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:37824:0:0:0:0:0:0:0:10|h[Рунический драконий жезл Гвинета]|h|r",
                 name = "Рунический драконий жезл Гвинета",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:41245:0:0:0:0:0:0:0:10|h[Смертоносный саронитовый кортик]|h|r",
@@ -4050,7 +4050,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796632891,
+            last_update = 1796633233,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23197:0:0:0:0:0:0:0:10|h[Идол Луны]|h|r",
@@ -4230,7 +4230,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:37824:0:0:0:0:0:0:0:10|h[Рунический драконий жезл Гвинета]|h|r",
                     name = "Рунический драконий жезл Гвинета",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:41245:0:0:0:0:0:0:0:10|h[Смертоносный саронитовый кортик]|h|r",
@@ -4255,7 +4255,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796632892,
+            last_update = 1796633235,
             items = {
             },
         },
