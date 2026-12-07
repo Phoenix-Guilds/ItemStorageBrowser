@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796632168
+ItemStorageDB_LastUpdate = 1796632203
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -8578,7 +8578,7 @@ ItemStorageDB = {
     {
         name = "Медяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 11:17:53",
+        updated_at = "2026-12-07 11:30:03",
         money = 41967,
         empty = 133,
         location = "Оргриммар",
@@ -8676,7 +8676,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:23424:0:0:0:0:0:0:0:10|h[Руда оскверненного железа]|h|r",
                 name = "Руда оскверненного железа",
-                count = 295,
+                count = 300,
             },
             {
                 link = "|cffffffff|Hitem:23425:0:0:0:0:0:0:0:10|h[Адамантитовая руда]|h|r",
@@ -8755,7 +8755,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796631467,
+            last_update = 1796632197,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -8850,7 +8850,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:23424:0:0:0:0:0:0:0:10|h[Руда оскверненного железа]|h|r",
                     name = "Руда оскверненного железа",
-                    count = 295,
+                    count = 300,
                 },
                 {
                     link = "|cffffffff|Hitem:23425:0:0:0:0:0:0:0:10|h[Адамантитовая руда]|h|r",
@@ -8930,7 +8930,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796631468,
+            last_update = 1796632198,
             items = {
             },
         },
