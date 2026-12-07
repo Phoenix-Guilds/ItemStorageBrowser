@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796632203
+ItemStorageDB_LastUpdate = 1796632231
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6053,7 +6053,7 @@ ItemStorageDB = {
     {
         name = "Каменюшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 11:17:26",
+        updated_at = "2026-12-07 11:30:31",
         money = 761001,
         empty = 45,
         location = "Оргриммар",
@@ -6256,7 +6256,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:7910:0:0:0:0:0:0:0:10|h[Звездный рубин]|h|r",
                 name = "Звездный рубин",
-                count = 116,
+                count = 117,
             },
             {
                 link = "|cff1eff00|Hitem:7967:0:0:0:0:0:0:0:10|h[Мифриловый шип для щита]|h|r",
@@ -6395,7 +6395,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796631440,
+            last_update = 1796632224,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23436:0:0:0:0:0:0:0:10|h[Животворный рубин]|h|r",
@@ -6580,7 +6580,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:7910:0:0:0:0:0:0:0:10|h[Звездный рубин]|h|r",
                     name = "Звездный рубин",
-                    count = 116,
+                    count = 117,
                 },
                 {
                     link = "|cff1eff00|Hitem:818:0:0:0:0:0:0:0:10|h[Тигровый глаз]|h|r",
@@ -6640,7 +6640,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796631440,
+            last_update = 1796632225,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41611:0:0:0:0:0:0:0:10|h[Извечная поясная пряжка]|h|r",
