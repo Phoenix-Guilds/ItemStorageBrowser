@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796677860
+ItemStorageDB_LastUpdate = 1796679015
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23018,9 +23018,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 22:54:04",
+        updated_at = "2026-12-07 23:30:15",
         money = 173936,
-        empty = 60,
+        empty = 63,
         location = "Оргриммар",
         items = {
             {
@@ -23116,7 +23116,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13067:0:0:0:0:0:0:0:10|h[Броня гидролиска]|h|r",
                 name = "Броня гидролиска",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13071:0:0:0:0:0:0:0:10|h[Латная боевая перчатка Хаку]|h|r",
@@ -23611,12 +23611,12 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:14551:0:0:0:0:0:0:0:10|h[Боевые рукавицы виртуоза клинка]|h|r",
                 name = "Боевые рукавицы виртуоза клинка",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cffa335ee|Hitem:14552:0:0:0:0:0:0:0:10|h[Тюремное наплечье]|h|r",
                 name = "Тюремное наплечье",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cffa335ee|Hitem:14553:0:0:0:0:0:0:0:10|h[Кушак милосердия]|h|r",
@@ -23640,7 +23640,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796676836,
+            last_update = 1796678982,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -23730,7 +23730,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13067:0:0:0:0:0:0:0:10|h[Броня гидролиска]|h|r",
                     name = "Броня гидролиска",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13071:0:0:0:0:0:0:0:10|h[Латная боевая перчатка Хаку]|h|r",
@@ -24140,7 +24140,7 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:14551:0:0:0:0:0:0:0:10|h[Боевые рукавицы виртуоза клинка]|h|r",
                     name = "Боевые рукавицы виртуоза клинка",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cffa335ee|Hitem:14553:0:0:0:0:0:0:0:10|h[Кушак милосердия]|h|r",
@@ -24165,7 +24165,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796676838,
+            last_update = 1796678999,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12994:0:0:0:0:0:0:0:10|h[Рукавицы Торбии]|h|r",
@@ -24310,7 +24310,7 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:14552:0:0:0:0:0:0:0:10|h[Тюремное наплечье]|h|r",
                     name = "Тюремное наплечье",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cffa335ee|Hitem:1981:0:0:0:0:0:0:0:10|h[Кольчужный ледяной жакет]|h|r",
