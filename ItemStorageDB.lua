@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796677125
+ItemStorageDB_LastUpdate = 1796677162
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -5663,9 +5663,9 @@ ItemStorageDB = {
     {
         name = "Извечка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 20:51:16",
+        updated_at = "2026-12-07 22:59:22",
         money = 899680,
-        empty = 81,
+        empty = 80,
         location = "Оргриммар",
         items = {
             {
@@ -5856,7 +5856,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:22575:0:0:0:0:0:0:0:10|h[Частица Жизни]|h|r",
                 name = "Частица Жизни",
-                count = 430,
+                count = 480,
             },
             {
                 link = "|cffffffff|Hitem:22576:0:0:0:0:0:0:0:10|h[Частица Маны]|h|r",
@@ -5871,7 +5871,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:22578:0:0:0:0:0:0:0:10|h[Частица Воды]|h|r",
                 name = "Частица Воды",
-                count = 104,
+                count = 105,
             },
             {
                 link = "|cffffffff|Hitem:37700:0:0:0:0:0:0:0:10|h[Кристаллизованный воздух]|h|r",
@@ -5965,7 +5965,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796669438,
+            last_update = 1796677154,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31079:0:0:0:0:0:0:0:10|h[Переменчивый адамантит]|h|r",
@@ -6115,7 +6115,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:22575:0:0:0:0:0:0:0:10|h[Частица Жизни]|h|r",
                     name = "Частица Жизни",
-                    count = 430,
+                    count = 480,
                 },
                 {
                     link = "|cffffffff|Hitem:22576:0:0:0:0:0:0:0:10|h[Частица Маны]|h|r",
@@ -6130,7 +6130,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:22578:0:0:0:0:0:0:0:10|h[Частица Воды]|h|r",
                     name = "Частица Воды",
-                    count = 104,
+                    count = 105,
                 },
                 {
                     link = "|cffffffff|Hitem:37700:0:0:0:0:0:0:0:10|h[Кристаллизованный воздух]|h|r",
@@ -6220,7 +6220,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796669464,
+            last_update = 1796677157,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
