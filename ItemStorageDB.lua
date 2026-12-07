@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796633783
+ItemStorageDB_LastUpdate = 1796633797
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -19458,9 +19458,9 @@ ItemStorageDB = {
     {
         name = "Шмотный",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 11:51:40",
+        updated_at = "2026-12-07 11:56:37",
         money = 336703,
-        empty = 79,
+        empty = 78,
         location = "Оргриммар",
         items = {
             {
@@ -19526,6 +19526,11 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:31148:0:0:0:0:0:0:0:10|h[Наплеч из шкуры демона]|h|r",
                 name = "Наплеч из шкуры демона",
+                count = 1,
+            },
+            {
+                link = "|cff0070dd|Hitem:31149:0:0:0:0:0:0:0:10|h[Перчатки столпотворения]|h|r",
+                name = "Перчатки столпотворения",
                 count = 1,
             },
             {
@@ -20380,7 +20385,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796633493,
+            last_update = 1796633790,
             items = {
                 {
                     link = "|cff0070dd|Hitem:28494:0:0:0:0:0:-52:41:10|h[Наголенники ворона-стража с символом похода]|h|r",
@@ -21215,7 +21220,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796633494,
+            last_update = 1796633790,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31136:0:0:0:0:0:0:0:10|h[Кираса отражения клинков]|h|r",
@@ -21230,6 +21235,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:31145:0:0:0:0:0:0:0:10|h[Головной убор спящего]|h|r",
                     name = "Головной убор спящего",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:31149:0:0:0:0:0:0:0:10|h[Перчатки столпотворения]|h|r",
+                    name = "Перчатки столпотворения",
                     count = 1,
                 },
                 {
