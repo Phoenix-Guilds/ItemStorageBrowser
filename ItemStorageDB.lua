@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796685057
+ItemStorageDB_LastUpdate = 1796685466
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -24168,9 +24168,9 @@ ItemStorageDB = {
     {
         name = "Ювелирная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 18:32:01",
+        updated_at = "2026-12-08 02:17:46",
         money = 194111,
-        empty = 53,
+        empty = 54,
         location = "Оргриммар",
         items = {
             {
@@ -24479,11 +24479,6 @@ ItemStorageDB = {
                 count = 2,
             },
             {
-                link = "|cff1eff00|Hitem:20950:0:0:0:0:0:0:0:10|h[Подвеска Агатового Щита]|h|r",
-                name = "Подвеска Агатового Щита",
-                count = 1,
-            },
-            {
                 link = "|cff1eff00|Hitem:20955:0:0:0:0:0:0:0:10|h[Кольцо золотого дракона]|h|r",
                 name = "Кольцо золотого дракона",
                 count = 2,
@@ -24610,7 +24605,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796657476,
+            last_update = 1796685420,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -24910,7 +24905,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796657489,
+            last_update = 1796685435,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
@@ -25016,11 +25011,6 @@ ItemStorageDB = {
                     link = "|cff1eff00|Hitem:20909:0:0:0:0:0:0:0:10|h[Варварский железный ошейник]|h|r",
                     name = "Варварский железный ошейник",
                     count = 2,
-                },
-                {
-                    link = "|cff1eff00|Hitem:20950:0:0:0:0:0:0:0:10|h[Подвеска Агатового Щита]|h|r",
-                    name = "Подвеска Агатового Щита",
-                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:21764:0:0:0:0:0:0:0:10|h[Рубиновая подвеска огня]|h|r",
