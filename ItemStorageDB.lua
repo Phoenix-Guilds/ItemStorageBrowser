@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796633271
+ItemStorageDB_LastUpdate = 1796633465
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -3843,9 +3843,9 @@ ItemStorageDB = {
     {
         name = "Дробящая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 11:47:21",
+        updated_at = "2026-12-07 11:51:05",
         money = 158410,
-        empty = 134,
+        empty = 132,
         location = "Оргриммар",
         items = {
             {
@@ -3871,7 +3871,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:31142:0:0:0:0:0:0:0:10|h[Клинок обретенного знания]|h|r",
                 name = "Клинок обретенного знания",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:31153:0:0:0:0:0:0:0:10|h[Топор Легиона]|h|r",
@@ -3882,6 +3882,11 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:31186:0:0:0:0:0:0:0:10|h[Посох дремы Браксиса]|h|r",
                 name = "Посох дремы Браксиса",
                 count = 2,
+            },
+            {
+                link = "|cff0070dd|Hitem:31193:0:0:0:0:0:0:0:10|h[Клинок Неутолимой Жажды]|h|r",
+                name = "Клинок Неутолимой Жажды",
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:31200:0:0:0:0:0:0:0:10|h[Щит своенравного пехотинца]|h|r",
@@ -4050,7 +4055,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796633233,
+            last_update = 1796633455,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23197:0:0:0:0:0:0:0:10|h[Идол Луны]|h|r",
@@ -4075,7 +4080,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:31142:0:0:0:0:0:0:0:10|h[Клинок обретенного знания]|h|r",
                     name = "Клинок обретенного знания",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:31153:0:0:0:0:0:0:0:10|h[Топор Легиона]|h|r",
@@ -4086,6 +4091,11 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:31186:0:0:0:0:0:0:0:10|h[Посох дремы Браксиса]|h|r",
                     name = "Посох дремы Браксиса",
                     count = 2,
+                },
+                {
+                    link = "|cff0070dd|Hitem:31193:0:0:0:0:0:0:0:10|h[Клинок Неутолимой Жажды]|h|r",
+                    name = "Клинок Неутолимой Жажды",
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:31200:0:0:0:0:0:0:0:10|h[Щит своенравного пехотинца]|h|r",
@@ -4255,7 +4265,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796633235,
+            last_update = 1796633455,
             items = {
             },
         },
