@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796671281
+ItemStorageDB_LastUpdate = 1796671341
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -3853,7 +3853,7 @@ ItemStorageDB = {
     {
         name = "Дробящая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 11:56:23",
+        updated_at = "2026-12-07 22:22:21",
         money = 158410,
         empty = 131,
         location = "Оргриммар",
@@ -4065,7 +4065,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796633763,
+            last_update = 1796671321,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23197:0:0:0:0:0:0:0:10|h[Идол Луны]|h|r",
@@ -4151,11 +4151,6 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:31304:0:0:0:0:0:0:0:10|h[Сосредоточитель Сущности]|h|r",
                     name = "Сосредоточитель Сущности",
                     count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:31305:0:0:0:0:0:0:0:10|h[Резец Цеда]|h|r",
-                    name = "Резец Цеда",
-                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:31308:0:0:0:0:0:0:0:10|h[Предвестник Смерти]|h|r",
@@ -4275,8 +4270,13 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796633764,
+            last_update = 1796671324,
             items = {
+                {
+                    link = "|cff0070dd|Hitem:31305:0:0:0:0:0:0:0:10|h[Резец Цеда]|h|r",
+                    name = "Резец Цеда",
+                    count = 2,
+                },
             },
         },
     },
