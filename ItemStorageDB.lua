@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796632945
+ItemStorageDB_LastUpdate = 1796632986
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -21268,9 +21268,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 11:35:56",
+        updated_at = "2026-12-07 11:43:06",
         money = 173936,
-        empty = 59,
+        empty = 58,
         location = "Оргриммар",
         items = {
             {
@@ -21561,7 +21561,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13135:0:0:0:0:0:0:0:10|h[Властные боевые наручи]|h|r",
                 name = "Властные боевые наручи",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13144:0:0:0:0:0:0:0:10|h[Пояс безмятежности]|h|r",
@@ -21890,7 +21890,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796632549,
+            last_update = 1796632980,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -22410,7 +22410,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796632551,
+            last_update = 1796632980,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12994:0:0:0:0:0:0:0:10|h[Рукавицы Торбии]|h|r",
@@ -22445,6 +22445,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13130:0:0:0:0:0:0:0:10|h[Набедренники Ветрокрылых]|h|r",
                     name = "Набедренники Ветрокрылых",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13135:0:0:0:0:0:0:0:10|h[Властные боевые наручи]|h|r",
+                    name = "Властные боевые наручи",
                     count = 1,
                 },
                 {
