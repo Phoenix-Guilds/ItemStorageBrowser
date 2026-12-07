@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796632583
+ItemStorageDB_LastUpdate = 1796632616
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -3842,10 +3842,10 @@ ItemStorageDB = {
     },
     {
         name = "Дробящая",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-06 02:49:24",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-07 11:36:56",
         money = 158410,
-        empty = 138,
+        empty = 136,
         location = "Оргриммар",
         items = {
             {
@@ -3976,7 +3976,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:37806:0:0:0:0:0:0:0:10|h[Аномальный посох Забры]|h|r",
                 name = "Аномальный посох Забры",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:37807:0:0:0:0:0:0:0:10|h[Заостренный мечелом Линдии]|h|r",
@@ -4001,7 +4001,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:37811:0:0:0:0:0:0:0:10|h[Увещеватель капитана Карвера]|h|r",
                 name = "Увещеватель капитана Карвера",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:37812:0:0:0:0:0:0:0:10|h[Сокрушитель из окаменелого железного дерева]|h|r",
@@ -4045,7 +4045,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796518147,
+            last_update = 1796632609,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23203:0:0:0:0:0:0:0:10|h[Манускрипт страсти]|h|r",
@@ -4175,7 +4175,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:37806:0:0:0:0:0:0:0:10|h[Аномальный посох Забры]|h|r",
                     name = "Аномальный посох Забры",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:37807:0:0:0:0:0:0:0:10|h[Заостренный мечелом Линдии]|h|r",
@@ -4200,7 +4200,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:37811:0:0:0:0:0:0:0:10|h[Увещеватель капитана Карвера]|h|r",
                     name = "Увещеватель капитана Карвера",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:37812:0:0:0:0:0:0:0:10|h[Сокрушитель из окаменелого железного дерева]|h|r",
@@ -4245,7 +4245,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796518160,
+            last_update = 1796632611,
             items = {
             },
         },
