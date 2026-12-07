@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796686276
+ItemStorageDB_LastUpdate = 1796686364
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13687,10 +13687,10 @@ ItemStorageDB = {
     },
     {
         name = "Ожерельная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 22:52:34",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-08 02:32:44",
         money = 13785,
-        empty = 123,
+        empty = 124,
         location = "Оргриммар",
         items = {
             {
@@ -13761,7 +13761,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:31277:0:0:0:0:0:0:0:10|h[Кольцо землепроходца]|h|r",
                 name = "Кольцо землепроходца",
-                count = 3,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:31290:0:0:0:0:0:0:0:10|h[Кольцо власти]|h|r",
@@ -13910,7 +13910,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796669670,
+            last_update = 1796686293,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31147:0:0:0:0:0:0:0:10|h[Подвеска Хитрости]|h|r",
@@ -13975,7 +13975,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:31277:0:0:0:0:0:0:0:10|h[Кольцо землепроходца]|h|r",
                     name = "Кольцо землепроходца",
-                    count = 3,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:31290:0:0:0:0:0:0:0:10|h[Кольцо власти]|h|r",
@@ -14125,7 +14125,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796676729,
+            last_update = 1796686320,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31194:0:0:0:0:0:-40:31:10|h[Боевые бусы Благословения Гроннов с меткой преступника]|h|r",
