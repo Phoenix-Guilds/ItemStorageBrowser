@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796633241
+ItemStorageDB_LastUpdate = 1796633271
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -19438,9 +19438,9 @@ ItemStorageDB = {
     {
         name = "Шмотный",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 11:37:38",
+        updated_at = "2026-12-07 11:47:51",
         money = 336703,
-        empty = 81,
+        empty = 80,
         location = "Оргриммар",
         items = {
             {
@@ -19496,6 +19496,11 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:31143:0:0:0:0:0:0:0:10|h[Накидка безумия]|h|r",
                 name = "Накидка безумия",
+                count = 1,
+            },
+            {
+                link = "|cff0070dd|Hitem:31145:0:0:0:0:0:0:0:10|h[Головной убор спящего]|h|r",
+                name = "Головной убор спящего",
                 count = 1,
             },
             {
@@ -20350,7 +20355,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796632640,
+            last_update = 1796633263,
             items = {
                 {
                     link = "|cff0070dd|Hitem:28494:0:0:0:0:0:-52:41:10|h[Наголенники ворона-стража с символом похода]|h|r",
@@ -21185,7 +21190,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796632641,
+            last_update = 1796633264,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31136:0:0:0:0:0:0:0:10|h[Кираса отражения клинков]|h|r",
@@ -21195,6 +21200,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:31140:0:0:0:0:0:0:0:10|h[Плащ пустоты]|h|r",
                     name = "Плащ пустоты",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:31145:0:0:0:0:0:0:0:10|h[Головной убор спящего]|h|r",
+                    name = "Головной убор спящего",
                     count = 1,
                 },
                 {
