@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796614409
+ItemStorageDB_LastUpdate = 1796614490
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -16448,9 +16448,9 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 06:31:15",
+        updated_at = "2026-12-07 06:34:50",
         money = 48852,
-        empty = 89,
+        empty = 90,
         location = "Оргриммар",
         items = {
             {
@@ -16731,11 +16731,6 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:15512:929:0:0:0:0:1184:0:10|h[Щит рубаки со знаком медведя]|h|r",
                 name = "Щит рубаки со знаком медведя",
-                count = 1,
-            },
-            {
-                link = "|cff1eff00|Hitem:15526:884:0:0:0:0:1184:0:10|h[Накидка часового со знаком медведя]|h|r",
-                name = "Накидка часового со знаком медведя",
                 count = 1,
             },
             {
@@ -17235,7 +17230,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796614220,
+            last_update = 1796614442,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10047:0:0:0:0:0:0:0:10|h[Простой килт]|h|r",
@@ -17450,11 +17445,6 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:15512:929:0:0:0:0:1184:0:10|h[Щит рубаки со знаком медведя]|h|r",
                     name = "Щит рубаки со знаком медведя",
-                    count = 1,
-                },
-                {
-                    link = "|cff1eff00|Hitem:15526:884:0:0:0:0:1184:0:10|h[Накидка часового со знаком медведя]|h|r",
-                    name = "Накидка часового со знаком медведя",
                     count = 1,
                 },
                 {
@@ -17750,7 +17740,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796614236,
+            last_update = 1796614455,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
