@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796633030
+ItemStorageDB_LastUpdate = 1796633163
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22578,9 +22578,9 @@ ItemStorageDB = {
     {
         name = "Ювелирная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 11:43:50",
+        updated_at = "2026-12-07 11:46:03",
         money = 194111,
-        empty = 54,
+        empty = 53,
         location = "Оргриммар",
         items = {
             {
@@ -22626,7 +22626,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13088:0:0:0:0:0:0:0:10|h[Оберег Газлова]|h|r",
                 name = "Оберег Газлова",
-                count = 3,
+                count = 4,
             },
             {
                 link = "|cff0070dd|Hitem:13089:0:0:0:0:0:0:0:10|h[Подвеска Скиби]|h|r",
@@ -23025,7 +23025,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796633011,
+            last_update = 1796633157,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -23325,7 +23325,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796633012,
+            last_update = 1796633157,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
@@ -23355,7 +23355,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13088:0:0:0:0:0:0:0:10|h[Оберег Газлова]|h|r",
                     name = "Оберег Газлова",
-                    count = 3,
+                    count = 4,
                 },
                 {
                     link = "|cff0070dd|Hitem:13089:0:0:0:0:0:0:0:10|h[Подвеска Скиби]|h|r",
