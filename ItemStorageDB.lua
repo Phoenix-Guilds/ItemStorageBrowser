@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796632231
+ItemStorageDB_LastUpdate = 1796632306
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -16398,9 +16398,9 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 11:19:24",
+        updated_at = "2026-12-07 11:31:46",
         money = 48852,
-        empty = 68,
+        empty = 65,
         location = "Оргриммар",
         items = {
             {
@@ -16909,6 +16909,11 @@ ItemStorageDB = {
                 count = 1,
             },
             {
+                link = "|cff1eff00|Hitem:4249:0:0:0:0:0:0:0:10|h[Темный кожаный пояс]|h|r",
+                name = "Темный кожаный пояс",
+                count = 2,
+            },
+            {
                 link = "|cff1eff00|Hitem:4314:0:0:0:0:0:0:0:10|h[Шерстяные наплечники с двойным швом]|h|r",
                 name = "Шерстяные наплечники с двойным швом",
                 count = 1,
@@ -17021,7 +17026,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:5207:0:0:0:0:0:0:0:10|h[Матовый жезл]|h|r",
                 name = "Матовый жезл",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff1eff00|Hitem:5212:0:0:0:0:0:0:0:10|h[Пылающий жезл]|h|r",
@@ -17260,7 +17265,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796631556,
+            last_update = 1796632286,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10047:0:0:0:0:0:0:0:10|h[Простой килт]|h|r",
@@ -17638,6 +17643,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cff1eff00|Hitem:5207:0:0:0:0:0:0:0:10|h[Матовый жезл]|h|r",
+                    name = "Матовый жезл",
+                    count = 1,
+                },
+                {
                     link = "|cff1eff00|Hitem:5958:0:0:0:0:0:0:0:10|h[Тонкие кожаные штаны]|h|r",
                     name = "Тонкие кожаные штаны",
                     count = 1,
@@ -17785,7 +17795,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796631556,
+            last_update = 1796632288,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
@@ -17966,6 +17976,11 @@ ItemStorageDB = {
                     link = "|cff1eff00|Hitem:3740:20244:0:0:0:0:584:0:10|h[Обезглавливающий меч со знаком мартышки]|h|r",
                     name = "Обезглавливающий меч со знаком мартышки",
                     count = 1,
+                },
+                {
+                    link = "|cff1eff00|Hitem:4249:0:0:0:0:0:0:0:10|h[Темный кожаный пояс]|h|r",
+                    name = "Темный кожаный пояс",
+                    count = 2,
                 },
                 {
                     link = "|cff1eff00|Hitem:4562:20319:0:0:0:0:1009:0:10|h[Сверхострый топор со знаком кита]|h|r",
