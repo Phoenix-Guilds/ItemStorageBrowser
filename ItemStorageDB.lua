@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796679161
+ItemStorageDB_LastUpdate = 1796679787
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 23:32:41",
+        updated_at = "2026-12-07 23:43:07",
         money = 72710,
-        empty = 57,
+        empty = 56,
         location = "Оргриммар",
         items = {
             {
@@ -2939,6 +2939,11 @@ ItemStorageDB = {
                 count = 2,
             },
             {
+                link = "|cff0070dd|Hitem:44218:0:0:0:0:0:0:0:10|h[Топор палача Новолуния]|h|r",
+                name = "Топор палача Новолуния",
+                count = 1,
+            },
+            {
                 link = "|cff0070dd|Hitem:5267:0:0:0:0:0:0:0:10|h[Алый крис]|h|r",
                 name = "Алый крис",
                 count = 2,
@@ -3180,7 +3185,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796679092,
+            last_update = 1796679777,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3498,6 +3503,11 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
+                    link = "|cff0070dd|Hitem:44218:0:0:0:0:0:0:0:10|h[Топор палача Новолуния]|h|r",
+                    name = "Топор палача Новолуния",
+                    count = 1,
+                },
+                {
                     link = "|cff0070dd|Hitem:5267:0:0:0:0:0:0:0:10|h[Алый крис]|h|r",
                     name = "Алый крис",
                     count = 2,
@@ -3675,7 +3685,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796679102,
+            last_update = 1796679781,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
