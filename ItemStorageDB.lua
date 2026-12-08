@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796745116
+ItemStorageDB_LastUpdate = 1796745170
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9747,8 +9747,8 @@ ItemStorageDB = {
     },
     {
         name = "Мензурочка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 23:07:00",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-08 18:52:50",
         money = 168636,
         empty = 53,
         location = "Оргриммар",
@@ -9951,7 +9951,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:34440:0:0:0:0:0:0:0:10|h[Зелье безумного алхимика]|h|r",
                 name = "Зелье безумного алхимика",
-                count = 74,
+                count = 86,
             },
             {
                 link = "|cffffffff|Hitem:3823:0:0:0:0:0:0:0:10|h[Зелье простой невидимости]|h|r",
@@ -10165,7 +10165,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796677612,
+            last_update = 1796745163,
             items = {
                 {
                     link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -10480,7 +10480,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796677614,
+            last_update = 1796745164,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
@@ -10560,7 +10560,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:34440:0:0:0:0:0:0:0:10|h[Зелье безумного алхимика]|h|r",
                     name = "Зелье безумного алхимика",
-                    count = 24,
+                    count = 36,
                 },
                 {
                     link = "|cffffffff|Hitem:3827:0:0:0:0:0:0:0:10|h[Зелье маны]|h|r",
