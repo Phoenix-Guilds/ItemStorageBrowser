@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796747274
+ItemStorageDB_LastUpdate = 1796747305
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23058,9 +23058,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 19:25:50",
+        updated_at = "2026-12-08 19:28:25",
         money = 173936,
-        empty = 58,
+        empty = 57,
         location = "Оргриммар",
         items = {
             {
@@ -23126,7 +23126,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13012:0:0:0:0:0:0:0:10|h[Наручи Йоргена]|h|r",
                 name = "Наручи Йоргена",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13013:0:0:0:0:0:0:0:10|h[Оплечье старшего волшебника]|h|r",
@@ -23680,7 +23680,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796747137,
+            last_update = 1796747295,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -24205,7 +24205,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796747144,
+            last_update = 1796747297,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12994:0:0:0:0:0:0:0:10|h[Рукавицы Торбии]|h|r",
@@ -24215,7 +24215,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13012:0:0:0:0:0:0:0:10|h[Наручи Йоргена]|h|r",
                     name = "Наручи Йоргена",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:13066:0:0:0:0:0:0:0:10|h[Наплеч Змееубийцы]|h|r",
