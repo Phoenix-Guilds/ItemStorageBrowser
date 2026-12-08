@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796745668
+ItemStorageDB_LastUpdate = 1796745744
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -14823,9 +14823,9 @@ ItemStorageDB = {
     {
         name = "Рец",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 02:24:36",
+        updated_at = "2026-12-08 19:02:24",
         money = 64134,
-        empty = 15,
+        empty = 14,
         location = "Оргриммар",
         items = {
             {
@@ -15689,6 +15689,11 @@ ItemStorageDB = {
                 count = 1,
             },
             {
+                link = "|cff1eff00|Hitem:6348:0:0:0:0:0:0:0:10|h[Формула чар для оружия - истребитель зверей I]|h|r",
+                name = "Формула чар для оружия - истребитель зверей I",
+                count = 1,
+            },
+            {
                 link = "|cff1eff00|Hitem:6375:0:0:0:0:0:0:0:10|h[Формула чар для наручей - дух II]|h|r",
                 name = "Формула чар для наручей - дух II",
                 count = 1,
@@ -16025,7 +16030,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796685805,
+            last_update = 1796745735,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10605:0:0:0:0:0:0:0:10|h[Чертеж: экстремальные очки магической силы]|h|r",
@@ -16835,7 +16840,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796685818,
+            last_update = 1796745736,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10608:0:0:0:0:0:0:0:10|h[Схема: снайперский прицел]|h|r",
@@ -17160,6 +17165,11 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:6347:0:0:0:0:0:0:0:10|h[Формула чар для наручей - сила I]|h|r",
                     name = "Формула чар для наручей - сила I",
+                    count = 1,
+                },
+                {
+                    link = "|cff1eff00|Hitem:6348:0:0:0:0:0:0:0:10|h[Формула чар для оружия - истребитель зверей I]|h|r",
+                    name = "Формула чар для оружия - истребитель зверей I",
                     count = 1,
                 },
                 {
