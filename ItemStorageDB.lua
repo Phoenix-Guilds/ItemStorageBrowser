@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796744542
+ItemStorageDB_LastUpdate = 1796744730
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20307,10 +20307,10 @@ ItemStorageDB = {
     },
     {
         name = "Травяная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 00:50:54",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-08 18:45:30",
         money = 475064,
-        empty = 99,
+        empty = 101,
         location = "Оргриммар",
         items = {
             {
@@ -20386,7 +20386,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2450:0:0:0:0:0:0:0:10|h[Остротерн]|h|r",
                 name = "Остротерн",
-                count = 104,
+                count = 84,
             },
             {
                 link = "|cffffffff|Hitem:2452:0:0:0:0:0:0:0:10|h[Скорополох]|h|r",
@@ -20506,7 +20506,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:6358:0:0:0:0:0:0:0:10|h[Масляный черноротик]|h|r",
                 name = "Масляный черноротик",
-                count = 65,
+                count = 45,
             },
             {
                 link = "|cffffffff|Hitem:6359:0:0:0:0:0:0:0:10|h[Огнеперый луциан]|h|r",
@@ -20555,7 +20555,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796683362,
+            last_update = 1796744723,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -20625,7 +20625,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2450:0:0:0:0:0:0:0:10|h[Остротерн]|h|r",
                     name = "Остротерн",
-                    count = 104,
+                    count = 84,
                 },
                 {
                     link = "|cffffffff|Hitem:2452:0:0:0:0:0:0:0:10|h[Скорополох]|h|r",
@@ -20760,7 +20760,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796683389,
+            last_update = 1796744725,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
@@ -20790,7 +20790,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:6358:0:0:0:0:0:0:0:10|h[Масляный черноротик]|h|r",
                     name = "Масляный черноротик",
-                    count = 65,
+                    count = 45,
                 },
                 {
                     link = "|cffffffff|Hitem:6359:0:0:0:0:0:0:0:10|h[Огнеперый луциан]|h|r",
