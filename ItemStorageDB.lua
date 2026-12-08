@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796732957
+ItemStorageDB_LastUpdate = 1796734505
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10612,10 +10612,10 @@ ItemStorageDB = {
     },
     {
         name = "Мушкетон",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 23:06:07",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-08 15:55:05",
         money = 14062,
-        empty = 99,
+        empty = 100,
         location = "Оргриммар",
         items = {
             {
@@ -10646,7 +10646,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
                 name = "Смертоносный мушкетон",
-                count = 20,
+                count = 19,
             },
             {
                 link = "|cff1eff00|Hitem:5770:0:0:0:0:0:0:0:10|h[Одеяния Тайны]|h|r",
@@ -10796,7 +10796,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:5051:0:0:0:0:0:0:0:10|h[Пещерная крыса]|h|r",
                 name = "Пещерная крыса",
-                count = 1,
+                count = 5,
             },
             {
                 link = "|cffffffff|Hitem:5075:0:0:0:0:0:0:0:10|h[Кровавые осколки]|h|r",
@@ -10820,7 +10820,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796677561,
+            last_update = 1796734455,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -10990,7 +10990,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:5051:0:0:0:0:0:0:0:10|h[Пещерная крыса]|h|r",
                     name = "Пещерная крыса",
-                    count = 1,
+                    count = 5,
                 },
                 {
                     link = "|cffffffff|Hitem:5075:0:0:0:0:0:0:0:10|h[Кровавые осколки]|h|r",
@@ -11015,12 +11015,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796677563,
+            last_update = 1796734458,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
                     name = "Смертоносный мушкетон",
-                    count = 20,
+                    count = 19,
                 },
                 {
                     link = "|cffffffff|Hitem:10561:0:0:0:0:0:0:0:10|h[Мифриловая обшивка]|h|r",
