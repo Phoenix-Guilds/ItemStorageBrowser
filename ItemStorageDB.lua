@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796746262
+ItemStorageDB_LastUpdate = 1796746290
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -11013,9 +11013,9 @@ ItemStorageDB = {
     {
         name = "Мясушко",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 18:51:13",
+        updated_at = "2026-12-08 19:11:30",
         money = 193874,
-        empty = 34,
+        empty = 33,
         location = "Оргриммар",
         items = {
             {
@@ -11146,17 +11146,17 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:27678:0:0:0:0:0:0:0:10|h[Мясо копытня]|h|r",
                 name = "Мясо копытня",
-                count = 123,
+                count = 134,
             },
             {
                 link = "|cffffffff|Hitem:27681:0:0:0:0:0:0:0:10|h[Плоть прыгуаны]|h|r",
                 name = "Плоть прыгуаны",
-                count = 29,
+                count = 36,
             },
             {
                 link = "|cffffffff|Hitem:27682:0:0:0:0:0:0:0:10|h[Мясо дикого талбука]|h|r",
                 name = "Мясо дикого талбука",
-                count = 99,
+                count = 110,
             },
             {
                 link = "|cffffffff|Hitem:2924:0:0:0:0:0:0:0:10|h[Мясо кроколиска]|h|r",
@@ -11325,7 +11325,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796745067,
+            last_update = 1796746283,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11450,12 +11450,12 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:27678:0:0:0:0:0:0:0:10|h[Мясо копытня]|h|r",
                     name = "Мясо копытня",
-                    count = 123,
+                    count = 134,
                 },
                 {
                     link = "|cffffffff|Hitem:27681:0:0:0:0:0:0:0:10|h[Плоть прыгуаны]|h|r",
                     name = "Плоть прыгуаны",
-                    count = 29,
+                    count = 36,
                 },
                 {
                     link = "|cffffffff|Hitem:27682:0:0:0:0:0:0:0:10|h[Мясо дикого талбука]|h|r",
@@ -11610,7 +11610,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796745067,
+            last_update = 1796746284,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
@@ -11666,6 +11666,11 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:27674:0:0:0:0:0:0:0:10|h[Плоть опустошителя]|h|r",
                     name = "Плоть опустошителя",
                     count = 8,
+                },
+                {
+                    link = "|cffffffff|Hitem:27682:0:0:0:0:0:0:0:10|h[Мясо дикого талбука]|h|r",
+                    name = "Мясо дикого талбука",
+                    count = 11,
                 },
                 {
                     link = "|cffffffff|Hitem:3404:0:0:0:0:0:0:0:10|h[Крыло канюка]|h|r",
