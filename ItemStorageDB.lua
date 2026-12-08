@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796746171
+ItemStorageDB_LastUpdate = 1796746214
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17548,7 +17548,7 @@ ItemStorageDB = {
     {
         name = "Свитковый",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 18:55:28",
+        updated_at = "2026-12-08 19:10:14",
         money = 164291,
         empty = 193,
         location = "Оргриммар",
@@ -17601,12 +17601,12 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:27498:0:0:0:0:0:0:0:10|h[Свиток ловкости V]|h|r",
                 name = "Свиток ловкости V",
-                count = 26,
+                count = 27,
             },
             {
                 link = "|cffffffff|Hitem:27499:0:0:0:0:0:0:0:10|h[Свиток интеллекта V]|h|r",
                 name = "Свиток интеллекта V",
-                count = 32,
+                count = 33,
             },
             {
                 link = "|cffffffff|Hitem:27503:0:0:0:0:0:0:0:10|h[Свиток силы V]|h|r",
@@ -17770,7 +17770,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796745322,
+            last_update = 1796746194,
             items = {
                 {
                     link = "|cffffffff|Hitem:10308:0:0:0:0:0:0:0:10|h[Свиток интеллекта IV]|h|r",
@@ -17810,12 +17810,12 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:27498:0:0:0:0:0:0:0:10|h[Свиток ловкости V]|h|r",
                     name = "Свиток ловкости V",
-                    count = 26,
+                    count = 27,
                 },
                 {
                     link = "|cffffffff|Hitem:27499:0:0:0:0:0:0:0:10|h[Свиток интеллекта V]|h|r",
                     name = "Свиток интеллекта V",
-                    count = 32,
+                    count = 33,
                 },
                 {
                     link = "|cffffffff|Hitem:27503:0:0:0:0:0:0:0:10|h[Свиток силы V]|h|r",
@@ -17880,7 +17880,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796745323,
+            last_update = 1796746195,
             items = {
                 {
                     link = "|cff0070dd|Hitem:38871:0:0:0:0:0:0:0:10|h[Свиток чар для оружия - похищение жизни]|h|r",
