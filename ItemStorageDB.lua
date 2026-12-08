@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796746675
+ItemStorageDB_LastUpdate = 1796746715
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22883,9 +22883,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 18:59:23",
+        updated_at = "2026-12-08 19:18:35",
         money = 173936,
-        empty = 61,
+        empty = 60,
         location = "Оргриммар",
         items = {
             {
@@ -23476,7 +23476,7 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:14551:0:0:0:0:0:0:0:10|h[Боевые рукавицы виртуоза клинка]|h|r",
                 name = "Боевые рукавицы виртуоза клинка",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cffa335ee|Hitem:14552:0:0:0:0:0:0:0:10|h[Тюремное наплечье]|h|r",
@@ -23505,7 +23505,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796745556,
+            last_update = 1796746708,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -24030,7 +24030,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796745557,
+            last_update = 1796746709,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12994:0:0:0:0:0:0:0:10|h[Рукавицы Торбии]|h|r",
@@ -24170,6 +24170,11 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:14549:0:0:0:0:0:0:0:10|h[Сапоги Избежания]|h|r",
                     name = "Сапоги Избежания",
+                    count = 1,
+                },
+                {
+                    link = "|cffa335ee|Hitem:14551:0:0:0:0:0:0:0:10|h[Боевые рукавицы виртуоза клинка]|h|r",
+                    name = "Боевые рукавицы виртуоза клинка",
                     count = 1,
                 },
                 {
