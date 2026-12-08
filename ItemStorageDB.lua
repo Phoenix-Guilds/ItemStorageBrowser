@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796745991
+ItemStorageDB_LastUpdate = 1796746032
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20423,9 +20423,9 @@ ItemStorageDB = {
     {
         name = "Травяная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 19:04:55",
+        updated_at = "2026-12-08 19:07:12",
         money = 475064,
-        empty = 101,
+        empty = 102,
         location = "Оргриммар",
         items = {
             {
@@ -20516,7 +20516,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3355:0:0:0:0:0:0:0:10|h[Дикий сталецвет]|h|r",
                 name = "Дикий сталецвет",
-                count = 333,
+                count = 283,
             },
             {
                 link = "|cffffffff|Hitem:3356:0:0:0:0:0:0:0:10|h[Королевская кровь]|h|r",
@@ -20670,7 +20670,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796745888,
+            last_update = 1796746025,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -20755,7 +20755,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3355:0:0:0:0:0:0:0:10|h[Дикий сталецвет]|h|r",
                     name = "Дикий сталецвет",
-                    count = 333,
+                    count = 283,
                 },
                 {
                     link = "|cffffffff|Hitem:3356:0:0:0:0:0:0:0:10|h[Королевская кровь]|h|r",
@@ -20875,7 +20875,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796745889,
+            last_update = 1796746025,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
