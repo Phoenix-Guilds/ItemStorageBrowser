@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796764334
+ItemStorageDB_LastUpdate = 1796765678
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10603,9 +10603,9 @@ ItemStorageDB = {
     {
         name = "Мушкетон",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 19:17:19",
+        updated_at = "2026-12-09 00:34:38",
         money = 14062,
-        empty = 98,
+        empty = 100,
         location = "Оргриммар",
         items = {
             {
@@ -10616,7 +10616,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:2868:0:0:0:0:0:0:0:10|h[Украшенные узором бронзовые наручи]|h|r",
                 name = "Украшенные узором бронзовые наручи",
-                count = 3,
+                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:29740:0:0:0:0:0:0:0:10|h[Латные перчатки Скверны]|h|r",
@@ -10815,7 +10815,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796746633,
+            last_update = 1796765644,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -10825,7 +10825,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:2868:0:0:0:0:0:0:0:10|h[Украшенные узором бронзовые наручи]|h|r",
                     name = "Украшенные узором бронзовые наручи",
-                    count = 3,
+                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:29740:0:0:0:0:0:0:0:10|h[Латные перчатки Скверны]|h|r",
@@ -11015,7 +11015,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796746633,
+            last_update = 1796765659,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
