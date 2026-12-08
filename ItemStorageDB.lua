@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796746639
+ItemStorageDB_LastUpdate = 1796746675
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9368,9 +9368,9 @@ ItemStorageDB = {
     {
         name = "Медяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 04:11:37",
+        updated_at = "2026-12-08 19:17:55",
         money = 41967,
-        empty = 142,
+        empty = 143,
         location = "Оргриммар",
         items = {
             {
@@ -9516,7 +9516,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3575:0:0:0:0:0:0:0:10|h[Железный слиток]|h|r",
                 name = "Железный слиток",
-                count = 637,
+                count = 627,
             },
             {
                 link = "|cffffffff|Hitem:3576:0:0:0:0:0:0:0:10|h[Оловянный слиток]|h|r",
@@ -9531,7 +9531,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3858:0:0:0:0:0:0:0:10|h[Мифриловая руда]|h|r",
                 name = "Мифриловая руда",
-                count = 398,
+                count = 400,
             },
             {
                 link = "|cffffffff|Hitem:3859:0:0:0:0:0:0:0:10|h[Стальной слиток]|h|r",
@@ -9545,7 +9545,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796692279,
+            last_update = 1796746669,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9705,7 +9705,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3858:0:0:0:0:0:0:0:10|h[Мифриловая руда]|h|r",
                     name = "Мифриловая руда",
-                    count = 398,
+                    count = 400,
                 },
                 {
                     link = "|cffffffff|Hitem:3859:0:0:0:0:0:0:0:10|h[Стальной слиток]|h|r",
@@ -9720,13 +9720,8 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796692280,
+            last_update = 1796746670,
             items = {
-                {
-                    link = "|cffffffff|Hitem:3575:0:0:0:0:0:0:0:10|h[Железный слиток]|h|r",
-                    name = "Железный слиток",
-                    count = 10,
-                },
             },
         },
     },
