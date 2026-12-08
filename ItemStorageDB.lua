@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796738531
+ItemStorageDB_LastUpdate = 1796738608
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -3858,9 +3858,9 @@ ItemStorageDB = {
     {
         name = "Дробящая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 22:22:21",
+        updated_at = "2026-12-08 17:03:28",
         money = 158410,
-        empty = 131,
+        empty = 133,
         location = "Оргриммар",
         items = {
             {
@@ -3947,11 +3947,6 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:31304:0:0:0:0:0:0:0:10|h[Сосредоточитель Сущности]|h|r",
                 name = "Сосредоточитель Сущности",
                 count = 1,
-            },
-            {
-                link = "|cff0070dd|Hitem:31305:0:0:0:0:0:0:0:10|h[Резец Цеда]|h|r",
-                name = "Резец Цеда",
-                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:31308:0:0:0:0:0:0:0:10|h[Предвестник Смерти]|h|r",
@@ -4070,7 +4065,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796671321,
+            last_update = 1796738542,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23197:0:0:0:0:0:0:0:10|h[Идол Луны]|h|r",
@@ -4178,11 +4173,6 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
-                    link = "|cff0070dd|Hitem:37802:0:0:0:0:0:0:0:10|h[Острие Эланора]|h|r",
-                    name = "Острие Эланора",
-                    count = 2,
-                },
-                {
                     link = "|cff0070dd|Hitem:37803:0:0:0:0:0:0:0:10|h[Животворная ветвь Лолы]|h|r",
                     name = "Животворная ветвь Лолы",
                     count = 1,
@@ -4275,11 +4265,11 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796671324,
+            last_update = 1796738568,
             items = {
                 {
-                    link = "|cff0070dd|Hitem:31305:0:0:0:0:0:0:0:10|h[Резец Цеда]|h|r",
-                    name = "Резец Цеда",
+                    link = "|cff0070dd|Hitem:37802:0:0:0:0:0:0:0:10|h[Острие Эланора]|h|r",
+                    name = "Острие Эланора",
                     count = 2,
                 },
             },
