@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796747116
+ItemStorageDB_LastUpdate = 1796747150
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23053,9 +23053,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 19:18:35",
+        updated_at = "2026-12-08 19:25:50",
         money = 173936,
-        empty = 60,
+        empty = 58,
         location = "Оргриммар",
         items = {
             {
@@ -23151,7 +23151,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13067:0:0:0:0:0:0:0:10|h[Броня гидролиска]|h|r",
                 name = "Броня гидролиска",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13071:0:0:0:0:0:0:0:10|h[Латная боевая перчатка Хаку]|h|r",
@@ -23221,7 +23221,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13106:0:0:0:0:0:0:0:10|h[Светящиеся магические браслеты]|h|r",
                 name = "Светящиеся магические браслеты",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13108:0:0:0:0:0:0:0:10|h[Мантия тигриного прыжка]|h|r",
@@ -23675,7 +23675,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796746708,
+            last_update = 1796747137,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -24200,7 +24200,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796746709,
+            last_update = 1796747144,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12994:0:0:0:0:0:0:0:10|h[Рукавицы Торбии]|h|r",
@@ -24218,8 +24218,18 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
+                    link = "|cff0070dd|Hitem:13067:0:0:0:0:0:0:0:10|h[Броня гидролиска]|h|r",
+                    name = "Броня гидролиска",
+                    count = 1,
+                },
+                {
                     link = "|cff0070dd|Hitem:13073:0:0:0:0:0:0:0:10|h[Шлем Маг-Тола]|h|r",
                     name = "Шлем Маг-Тола",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13106:0:0:0:0:0:0:0:10|h[Светящиеся магические браслеты]|h|r",
+                    name = "Светящиеся магические браслеты",
                     count = 1,
                 },
                 {
