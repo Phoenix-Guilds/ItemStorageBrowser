@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796746346
+ItemStorageDB_LastUpdate = 1796746375
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20438,7 +20438,7 @@ ItemStorageDB = {
     {
         name = "Травяная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 19:07:12",
+        updated_at = "2026-12-08 19:12:55",
         money = 475064,
         empty = 102,
         location = "Оргриммар",
@@ -20491,7 +20491,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:22786:0:0:0:0:0:0:0:10|h[Сияние грез]|h|r",
                 name = "Сияние грез",
-                count = 11,
+                count = 37,
             },
             {
                 link = "|cffffffff|Hitem:22790:0:0:0:0:0:0:0:10|h[Древний лишайник]|h|r",
@@ -20501,7 +20501,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:22793:0:0:0:0:0:0:0:10|h[Манаполох]|h|r",
                 name = "Манаполох",
-                count = 29,
+                count = 30,
             },
             {
                 link = "|cffffffff|Hitem:2447:0:0:0:0:0:0:0:10|h[Мироцвет]|h|r",
@@ -20685,7 +20685,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796746025,
+            last_update = 1796746369,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -20730,7 +20730,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:22786:0:0:0:0:0:0:0:10|h[Сияние грез]|h|r",
                     name = "Сияние грез",
-                    count = 11,
+                    count = 37,
                 },
                 {
                     link = "|cffffffff|Hitem:22790:0:0:0:0:0:0:0:10|h[Древний лишайник]|h|r",
@@ -20740,7 +20740,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:22793:0:0:0:0:0:0:0:10|h[Манаполох]|h|r",
                     name = "Манаполох",
-                    count = 29,
+                    count = 30,
                 },
                 {
                     link = "|cffffffff|Hitem:2447:0:0:0:0:0:0:0:10|h[Мироцвет]|h|r",
@@ -20890,7 +20890,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796746025,
+            last_update = 1796746369,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
