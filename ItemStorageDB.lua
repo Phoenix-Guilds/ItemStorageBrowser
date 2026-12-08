@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796748571
+ItemStorageDB_LastUpdate = 1796749183
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -14423,9 +14423,9 @@ ItemStorageDB = {
     {
         name = "Пыляшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 19:06:06",
+        updated_at = "2026-12-08 19:59:43",
         money = 2157478,
-        empty = 98,
+        empty = 100,
         location = "Оргриммар",
         items = {
             {
@@ -14466,17 +14466,17 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:22448:0:0:0:0:0:0:0:10|h[Малый радужный осколок]|h|r",
                 name = "Малый радужный осколок",
-                count = 130,
+                count = 70,
             },
             {
                 link = "|cff0070dd|Hitem:22449:0:0:0:0:0:0:0:10|h[Большой радужный осколок]|h|r",
                 name = "Большой радужный осколок",
-                count = 21,
+                count = 11,
             },
             {
                 link = "|cff0070dd|Hitem:34052:0:0:0:0:0:0:0:10|h[Осколок грез]|h|r",
                 name = "Осколок грез",
-                count = 232,
+                count = 182,
             },
             {
                 link = "|cff0070dd|Hitem:34053:0:0:0:0:0:0:0:10|h[Маленький осколок грез]|h|r",
@@ -14645,7 +14645,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796745950,
+            last_update = 1796749157,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10978:0:0:0:0:0:0:0:10|h[Малый мерцающий осколок]|h|r",
@@ -14685,17 +14685,17 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:22448:0:0:0:0:0:0:0:10|h[Малый радужный осколок]|h|r",
                     name = "Малый радужный осколок",
-                    count = 130,
+                    count = 70,
                 },
                 {
                     link = "|cff0070dd|Hitem:22449:0:0:0:0:0:0:0:10|h[Большой радужный осколок]|h|r",
                     name = "Большой радужный осколок",
-                    count = 21,
+                    count = 11,
                 },
                 {
                     link = "|cff0070dd|Hitem:34052:0:0:0:0:0:0:0:10|h[Осколок грез]|h|r",
                     name = "Осколок грез",
-                    count = 232,
+                    count = 182,
                 },
                 {
                     link = "|cff0070dd|Hitem:34053:0:0:0:0:0:0:0:10|h[Маленький осколок грез]|h|r",
@@ -14825,7 +14825,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796745960,
+            last_update = 1796749175,
             items = {
                 {
                     link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
