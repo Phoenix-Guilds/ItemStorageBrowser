@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796766937
+ItemStorageDB_LastUpdate = 1796768316
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9393,9 +9393,9 @@ ItemStorageDB = {
     {
         name = "Медяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-09 00:51:46",
+        updated_at = "2026-12-09 01:18:36",
         money = 41967,
-        empty = 143,
+        empty = 145,
         location = "Оргриммар",
         items = {
             {
@@ -9534,11 +9534,6 @@ ItemStorageDB = {
                 count = 36,
             },
             {
-                link = "|cffffffff|Hitem:2841:0:0:0:0:0:0:0:10|h[Бронзовый слиток]|h|r",
-                name = "Бронзовый слиток",
-                count = 41,
-            },
-            {
                 link = "|cffffffff|Hitem:3575:0:0:0:0:0:0:0:10|h[Железный слиток]|h|r",
                 name = "Железный слиток",
                 count = 627,
@@ -9546,7 +9541,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3576:0:0:0:0:0:0:0:10|h[Оловянный слиток]|h|r",
                 name = "Оловянный слиток",
-                count = 384,
+                count = 334,
             },
             {
                 link = "|cffffffff|Hitem:36909:0:0:0:0:0:0:0:10|h[Кобальтовая руда]|h|r",
@@ -9570,7 +9565,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796766675,
+            last_update = 1796767477,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9710,7 +9705,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3575:0:0:0:0:0:0:0:10|h[Железный слиток]|h|r",
                     name = "Железный слиток",
-                    count = 627,
+                    count = 596,
                 },
                 {
                     link = "|cffffffff|Hitem:3576:0:0:0:0:0:0:0:10|h[Оловянный слиток]|h|r",
@@ -9740,17 +9735,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796766677,
+            last_update = 1796767479,
             items = {
                 {
-                    link = "|cffffffff|Hitem:2841:0:0:0:0:0:0:0:10|h[Бронзовый слиток]|h|r",
-                    name = "Бронзовый слиток",
-                    count = 41,
-                },
-                {
-                    link = "|cffffffff|Hitem:3576:0:0:0:0:0:0:0:10|h[Оловянный слиток]|h|r",
-                    name = "Оловянный слиток",
-                    count = 50,
+                    link = "|cffffffff|Hitem:3575:0:0:0:0:0:0:0:10|h[Железный слиток]|h|r",
+                    name = "Железный слиток",
+                    count = 31,
                 },
             },
         },
