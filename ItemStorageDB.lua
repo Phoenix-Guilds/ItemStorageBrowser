@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796718645
+ItemStorageDB_LastUpdate = 1796724624
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17657,8 +17657,8 @@ ItemStorageDB = {
     },
     {
         name = "Свитковый",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 23:44:53",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-08 13:10:24",
         money = 164291,
         empty = 193,
         location = "Оргриммар",
@@ -17671,7 +17671,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:44453:0:0:0:0:0:0:0:10|h[Свиток чар для оружия - могущество II]|h|r",
                 name = "Свиток чар для оружия - могущество II",
-                count = 4,
+                count = 2,
             },
             {
                 link = "|cffffffff|Hitem:10308:0:0:0:0:0:0:0:10|h[Свиток интеллекта IV]|h|r",
@@ -17880,7 +17880,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796679818,
+            last_update = 1796724610,
             items = {
                 {
                     link = "|cffffffff|Hitem:10308:0:0:0:0:0:0:0:10|h[Свиток интеллекта IV]|h|r",
@@ -17990,7 +17990,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796679826,
+            last_update = 1796724618,
             items = {
                 {
                     link = "|cff0070dd|Hitem:38871:0:0:0:0:0:0:0:10|h[Свиток чар для оружия - похищение жизни]|h|r",
@@ -18000,7 +18000,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:44453:0:0:0:0:0:0:0:10|h[Свиток чар для оружия - могущество II]|h|r",
                     name = "Свиток чар для оружия - могущество II",
-                    count = 4,
+                    count = 2,
                 },
                 {
                     link = "|cffffffff|Hitem:38682:0:0:0:0:0:0:0:10|h[Материал для свитка брони]|h|r",
