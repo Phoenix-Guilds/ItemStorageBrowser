@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796745328
+ItemStorageDB_LastUpdate = 1796745375
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 02:19:28",
+        updated_at = "2026-12-08 18:56:15",
         money = 72710,
-        empty = 56,
+        empty = 58,
         location = "Оргриммар",
         items = {
             {
@@ -2756,7 +2756,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13048:0:0:0:0:0:0:0:10|h[Маячащий чекан]|h|r",
                 name = "Маячащий чекан",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13049:0:0:0:0:0:0:0:10|h[Клеймор декана]|h|r",
@@ -2871,7 +2871,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:2194:0:0:0:0:0:0:0:10|h[Алмазный молот]|h|r",
                 name = "Алмазный молот",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:2236:0:0:0:0:0:0:0:10|h[Черный клык]|h|r",
@@ -3185,7 +3185,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796685502,
+            last_update = 1796745367,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3341,11 +3341,6 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:13047:0:0:0:0:0:0:0:10|h[Сучок с Древа Жизни]|h|r",
                     name = "Сучок с Древа Жизни",
                     count = 2,
-                },
-                {
-                    link = "|cff0070dd|Hitem:13048:0:0:0:0:0:0:0:10|h[Маячащий чекан]|h|r",
-                    name = "Маячащий чекан",
-                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13049:0:0:0:0:0:0:0:10|h[Клеймор декана]|h|r",
@@ -3685,7 +3680,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796685515,
+            last_update = 1796745369,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3745,11 +3740,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:1722:0:0:0:0:0:0:0:10|h[Острокаменная кувалда]|h|r",
                     name = "Острокаменная кувалда",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:2194:0:0:0:0:0:0:0:10|h[Алмазный молот]|h|r",
-                    name = "Алмазный молот",
                     count = 1,
                 },
                 {
