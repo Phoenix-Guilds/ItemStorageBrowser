@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796747150
+ItemStorageDB_LastUpdate = 1796747274
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 19:25:16",
+        updated_at = "2026-12-08 19:27:54",
         money = 72710,
-        empty = 54,
+        empty = 53,
         location = "Оргриммар",
         items = {
             {
@@ -2691,7 +2691,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13027:0:0:0:0:0:0:0:10|h[Костегрыз]|h|r",
                 name = "Костегрыз",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13028:0:0:0:0:0:0:0:10|h[Ляпис-лазурный молот]|h|r",
@@ -3190,7 +3190,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796747108,
+            last_update = 1796747262,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3690,7 +3690,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796747109,
+            last_update = 1796747268,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3715,6 +3715,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13026:0:0:0:0:0:0:0:10|h[Небесный свет]|h|r",
                     name = "Небесный свет",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13027:0:0:0:0:0:0:0:10|h[Костегрыз]|h|r",
+                    name = "Костегрыз",
                     count = 1,
                 },
                 {
