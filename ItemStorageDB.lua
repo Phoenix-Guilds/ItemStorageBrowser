@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796852190
+ItemStorageDB_LastUpdate = 1796852225
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -24212,10 +24212,10 @@ ItemStorageDB = {
     },
     {
         name = "Ювелирная",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-09 12:06:26",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-09 23:37:05",
         money = 194111,
-        empty = 59,
+        empty = 57,
         location = "Оргриммар",
         items = {
             {
@@ -24474,6 +24474,11 @@ ItemStorageDB = {
                 count = 1,
             },
             {
+                link = "|cff1eff00|Hitem:12053:0:0:0:0:0:0:0:10|h[Кольцо из вулканического камня]|h|r",
+                name = "Кольцо из вулканического камня",
+                count = 1,
+            },
+            {
                 link = "|cff1eff00|Hitem:12055:0:0:0:0:0:0:0:10|h[Кольцо звездной пыли]|h|r",
                 name = "Кольцо звездной пыли",
                 count = 1,
@@ -24634,6 +24639,11 @@ ItemStorageDB = {
                 count = 5,
             },
             {
+                link = "|cffa335ee|Hitem:1980:0:0:0:0:0:0:0:10|h[Кольцо нижнего мира]|h|r",
+                name = "Кольцо нижнего мира",
+                count = 1,
+            },
+            {
                 link = "|cffa335ee|Hitem:833:0:0:0:0:0:0:0:10|h[Жизнекамень]|h|r",
                 name = "Жизнекамень",
                 count = 4,
@@ -24645,7 +24655,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796807143,
+            last_update = 1796852219,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -24813,6 +24823,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cff1eff00|Hitem:12053:0:0:0:0:0:0:0:10|h[Кольцо из вулканического камня]|h|r",
+                    name = "Кольцо из вулканического камня",
+                    count = 1,
+                },
+                {
                     link = "|cff1eff00|Hitem:12055:0:0:0:0:0:0:0:10|h[Кольцо звездной пыли]|h|r",
                     name = "Кольцо звездной пыли",
                     count = 1,
@@ -24938,6 +24953,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cffa335ee|Hitem:1980:0:0:0:0:0:0:0:10|h[Кольцо нижнего мира]|h|r",
+                    name = "Кольцо нижнего мира",
+                    count = 1,
+                },
+                {
                     link = "|cffa335ee|Hitem:942:0:0:0:0:0:0:0:10|h[Кольцо заморозки]|h|r",
                     name = "Кольцо заморозки",
                     count = 2,
@@ -24945,7 +24965,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796807154,
+            last_update = 1796852221,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
