@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796807186
+ItemStorageDB_LastUpdate = 1796807248
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -4287,10 +4287,10 @@ ItemStorageDB = {
     },
     {
         name = "Запределька",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 23:05:33",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-09 12:07:28",
         money = 13629,
-        empty = 60,
+        empty = 61,
         location = "Оргриммар",
         items = {
             {
@@ -4301,11 +4301,6 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:14322:0:0:0:0:0:803:0:10|h[Ослепительный венец со знаком совы]|h|r",
                 name = "Ослепительный венец со знаком совы",
-                count = 1,
-            },
-            {
-                link = "|cff1eff00|Hitem:15282:0:0:0:0:0:2040:0:10|h[Драконий палец с печатью исцеления]|h|r",
-                name = "Драконий палец с печатью исцеления",
                 count = 1,
             },
             {
@@ -5030,7 +5025,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796677444,
+            last_update = 1796807214,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10270:0:0:0:0:0:793:0:10|h[Сапоги искусной работы со знаком совы]|h|r",
@@ -5480,13 +5475,8 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796677528,
+            last_update = 1796807226,
             items = {
-                {
-                    link = "|cff1eff00|Hitem:15282:0:0:0:0:0:2040:0:10|h[Драконий палец с печатью исцеления]|h|r",
-                    name = "Драконий палец с печатью исцеления",
-                    count = 1,
-                },
                 {
                     link = "|cff1eff00|Hitem:25100:0:0:0:0:0:-14:15:10|h[Ленный клинок со знаком тигра]|h|r",
                     name = "Ленный клинок со знаком тигра",
