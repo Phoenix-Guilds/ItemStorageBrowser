@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796839709
+ItemStorageDB_LastUpdate = 1796842135
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10593,9 +10593,9 @@ ItemStorageDB = {
     {
         name = "Мушкетон",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-09 00:34:38",
+        updated_at = "2026-12-09 21:48:55",
         money = 14062,
-        empty = 100,
+        empty = 102,
         location = "Оргриммар",
         items = {
             {
@@ -10626,17 +10626,12 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
                 name = "Смертоносный мушкетон",
-                count = 19,
+                count = 18,
             },
             {
                 link = "|cff1eff00|Hitem:5770:0:0:0:0:0:0:0:10|h[Одеяния Тайны]|h|r",
                 name = "Одеяния Тайны",
                 count = 3,
-            },
-            {
-                link = "|cffffffff|Hitem:10561:0:0:0:0:0:0:0:10|h[Мифриловая обшивка]|h|r",
-                name = "Мифриловая обшивка",
-                count = 28,
             },
             {
                 link = "|cffffffff|Hitem:10562:0:0:0:0:0:0:0:10|h[Фугасная бомба]|h|r",
@@ -10805,7 +10800,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796765644,
+            last_update = 1796842118,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -11005,17 +11000,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796765659,
+            last_update = 1796842119,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
                     name = "Смертоносный мушкетон",
-                    count = 19,
-                },
-                {
-                    link = "|cffffffff|Hitem:10561:0:0:0:0:0:0:0:10|h[Мифриловая обшивка]|h|r",
-                    name = "Мифриловая обшивка",
-                    count = 28,
+                    count = 18,
                 },
             },
         },
