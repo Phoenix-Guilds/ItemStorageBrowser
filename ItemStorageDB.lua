@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796853150
+ItemStorageDB_LastUpdate = 1796853231
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2577,10 +2577,10 @@ ItemStorageDB = {
     },
     {
         name = "Дробяшка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 19:27:54",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-09 23:53:51",
         money = 72710,
-        empty = 53,
+        empty = 55,
         location = "Оргриммар",
         items = {
             {
@@ -2686,7 +2686,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13026:0:0:0:0:0:0:0:10|h[Небесный свет]|h|r",
                 name = "Небесный свет",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13027:0:0:0:0:0:0:0:10|h[Костегрыз]|h|r",
@@ -3174,11 +3174,6 @@ ItemStorageDB = {
                 count = 2,
             },
             {
-                link = "|cffa335ee|Hitem:871:0:0:0:0:0:0:0:10|h[Топор шквала]|h|r",
-                name = "Топор шквала",
-                count = 1,
-            },
-            {
                 link = "|cffa335ee|Hitem:943:0:0:0:0:0:0:0:10|h[Посох тюремщика]|h|r",
                 name = "Посох тюремщика",
                 count = 2,
@@ -3190,7 +3185,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796747262,
+            last_update = 1796853222,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3690,7 +3685,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796747268,
+            last_update = 1796853225,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3710,11 +3705,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13025:0:0:0:0:0:0:0:10|h[Ручной молот Мертвого Леса]|h|r",
                     name = "Ручной молот Мертвого Леса",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:13026:0:0:0:0:0:0:0:10|h[Небесный свет]|h|r",
-                    name = "Небесный свет",
                     count = 1,
                 },
                 {
@@ -3855,11 +3845,6 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:811:0:0:0:0:0:0:0:10|h[Топор Лесных чащоб]|h|r",
                     name = "Топор Лесных чащоб",
-                    count = 1,
-                },
-                {
-                    link = "|cffa335ee|Hitem:871:0:0:0:0:0:0:0:10|h[Топор шквала]|h|r",
-                    name = "Топор шквала",
                     count = 1,
                 },
             },
