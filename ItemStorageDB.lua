@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796843055
+ItemStorageDB_LastUpdate = 1796843503
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22928,9 +22928,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-09 12:04:32",
+        updated_at = "2026-12-09 22:11:43",
         money = 173936,
-        empty = 62,
+        empty = 63,
         location = "Оргриммар",
         items = {
             {
@@ -23376,7 +23376,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:3020:0:0:0:0:0:0:0:10|h[Шапка терпения]|h|r",
                 name = "Шапка терпения",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:3844:0:0:0:0:0:0:0:10|h[Зеленый железный хауберк]|h|r",
@@ -23545,7 +23545,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796807003,
+            last_update = 1796843331,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -23965,7 +23965,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:3020:0:0:0:0:0:0:0:10|h[Шапка терпения]|h|r",
                     name = "Шапка терпения",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:3844:0:0:0:0:0:0:0:10|h[Зеленый железный хауберк]|h|r",
@@ -24065,7 +24065,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796807053,
+            last_update = 1796843438,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12994:0:0:0:0:0:0:0:10|h[Рукавицы Торбии]|h|r",
