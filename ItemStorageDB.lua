@@ -1,9 +1,9 @@
-ItemStorageDB_LastUpdate = 1796854433
+ItemStorageDB_LastUpdate = 1796854596
 ItemStorageDB = {
     {
         name = "Бумажная",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-09 22:04:15",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-10 00:16:36",
         money = 339404,
         empty = 89,
         location = "Оргриммар",
@@ -11,7 +11,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:45912:0:0:0:0:0:0:0:10|h[Книга познания символов]|h|r",
                 name = "Книга познания символов",
-                count = 41,
+                count = 42,
             },
             {
                 link = "|cffffffff|Hitem:40896:0:0:0:0:0:0:0:10|h[Символ неистового восстановления]|h|r",
@@ -1270,13 +1270,8 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796842970,
+            last_update = 1796854495,
             items = {
-                {
-                    link = "|cff1eff00|Hitem:45912:0:0:0:0:0:0:0:10|h[Книга познания символов]|h|r",
-                    name = "Книга познания символов",
-                    count = 41,
-                },
                 {
                     link = "|cffffffff|Hitem:40896:0:0:0:0:0:0:0:10|h[Символ неистового восстановления]|h|r",
                     name = "Символ неистового восстановления",
@@ -1726,6 +1721,11 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:42741:0:0:0:0:0:0:0:10|h[Символ кольца льда]|h|r",
                     name = "Символ кольца льда",
                     count = 10,
+                },
+                {
+                    link = "|cffffffff|Hitem:42742:0:0:0:0:0:0:0:10|h[Символ ледяной стрелы]|h|r",
+                    name = "Символ ледяной стрелы",
+                    count = 1,
                 },
                 {
                     link = "|cffffffff|Hitem:42743:0:0:0:0:0:0:0:10|h[Символ ледяного доспеха]|h|r",
@@ -2235,7 +2235,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:43427:0:0:0:0:0:0:0:10|h[Символ раскола брони]|h|r",
                     name = "Символ раскола брони",
-                    count = 19,
+                    count = 20,
                 },
                 {
                     link = "|cffffffff|Hitem:43428:0:0:0:0:0:0:0:10|h[Символ размашистого удара]|h|r",
@@ -2530,8 +2530,13 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796842974,
+            last_update = 1796854499,
             items = {
+                {
+                    link = "|cff1eff00|Hitem:45912:0:0:0:0:0:0:0:10|h[Книга познания символов]|h|r",
+                    name = "Книга познания символов",
+                    count = 42,
+                },
                 {
                     link = "|cffffffff|Hitem:41536:0:0:0:0:0:0:0:10|h[Символ молнии]|h|r",
                     name = "Символ молнии",
@@ -2553,11 +2558,6 @@ ItemStorageDB = {
                     count = 10,
                 },
                 {
-                    link = "|cffffffff|Hitem:42742:0:0:0:0:0:0:0:10|h[Символ ледяной стрелы]|h|r",
-                    name = "Символ ледяной стрелы",
-                    count = 1,
-                },
-                {
                     link = "|cffffffff|Hitem:42960:0:0:0:0:0:0:0:10|h[Символ ускользания]|h|r",
                     name = "Символ ускользания",
                     count = 1,
@@ -2570,7 +2570,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:43427:0:0:0:0:0:0:0:10|h[Символ раскола брони]|h|r",
                     name = "Символ раскола брони",
-                    count = 7,
+                    count = 6,
                 },
             },
         },
