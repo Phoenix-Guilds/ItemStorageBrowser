@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796939365
+ItemStorageDB_LastUpdate = 1796939395
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10608,7 +10608,7 @@ ItemStorageDB = {
     {
         name = "Мушкетон",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-10 23:40:53",
+        updated_at = "2026-12-10 23:49:55",
         money = 14062,
         empty = 102,
         location = "Оргриммар",
@@ -10741,7 +10741,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:29425:0:0:0:0:0:0:0:10|h[Знак Кил'джедена]|h|r",
                 name = "Знак Кил'джедена",
-                count = 147,
+                count = 158,
             },
             {
                 link = "|cffffffff|Hitem:29426:0:0:0:0:0:0:0:10|h[Перстень Огнекрылов]|h|r",
@@ -10815,7 +10815,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796938843,
+            last_update = 1796939389,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -10870,7 +10870,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:17056:0:0:0:0:0:0:0:10|h[Легкое перышко]|h|r",
                     name = "Легкое перышко",
-                    count = 250,
+                    count = 258,
                 },
                 {
                     link = "|cffffffff|Hitem:17057:0:0:0:0:0:0:0:10|h[Блестящая рыбья чешуя]|h|r",
@@ -10940,7 +10940,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:29425:0:0:0:0:0:0:0:10|h[Знак Кил'джедена]|h|r",
                     name = "Знак Кил'джедена",
-                    count = 147,
+                    count = 158,
                 },
                 {
                     link = "|cffffffff|Hitem:29426:0:0:0:0:0:0:0:10|h[Перстень Огнекрылов]|h|r",
@@ -11015,17 +11015,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796938844,
+            last_update = 1796939390,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
                     name = "Смертоносный мушкетон",
                     count = 17,
-                },
-                {
-                    link = "|cffffffff|Hitem:17056:0:0:0:0:0:0:0:10|h[Легкое перышко]|h|r",
-                    name = "Легкое перышко",
-                    count = 8,
                 },
             },
         },
