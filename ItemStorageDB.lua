@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796918376
+ItemStorageDB_LastUpdate = 1796918917
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9257,10 +9257,10 @@ ItemStorageDB = {
     },
     {
         name = "Медяшка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-09 23:42:11",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-10 19:08:37",
         money = 41967,
-        empty = 149,
+        empty = 144,
         location = "Оргриммар",
         items = {
             {
@@ -9396,7 +9396,12 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2840:0:0:0:0:0:0:0:10|h[Медный слиток]|h|r",
                 name = "Медный слиток",
-                count = 36,
+                count = 112,
+            },
+            {
+                link = "|cffffffff|Hitem:2841:0:0:0:0:0:0:0:10|h[Бронзовый слиток]|h|r",
+                name = "Бронзовый слиток",
+                count = 68,
             },
             {
                 link = "|cffffffff|Hitem:3575:0:0:0:0:0:0:0:10|h[Железный слиток]|h|r",
@@ -9406,7 +9411,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3576:0:0:0:0:0:0:0:10|h[Оловянный слиток]|h|r",
                 name = "Оловянный слиток",
-                count = 234,
+                count = 283,
             },
             {
                 link = "|cffffffff|Hitem:36909:0:0:0:0:0:0:0:10|h[Кобальтовая руда]|h|r",
@@ -9430,7 +9435,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796852523,
+            last_update = 1796918850,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9600,8 +9605,23 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796852525,
+            last_update = 1796918876,
             items = {
+                {
+                    link = "|cffffffff|Hitem:2840:0:0:0:0:0:0:0:10|h[Медный слиток]|h|r",
+                    name = "Медный слиток",
+                    count = 76,
+                },
+                {
+                    link = "|cffffffff|Hitem:2841:0:0:0:0:0:0:0:10|h[Бронзовый слиток]|h|r",
+                    name = "Бронзовый слиток",
+                    count = 68,
+                },
+                {
+                    link = "|cffffffff|Hitem:3576:0:0:0:0:0:0:0:10|h[Оловянный слиток]|h|r",
+                    name = "Оловянный слиток",
+                    count = 49,
+                },
             },
         },
     },
