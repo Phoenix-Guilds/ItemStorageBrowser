@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796919577
+ItemStorageDB_LastUpdate = 1796919650
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9628,7 +9628,7 @@ ItemStorageDB = {
     {
         name = "Мензурочка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 19:09:31",
+        updated_at = "2026-12-10 19:20:50",
         money = 168636,
         empty = 52,
         location = "Оргриммар",
@@ -9756,7 +9756,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2459:0:0:0:0:0:0:0:10|h[Зелье скорости]|h|r",
                 name = "Зелье скорости",
-                count = 20,
+                count = 18,
             },
             {
                 link = "|cffffffff|Hitem:28100:0:0:0:0:0:0:0:10|h[Флакон с летучим лечебным зельем]|h|r",
@@ -10045,7 +10045,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796746163,
+            last_update = 1796919560,
             items = {
                 {
                     link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -10125,7 +10125,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2459:0:0:0:0:0:0:0:10|h[Зелье скорости]|h|r",
                     name = "Зелье скорости",
-                    count = 20,
+                    count = 18,
                 },
                 {
                     link = "|cffffffff|Hitem:28103:0:0:0:0:0:0:0:10|h[Эликсир адепта]|h|r",
@@ -10360,7 +10360,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796746165,
+            last_update = 1796919569,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
