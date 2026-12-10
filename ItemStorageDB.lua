@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796914833
+ItemStorageDB_LastUpdate = 1796918376
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -3853,9 +3853,9 @@ ItemStorageDB = {
     {
         name = "Дробящая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 17:03:28",
+        updated_at = "2026-12-10 18:59:36",
         money = 158410,
-        empty = 133,
+        empty = 135,
         location = "Оргриммар",
         items = {
             {
@@ -3964,11 +3964,6 @@ ItemStorageDB = {
                 count = 2,
             },
             {
-                link = "|cff0070dd|Hitem:37802:0:0:0:0:0:0:0:10|h[Острие Эланора]|h|r",
-                name = "Острие Эланора",
-                count = 2,
-            },
-            {
                 link = "|cff0070dd|Hitem:37803:0:0:0:0:0:0:0:10|h[Животворная ветвь Лолы]|h|r",
                 name = "Животворная ветвь Лолы",
                 count = 1,
@@ -4060,7 +4055,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796738542,
+            last_update = 1796918231,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23197:0:0:0:0:0:0:0:10|h[Идол Луны]|h|r",
@@ -4260,13 +4255,8 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796738568,
+            last_update = 1796918283,
             items = {
-                {
-                    link = "|cff0070dd|Hitem:37802:0:0:0:0:0:0:0:10|h[Острие Эланора]|h|r",
-                    name = "Острие Эланора",
-                    count = 2,
-                },
             },
         },
     },
