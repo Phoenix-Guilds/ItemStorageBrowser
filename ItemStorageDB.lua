@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796919408
+ItemStorageDB_LastUpdate = 1796919430
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -3853,7 +3853,7 @@ ItemStorageDB = {
     {
         name = "Дробящая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-10 18:59:36",
+        updated_at = "2026-12-10 19:17:10",
         money = 158410,
         empty = 135,
         location = "Оргриммар",
@@ -4055,7 +4055,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796918231,
+            last_update = 1796919356,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23197:0:0:0:0:0:0:0:10|h[Идол Луны]|h|r",
@@ -4188,11 +4188,6 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
-                    link = "|cff0070dd|Hitem:37807:0:0:0:0:0:0:0:10|h[Заостренный мечелом Линдии]|h|r",
-                    name = "Заостренный мечелом Линдии",
-                    count = 1,
-                },
-                {
                     link = "|cff0070dd|Hitem:37808:0:0:0:0:0:0:0:10|h[Драконий зубодробитель]|h|r",
                     name = "Драконий зубодробитель",
                     count = 2,
@@ -4255,8 +4250,13 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796918283,
+            last_update = 1796919370,
             items = {
+                {
+                    link = "|cff0070dd|Hitem:37807:0:0:0:0:0:0:0:10|h[Заостренный мечелом Линдии]|h|r",
+                    name = "Заостренный мечелом Линдии",
+                    count = 1,
+                },
             },
         },
     },
