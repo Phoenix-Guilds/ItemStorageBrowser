@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796919650
+ItemStorageDB_LastUpdate = 1796919802
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -14383,7 +14383,7 @@ ItemStorageDB = {
     {
         name = "Пыляшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-08 19:59:43",
+        updated_at = "2026-12-10 19:23:22",
         money = 2157478,
         empty = 100,
         location = "Оргриммар",
@@ -14436,7 +14436,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:34052:0:0:0:0:0:0:0:10|h[Осколок грез]|h|r",
                 name = "Осколок грез",
-                count = 182,
+                count = 178,
             },
             {
                 link = "|cff0070dd|Hitem:34053:0:0:0:0:0:0:0:10|h[Маленький осколок грез]|h|r",
@@ -14605,7 +14605,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796749157,
+            last_update = 1796919704,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10978:0:0:0:0:0:0:0:10|h[Малый мерцающий осколок]|h|r",
@@ -14655,7 +14655,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:34052:0:0:0:0:0:0:0:10|h[Осколок грез]|h|r",
                     name = "Осколок грез",
-                    count = 182,
+                    count = 178,
                 },
                 {
                     link = "|cff0070dd|Hitem:34053:0:0:0:0:0:0:0:10|h[Маленький осколок грез]|h|r",
@@ -14785,7 +14785,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796749175,
+            last_update = 1796919722,
             items = {
                 {
                     link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
