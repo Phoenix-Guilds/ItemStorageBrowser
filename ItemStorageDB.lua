@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796938538
+ItemStorageDB_LastUpdate = 1796938602
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -4277,15 +4277,20 @@ ItemStorageDB = {
     },
     {
         name = "Запределька",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-10 20:17:23",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-10 23:36:42",
         money = 13629,
-        empty = 64,
+        empty = 63,
         location = "Оргриммар",
         items = {
             {
                 link = "|cff1eff00|Hitem:10270:0:0:0:0:0:793:0:10|h[Сапоги искусной работы со знаком совы]|h|r",
                 name = "Сапоги искусной работы со знаком совы",
+                count = 1,
+            },
+            {
+                link = "|cff1eff00|Hitem:12005:0:0:0:0:0:1206:0:10|h[Гранитное кольцо со знаком медведя]|h|r",
+                name = "Гранитное кольцо со знаком медведя",
                 count = 1,
             },
             {
@@ -5005,11 +5010,16 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796922976,
+            last_update = 1796938581,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10270:0:0:0:0:0:793:0:10|h[Сапоги искусной работы со знаком совы]|h|r",
                     name = "Сапоги искусной работы со знаком совы",
+                    count = 1,
+                },
+                {
+                    link = "|cff1eff00|Hitem:12005:0:0:0:0:0:1206:0:10|h[Гранитное кольцо со знаком медведя]|h|r",
+                    name = "Гранитное кольцо со знаком медведя",
                     count = 1,
                 },
                 {
@@ -5445,7 +5455,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796922979,
+            last_update = 1796938597,
             items = {
                 {
                     link = "|cff1eff00|Hitem:25100:0:0:0:0:0:-14:15:10|h[Ленный клинок со знаком тигра]|h|r",
