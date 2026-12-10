@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1796937584
+ItemStorageDB_LastUpdate = 1796937622
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6713,7 +6713,7 @@ ItemStorageDB = {
     {
         name = "Каменюшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-09 23:42:46",
+        updated_at = "2026-12-10 23:20:22",
         money = 761001,
         empty = 46,
         location = "Оргриммар",
@@ -6871,7 +6871,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:36923:0:0:0:0:0:0:0:10|h[Кальцедоний]|h|r",
                 name = "Кальцедоний",
-                count = 4,
+                count = 5,
             },
             {
                 link = "|cff1eff00|Hitem:36926:0:0:0:0:0:0:0:10|h[Сумрачный кристалл]|h|r",
@@ -7050,7 +7050,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796852555,
+            last_update = 1796937614,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23436:0:0:0:0:0:0:0:10|h[Животворный рубин]|h|r",
@@ -7200,7 +7200,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:36923:0:0:0:0:0:0:0:10|h[Кальцедоний]|h|r",
                     name = "Кальцедоний",
-                    count = 4,
+                    count = 5,
                 },
                 {
                     link = "|cff1eff00|Hitem:36926:0:0:0:0:0:0:0:10|h[Сумрачный кристалл]|h|r",
@@ -7295,7 +7295,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796852561,
+            last_update = 1796937617,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41611:0:0:0:0:0:0:0:10|h[Извечная поясная пряжка]|h|r",
