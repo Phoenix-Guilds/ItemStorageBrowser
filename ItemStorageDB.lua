@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797013313
+ItemStorageDB_LastUpdate = 1797013376
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -14682,10 +14682,10 @@ ItemStorageDB = {
     },
     {
         name = "Пыляшка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-10 19:23:22",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-11 20:22:56",
         money = 2157478,
-        empty = 100,
+        empty = 99,
         location = "Оргриммар",
         items = {
             {
@@ -14876,7 +14876,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:25844:0:0:0:0:0:0:0:10|h[Адамантитовый жезл]|h|r",
                 name = "Адамантитовый жезл",
-                count = 7,
+                count = 8,
             },
             {
                 link = "|cffffffff|Hitem:25845:0:0:0:0:0:0:0:10|h[Этерниевый жезл]|h|r",
@@ -14905,7 +14905,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796919704,
+            last_update = 1797013367,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10978:0:0:0:0:0:0:0:10|h[Малый мерцающий осколок]|h|r",
@@ -15085,7 +15085,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796919722,
+            last_update = 1797013371,
             items = {
                 {
                     link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
@@ -15110,7 +15110,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:25844:0:0:0:0:0:0:0:10|h[Адамантитовый жезл]|h|r",
                     name = "Адамантитовый жезл",
-                    count = 7,
+                    count = 8,
                 },
                 {
                     link = "|cffffffff|Hitem:25845:0:0:0:0:0:0:0:10|h[Этерниевый жезл]|h|r",
