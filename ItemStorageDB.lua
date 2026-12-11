@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797019437
+ItemStorageDB_LastUpdate = 1797019921
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-10 23:39:20",
+        updated_at = "2026-12-11 22:12:01",
         money = 72710,
-        empty = 52,
+        empty = 51,
         location = "Оргриммар",
         items = {
             {
@@ -3091,7 +3091,7 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:1204:0:0:0:0:0:0:0:10|h[Зеленая башня]|h|r",
                 name = "Зеленая башня",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cffa335ee|Hitem:1263:0:0:0:0:0:0:0:10|h[Мозгоруб]|h|r",
@@ -3195,7 +3195,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796938753,
+            last_update = 1797019913,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3695,7 +3695,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796938755,
+            last_update = 1797019915,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3850,7 +3850,7 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:1204:0:0:0:0:0:0:0:10|h[Зеленая башня]|h|r",
                     name = "Зеленая башня",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cffa335ee|Hitem:14555:0:0:0:0:0:0:0:10|h[Солнечное лезвие Алькора]|h|r",
