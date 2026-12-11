@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797013376
+ItemStorageDB_LastUpdate = 1797013419
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10628,7 +10628,7 @@ ItemStorageDB = {
     {
         name = "Мушкетон",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-11 18:14:36",
+        updated_at = "2026-12-11 20:23:39",
         money = 14062,
         empty = 103,
         location = "Оргриммар",
@@ -10761,7 +10761,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:29425:0:0:0:0:0:0:0:10|h[Знак Кил'джедена]|h|r",
                 name = "Знак Кил'джедена",
-                count = 158,
+                count = 164,
             },
             {
                 link = "|cffffffff|Hitem:29426:0:0:0:0:0:0:0:10|h[Перстень Огнекрылов]|h|r",
@@ -10835,7 +10835,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797005527,
+            last_update = 1797013412,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -10960,7 +10960,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:29425:0:0:0:0:0:0:0:10|h[Знак Кил'джедена]|h|r",
                     name = "Знак Кил'джедена",
-                    count = 158,
+                    count = 164,
                 },
                 {
                     link = "|cffffffff|Hitem:29426:0:0:0:0:0:0:0:10|h[Перстень Огнекрылов]|h|r",
@@ -11035,7 +11035,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797005545,
+            last_update = 1797013415,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
