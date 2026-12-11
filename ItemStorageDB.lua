@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797014853
+ItemStorageDB_LastUpdate = 1797017276
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -5758,7 +5758,7 @@ ItemStorageDB = {
     {
         name = "Извечка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-10 23:51:35",
+        updated_at = "2026-12-11 21:27:56",
         money = 899680,
         empty = 78,
         location = "Оргриммар",
@@ -5821,7 +5821,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:22451:0:0:0:0:0:0:0:10|h[Изначальный Воздух]|h|r",
                 name = "Изначальный Воздух",
-                count = 3,
+                count = 2,
             },
             {
                 link = "|cff1eff00|Hitem:22452:0:0:0:0:0:0:0:10|h[Изначальная Земля]|h|r",
@@ -6060,7 +6060,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796939487,
+            last_update = 1797017247,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31079:0:0:0:0:0:0:0:10|h[Переменчивый адамантит]|h|r",
@@ -6110,7 +6110,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:22451:0:0:0:0:0:0:0:10|h[Изначальный Воздух]|h|r",
                     name = "Изначальный Воздух",
-                    count = 3,
+                    count = 2,
                 },
                 {
                     link = "|cff1eff00|Hitem:22452:0:0:0:0:0:0:0:10|h[Изначальная Земля]|h|r",
@@ -6315,7 +6315,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796939490,
+            last_update = 1797017263,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
