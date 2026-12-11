@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797022473
+ItemStorageDB_LastUpdate = 1797023043
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9773,9 +9773,9 @@ ItemStorageDB = {
     {
         name = "Мензурочка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-11 19:40:31",
+        updated_at = "2026-12-11 23:04:03",
         money = 168636,
-        empty = 49,
+        empty = 51,
         location = "Оргриммар",
         items = {
             {
@@ -9871,12 +9871,12 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:22829:0:0:0:0:0:0:0:10|h[Гигантский флакон с лечебным зельем]|h|r",
                 name = "Гигантский флакон с лечебным зельем",
-                count = 152,
+                count = 132,
             },
             {
                 link = "|cffffffff|Hitem:22832:0:0:0:0:0:0:0:10|h[Гигантский флакон с зельем маны]|h|r",
                 name = "Гигантский флакон с зельем маны",
-                count = 105,
+                count = 85,
             },
             {
                 link = "|cffffffff|Hitem:2454:0:0:0:0:0:0:0:10|h[Эликсир львиной силы]|h|r",
@@ -10195,7 +10195,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797010804,
+            last_update = 1797022935,
             items = {
                 {
                     link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -10515,7 +10515,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797010819,
+            last_update = 1797023036,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
@@ -10550,12 +10550,12 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:22829:0:0:0:0:0:0:0:10|h[Гигантский флакон с лечебным зельем]|h|r",
                     name = "Гигантский флакон с лечебным зельем",
-                    count = 152,
+                    count = 132,
                 },
                 {
                     link = "|cffffffff|Hitem:22832:0:0:0:0:0:0:0:10|h[Гигантский флакон с зельем маны]|h|r",
                     name = "Гигантский флакон с зельем маны",
-                    count = 105,
+                    count = 85,
                 },
                 {
                     link = "|cffffffff|Hitem:2455:0:0:0:0:0:0:0:10|h[Крохотный флакон с зельем маны]|h|r",
