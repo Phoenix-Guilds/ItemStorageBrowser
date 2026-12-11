@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797006200
+ItemStorageDB_LastUpdate = 1797010831
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9773,7 +9773,7 @@ ItemStorageDB = {
     {
         name = "Мензурочка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-10 23:55:30",
+        updated_at = "2026-12-11 19:40:31",
         money = 168636,
         empty = 49,
         location = "Оргриммар",
@@ -9966,7 +9966,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3388:0:0:0:0:0:0:0:10|h[Крепкое зелье тролльей крови]|h|r",
                 name = "Крепкое зелье тролльей крови",
-                count = 29,
+                count = 28,
             },
             {
                 link = "|cffffffff|Hitem:3390:0:0:0:0:0:0:0:10|h[Малый эликсир ловкости]|h|r",
@@ -10195,7 +10195,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796939721,
+            last_update = 1797010804,
             items = {
                 {
                     link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -10315,7 +10315,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3388:0:0:0:0:0:0:0:10|h[Крепкое зелье тролльей крови]|h|r",
                     name = "Крепкое зелье тролльей крови",
-                    count = 29,
+                    count = 28,
                 },
                 {
                     link = "|cffffffff|Hitem:3390:0:0:0:0:0:0:0:10|h[Малый эликсир ловкости]|h|r",
@@ -10515,7 +10515,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796939724,
+            last_update = 1797010819,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
