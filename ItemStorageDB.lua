@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797019921
+ItemStorageDB_LastUpdate = 1797019964
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -24678,9 +24678,9 @@ ItemStorageDB = {
     {
         name = "Ювелирная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-11 20:13:59",
+        updated_at = "2026-12-11 22:12:44",
         money = 194111,
-        empty = 55,
+        empty = 54,
         location = "Оргриммар",
         items = {
             {
@@ -25111,7 +25111,7 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:1980:0:0:0:0:0:0:0:10|h[Кольцо нижнего мира]|h|r",
                 name = "Кольцо нижнего мира",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cffa335ee|Hitem:833:0:0:0:0:0:0:0:10|h[Жизнекамень]|h|r",
@@ -25125,7 +25125,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797012813,
+            last_update = 1797019951,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -25430,7 +25430,7 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:1980:0:0:0:0:0:0:0:10|h[Кольцо нижнего мира]|h|r",
                     name = "Кольцо нижнего мира",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cffa335ee|Hitem:942:0:0:0:0:0:0:0:10|h[Кольцо заморозки]|h|r",
@@ -25440,7 +25440,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797012823,
+            last_update = 1797019955,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
