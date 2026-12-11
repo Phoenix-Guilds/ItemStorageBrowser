@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797012021
+ItemStorageDB_LastUpdate = 1797012064
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -11783,7 +11783,7 @@ ItemStorageDB = {
     {
         name = "Нордочка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-10 23:35:38",
+        updated_at = "2026-12-11 20:01:04",
         money = 3778,
         empty = 1,
         location = "Оргриммар",
@@ -12825,7 +12825,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796937514,
+            last_update = 1797012043,
             items = {
                 {
                     link = "|cff1eff00|Hitem:24619:0:0:0:0:0:-38:32:10|h[Наплечные пластины охранника с меткой пророка]|h|r",
@@ -13525,7 +13525,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796938527,
+            last_update = 1797012047,
             items = {
                 {
                     link = "|cff1eff00|Hitem:35955:0:0:0:0:0:-36:50:10|h[Далеченский пояс с меткой волшебника]|h|r",
