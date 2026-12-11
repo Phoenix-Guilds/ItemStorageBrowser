@@ -1,9 +1,9 @@
-ItemStorageDB_LastUpdate = 1797010895
+ItemStorageDB_LastUpdate = 1797011846
 ItemStorageDB = {
     {
         name = "Бумажная",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-11 14:44:29",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-11 19:57:26",
         money = 339404,
         empty = 89,
         location = "Оргриммар",
@@ -141,7 +141,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:41100:0:0:0:0:0:0:0:10|h[Символ праведной защиты]|h|r",
                 name = "Символ праведной защиты",
-                count = 4,
+                count = 3,
             },
             {
                 link = "|cffffffff|Hitem:41101:0:0:0:0:0:0:0:10|h[Символ щита мстителя]|h|r",
@@ -151,7 +151,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:41103:0:0:0:0:0:0:0:10|h[Символ экзорцизма]|h|r",
                 name = "Символ экзорцизма",
-                count = 5,
+                count = 4,
             },
             {
                 link = "|cffffffff|Hitem:41104:0:0:0:0:0:0:0:10|h[Символ очищения]|h|r",
@@ -791,7 +791,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:43367:0:0:0:0:0:0:0:10|h[Символ возложения рук]|h|r",
                 name = "Символ возложения рук",
-                count = 7,
+                count = 6,
             },
             {
                 link = "|cffffffff|Hitem:43368:0:0:0:0:0:0:0:10|h[Символ чутья на нежить]|h|r",
@@ -1026,7 +1026,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:43869:0:0:0:0:0:0:0:10|h[Символ печати отмщения]|h|r",
                 name = "Символ печати отмщения",
-                count = 5,
+                count = 4,
             },
             {
                 link = "|cffffffff|Hitem:44922:0:0:0:0:0:0:0:10|h[Символ тайфуна]|h|r",
@@ -1270,7 +1270,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796989454,
+            last_update = 1797011792,
             items = {
                 {
                     link = "|cffffffff|Hitem:40896:0:0:0:0:0:0:0:10|h[Символ неистового восстановления]|h|r",
@@ -1400,7 +1400,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:41100:0:0:0:0:0:0:0:10|h[Символ праведной защиты]|h|r",
                     name = "Символ праведной защиты",
-                    count = 4,
+                    count = 3,
                 },
                 {
                     link = "|cffffffff|Hitem:41101:0:0:0:0:0:0:0:10|h[Символ щита мстителя]|h|r",
@@ -1410,7 +1410,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:41103:0:0:0:0:0:0:0:10|h[Символ экзорцизма]|h|r",
                     name = "Символ экзорцизма",
-                    count = 5,
+                    count = 4,
                 },
                 {
                     link = "|cffffffff|Hitem:41104:0:0:0:0:0:0:0:10|h[Символ очищения]|h|r",
@@ -2050,7 +2050,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:43367:0:0:0:0:0:0:0:10|h[Символ возложения рук]|h|r",
                     name = "Символ возложения рук",
-                    count = 7,
+                    count = 6,
                 },
                 {
                     link = "|cffffffff|Hitem:43368:0:0:0:0:0:0:0:10|h[Символ чутья на нежить]|h|r",
@@ -2285,7 +2285,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:43869:0:0:0:0:0:0:0:10|h[Символ печати отмщения]|h|r",
                     name = "Символ печати отмщения",
-                    count = 5,
+                    count = 4,
                 },
                 {
                     link = "|cffffffff|Hitem:44922:0:0:0:0:0:0:0:10|h[Символ тайфуна]|h|r",
@@ -2530,7 +2530,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796989461,
+            last_update = 1797011801,
             items = {
                 {
                     link = "|cff1eff00|Hitem:45912:0:0:0:0:0:0:0:10|h[Книга познания символов]|h|r",
