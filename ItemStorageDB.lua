@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797082770
+ItemStorageDB_LastUpdate = 1797082811
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23203,9 +23203,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-12 15:38:04",
+        updated_at = "2026-12-12 15:40:11",
         money = 173936,
-        empty = 52,
+        empty = 51,
         location = "Оргриммар",
         items = {
             {
@@ -23366,7 +23366,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13102:0:0:0:0:0:0:0:10|h[Милость Кассандры]|h|r",
                 name = "Милость Кассандры",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13103:0:0:0:0:0:0:0:10|h[Оплечье Ядовитого паука]|h|r",
@@ -23845,7 +23845,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797082672,
+            last_update = 1797082802,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -24380,7 +24380,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797082675,
+            last_update = 1797082806,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12979:0:0:0:0:0:0:0:10|h[Мертвопламенный плащ]|h|r",
@@ -24420,6 +24420,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13101:0:0:0:0:0:0:0:10|h[Ботинки Волкогонца]|h|r",
                     name = "Ботинки Волкогонца",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13102:0:0:0:0:0:0:0:10|h[Милость Кассандры]|h|r",
+                    name = "Милость Кассандры",
                     count = 1,
                 },
                 {
