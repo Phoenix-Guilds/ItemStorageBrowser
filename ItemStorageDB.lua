@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797096916
+ItemStorageDB_LastUpdate = 1797096955
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10533,9 +10533,9 @@ ItemStorageDB = {
     {
         name = "Мушкетон",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-12 15:55:55",
+        updated_at = "2026-12-12 19:35:55",
         money = 14062,
-        empty = 103,
+        empty = 100,
         location = "Оргриммар",
         items = {
             {
@@ -10552,6 +10552,11 @@ ItemStorageDB = {
                 link = "|cff1eff00|Hitem:29740:0:0:0:0:0:0:0:10|h[Латные перчатки Скверны]|h|r",
                 name = "Латные перчатки Скверны",
                 count = 8,
+            },
+            {
+                link = "|cff1eff00|Hitem:4255:0:0:0:0:0:0:0:10|h[Зеленый кожаный доспех]|h|r",
+                name = "Зеленый кожаный доспех",
+                count = 3,
             },
             {
                 link = "|cff1eff00|Hitem:43297:0:0:0:0:0:0:0:10|h[Поврежденное ожерелье]|h|r",
@@ -10740,7 +10745,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797083749,
+            last_update = 1797096947,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -10756,6 +10761,11 @@ ItemStorageDB = {
                     link = "|cff1eff00|Hitem:29740:0:0:0:0:0:0:0:10|h[Латные перчатки Скверны]|h|r",
                     name = "Латные перчатки Скверны",
                     count = 8,
+                },
+                {
+                    link = "|cff1eff00|Hitem:4255:0:0:0:0:0:0:0:10|h[Зеленый кожаный доспех]|h|r",
+                    name = "Зеленый кожаный доспех",
+                    count = 3,
                 },
                 {
                     link = "|cff1eff00|Hitem:43297:0:0:0:0:0:0:0:10|h[Поврежденное ожерелье]|h|r",
@@ -10935,7 +10945,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797083750,
+            last_update = 1797096950,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
