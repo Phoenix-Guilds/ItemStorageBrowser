@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797081531
+ItemStorageDB_LastUpdate = 1797082568
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -18078,7 +18078,7 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-10 00:10:53",
+        updated_at = "2026-12-12 15:36:08",
         money = 48852,
         empty = 41,
         location = "Оргриммар",
@@ -19050,7 +19050,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796854193,
+            last_update = 1797081711,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10047:0:0:0:0:0:0:0:10|h[Простой килт]|h|r",
@@ -19328,11 +19328,6 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cff1eff00|Hitem:2307:929:0:0:0:0:0:0:10|h[Тонкие кожаные сапоги]|h|r",
-                    name = "Тонкие кожаные сапоги",
-                    count = 1,
-                },
-                {
                     link = "|cff1eff00|Hitem:2312:931:0:0:0:0:0:0:10|h[Тонкие кожаные перчатки]|h|r",
                     name = "Тонкие кожаные перчатки",
                     count = 1,
@@ -19430,7 +19425,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:3313:1892:0:0:0:0:0:0:10|h[Парадная кожаная портупея]|h|r",
                     name = "Парадная кожаная портупея",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:3315:0:0:0:0:0:0:0:10|h[Парадная кожаная набедренная повязка]|h|r",
@@ -19750,7 +19745,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796854248,
+            last_update = 1797081873,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
@@ -19823,6 +19818,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cff1eff00|Hitem:2307:929:0:0:0:0:0:0:10|h[Тонкие кожаные сапоги]|h|r",
+                    name = "Тонкие кожаные сапоги",
+                    count = 1,
+                },
+                {
                     link = "|cff1eff00|Hitem:3039:0:0:0:0:0:0:0:10|h[Короткий ясеневый лук]|h|r",
                     name = "Короткий ясеневый лук",
                     count = 1,
@@ -19855,6 +19855,11 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:3199:20319:0:0:0:0:851:0:10|h[Грозный Убийца со знаком орла]|h|r",
                     name = "Грозный Убийца со знаком орла",
+                    count = 1,
+                },
+                {
+                    link = "|cff1eff00|Hitem:3313:1892:0:0:0:0:0:0:10|h[Парадная кожаная портупея]|h|r",
+                    name = "Парадная кожаная портупея",
                     count = 1,
                 },
                 {
