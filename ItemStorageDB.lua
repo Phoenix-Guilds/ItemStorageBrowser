@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797087624
+ItemStorageDB_LastUpdate = 1797088577
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20033,9 +20033,9 @@ ItemStorageDB = {
     {
         name = "Сумчатая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-12 15:41:04",
+        updated_at = "2026-12-12 17:16:17",
         money = 45,
-        empty = 93,
+        empty = 39,
         location = "Оргриммар",
         items = {
             {
@@ -20056,7 +20056,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:21841:0:0:0:0:0:0:0:10|h[Сумка из ткани Пустоты]|h|r",
                 name = "Сумка из ткани Пустоты",
-                count = 75,
+                count = 125,
             },
             {
                 link = "|cff1eff00|Hitem:30745:0:0:0:0:0:0:0:10|h[Тяжелый ящик с инструментами]|h|r",
@@ -20076,7 +20076,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:41599:0:0:0:0:0:0:0:10|h[Сумка из ледяной ткани]|h|r",
                 name = "Сумка из ледяной ткани",
-                count = 12,
+                count = 16,
             },
             {
                 link = "|cff1eff00|Hitem:4500:0:0:0:0:0:0:0:10|h[Рюкзак путника]|h|r",
@@ -20100,7 +20100,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797082856,
+            last_update = 1797088040,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23775:0:0:0:0:0:0:0:10|h[Титановый ящик с инструментами]|h|r",
@@ -20120,7 +20120,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:21841:0:0:0:0:0:0:0:10|h[Сумка из ткани Пустоты]|h|r",
                     name = "Сумка из ткани Пустоты",
-                    count = 19,
+                    count = 69,
                 },
                 {
                     link = "|cff1eff00|Hitem:30745:0:0:0:0:0:0:0:10|h[Тяжелый ящик с инструментами]|h|r",
@@ -20160,7 +20160,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797082859,
+            last_update = 1797088040,
             items = {
                 {
                     link = "|cff1eff00|Hitem:21841:0:0:0:0:0:0:0:10|h[Сумка из ткани Пустоты]|h|r",
@@ -20170,7 +20170,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:41599:0:0:0:0:0:0:0:10|h[Сумка из ледяной ткани]|h|r",
                     name = "Сумка из ледяной ткани",
-                    count = 12,
+                    count = 16,
                 },
             },
         },
