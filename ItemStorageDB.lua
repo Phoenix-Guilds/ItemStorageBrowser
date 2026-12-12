@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797101796
+ItemStorageDB_LastUpdate = 1797101902
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23223,9 +23223,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-12 17:00:24",
+        updated_at = "2026-12-12 20:58:22",
         money = 173936,
-        empty = 49,
+        empty = 50,
         location = "Оргриммар",
         items = {
             {
@@ -23496,7 +23496,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13127:0:0:0:0:0:0:0:10|h[Корона северного разбойника]|h|r",
                 name = "Корона северного разбойника",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13128:0:0:0:0:0:0:0:10|h[Шлем Большого Берга]|h|r",
@@ -23870,7 +23870,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797087617,
+            last_update = 1797101850,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -24405,7 +24405,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797087620,
+            last_update = 1797101892,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12979:0:0:0:0:0:0:0:10|h[Мертвопламенный плащ]|h|r",
@@ -24480,11 +24480,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13120:0:0:0:0:0:0:0:10|h[Наручи Гневливого]|h|r",
                     name = "Наручи Гневливого",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:13127:0:0:0:0:0:0:0:10|h[Корона северного разбойника]|h|r",
-                    name = "Корона северного разбойника",
                     count = 1,
                 },
                 {
