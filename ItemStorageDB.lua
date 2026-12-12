@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797119673
+ItemStorageDB_LastUpdate = 1797119778
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23167,10 +23167,10 @@ ItemStorageDB = {
     },
     {
         name = "Шмоточка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-13 00:56:28",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-13 02:56:18",
         money = 173936,
-        empty = 54,
+        empty = 55,
         location = "Оргриммар",
         items = {
             {
@@ -23436,7 +23436,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13128:0:0:0:0:0:0:0:10|h[Шлем Большого Берга]|h|r",
                 name = "Шлем Большого Берга",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13130:0:0:0:0:0:0:0:10|h[Набедренники Ветрокрылых]|h|r",
@@ -23800,7 +23800,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797116161,
+            last_update = 1797119708,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -24040,7 +24040,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13128:0:0:0:0:0:0:0:10|h[Шлем Большого Берга]|h|r",
                     name = "Шлем Большого Берга",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13130:0:0:0:0:0:0:0:10|h[Набедренники Ветрокрылых]|h|r",
@@ -24325,7 +24325,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797116180,
+            last_update = 1797119761,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12979:0:0:0:0:0:0:0:10|h[Мертвопламенный плащ]|h|r",
