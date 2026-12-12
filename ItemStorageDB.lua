@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797096691
+ItemStorageDB_LastUpdate = 1797096789
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9683,7 +9683,7 @@ ItemStorageDB = {
     {
         name = "Мензурочка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-12 16:36:26",
+        updated_at = "2026-12-12 19:33:09",
         money = 168636,
         empty = 53,
         location = "Оргриммар",
@@ -10016,7 +10016,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:5996:0:0:0:0:0:0:0:10|h[Эликсир подводного дыхания]|h|r",
                 name = "Эликсир подводного дыхания",
-                count = 85,
+                count = 82,
             },
             {
                 link = "|cffffffff|Hitem:5997:0:0:0:0:0:0:0:10|h[Слабый эликсир защиты]|h|r",
@@ -10100,7 +10100,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797086174,
+            last_update = 1797096742,
             items = {
                 {
                     link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -10345,7 +10345,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:5996:0:0:0:0:0:0:0:10|h[Эликсир подводного дыхания]|h|r",
                     name = "Эликсир подводного дыхания",
-                    count = 85,
+                    count = 82,
                 },
                 {
                     link = "|cffffffff|Hitem:5997:0:0:0:0:0:0:0:10|h[Слабый эликсир защиты]|h|r",
@@ -10415,7 +10415,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797086176,
+            last_update = 1797096750,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
