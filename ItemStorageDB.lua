@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797116119
+ItemStorageDB_LastUpdate = 1797116188
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23223,9 +23223,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-13 00:53:26",
+        updated_at = "2026-12-13 00:56:28",
         money = 173936,
-        empty = 53,
+        empty = 54,
         location = "Оргриммар",
         items = {
             {
@@ -23337,11 +23337,6 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:13071:0:0:0:0:0:0:0:10|h[Латная боевая перчатка Хаку]|h|r",
                 name = "Латная боевая перчатка Хаку",
                 count = 2,
-            },
-            {
-                link = "|cff0070dd|Hitem:13072:0:0:0:0:0:0:0:10|h[Рукавицы Каменной хватки]|h|r",
-                name = "Рукавицы Каменной хватки",
-                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13073:0:0:0:0:0:0:0:10|h[Шлем Маг-Тола]|h|r",
@@ -23860,7 +23855,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797115987,
+            last_update = 1797116161,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -23951,11 +23946,6 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:13071:0:0:0:0:0:0:0:10|h[Латная боевая перчатка Хаку]|h|r",
                     name = "Латная боевая перчатка Хаку",
                     count = 2,
-                },
-                {
-                    link = "|cff0070dd|Hitem:13072:0:0:0:0:0:0:0:10|h[Рукавицы Каменной хватки]|h|r",
-                    name = "Рукавицы Каменной хватки",
-                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13073:0:0:0:0:0:0:0:10|h[Шлем Маг-Тола]|h|r",
@@ -24390,7 +24380,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797115998,
+            last_update = 1797116180,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12979:0:0:0:0:0:0:0:10|h[Мертвопламенный плащ]|h|r",
