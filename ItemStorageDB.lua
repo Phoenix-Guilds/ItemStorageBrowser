@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797078321
+ItemStorageDB_LastUpdate = 1797078716
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20268,7 +20268,7 @@ ItemStorageDB = {
     {
         name = "Тернистая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-11 20:20:44",
+        updated_at = "2026-12-12 14:31:56",
         money = 283717,
         empty = 29,
         location = "Оргриммар",
@@ -20311,7 +20311,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2740:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 16]|h|r",
                 name = "Зеленые холмы Тернистой долины: стр. 16",
-                count = 49,
+                count = 48,
             },
             {
                 link = "|cffffffff|Hitem:2742:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 18]|h|r",
@@ -20346,11 +20346,11 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2751:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 27]|h|r",
                 name = "Зеленые холмы Тернистой долины: стр. 27",
-                count = 37,
+                count = 36,
             },
         },
         bank = {
-            last_update = 1797013228,
+            last_update = 1797078656,
             items = {
                 {
                     link = "|cffffffff|Hitem:2725:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 1]|h|r",
@@ -20430,7 +20430,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797013240,
+            last_update = 1797078698,
             items = {
                 {
                     link = "|cffffffff|Hitem:2725:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 1]|h|r",
@@ -20470,7 +20470,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2740:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 16]|h|r",
                     name = "Зеленые холмы Тернистой долины: стр. 16",
-                    count = 30,
+                    count = 29,
                 },
                 {
                     link = "|cffffffff|Hitem:2742:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 18]|h|r",
@@ -20505,7 +20505,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2751:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 27]|h|r",
                     name = "Зеленые холмы Тернистой долины: стр. 27",
-                    count = 30,
+                    count = 29,
                 },
             },
         },
