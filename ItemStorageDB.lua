@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797089609
+ItemStorageDB_LastUpdate = 1797089687
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13628,7 +13628,7 @@ ItemStorageDB = {
     {
         name = "Ожерельная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-11 20:46:55",
+        updated_at = "2026-12-12 17:34:47",
         money = 13785,
         empty = 106,
         location = "Оргриммар",
@@ -13930,7 +13930,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797014809,
+            last_update = 1797089627,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31147:0:0:0:0:0:0:0:10|h[Подвеска Хитрости]|h|r",
@@ -14055,7 +14055,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:42338:0:0:0:0:0:0:0:10|h[Нефритовый кинжал-подвеска]|h|r",
                     name = "Нефритовый кинжал-подвеска",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:42339:0:0:0:0:0:0:0:10|h[Ожерелье Кровавого солнца]|h|r",
@@ -14230,8 +14230,13 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797014810,
+            last_update = 1797089629,
             items = {
+                {
+                    link = "|cff0070dd|Hitem:42338:0:0:0:0:0:0:0:10|h[Нефритовый кинжал-подвеска]|h|r",
+                    name = "Нефритовый кинжал-подвеска",
+                    count = 1,
+                },
             },
         },
     },
