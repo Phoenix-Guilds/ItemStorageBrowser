@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797088957
+ItemStorageDB_LastUpdate = 1797089566
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -3877,10 +3877,10 @@ ItemStorageDB = {
     },
     {
         name = "Дробящая",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-10 19:17:10",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-12 17:32:46",
         money = 158410,
-        empty = 135,
+        empty = 136,
         location = "Оргриммар",
         items = {
             {
@@ -4014,11 +4014,6 @@ ItemStorageDB = {
                 count = 2,
             },
             {
-                link = "|cff0070dd|Hitem:37807:0:0:0:0:0:0:0:10|h[Заостренный мечелом Линдии]|h|r",
-                name = "Заостренный мечелом Линдии",
-                count = 1,
-            },
-            {
                 link = "|cff0070dd|Hitem:37808:0:0:0:0:0:0:0:10|h[Драконий зубодробитель]|h|r",
                 name = "Драконий зубодробитель",
                 count = 2,
@@ -4080,7 +4075,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796919356,
+            last_update = 1797089539,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23197:0:0:0:0:0:0:0:10|h[Идол Луны]|h|r",
@@ -4225,7 +4220,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:37810:0:0:0:0:0:0:0:10|h[Оплот-мечелом]|h|r",
                     name = "Оплот-мечелом",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:37811:0:0:0:0:0:0:0:10|h[Увещеватель капитана Карвера]|h|r",
@@ -4275,11 +4270,11 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796919370,
+            last_update = 1797089540,
             items = {
                 {
-                    link = "|cff0070dd|Hitem:37807:0:0:0:0:0:0:0:10|h[Заостренный мечелом Линдии]|h|r",
-                    name = "Заостренный мечелом Линдии",
+                    link = "|cff0070dd|Hitem:37810:0:0:0:0:0:0:0:10|h[Оплот-мечелом]|h|r",
+                    name = "Оплот-мечелом",
                     count = 1,
                 },
             },
