@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797119778
+ItemStorageDB_LastUpdate = 1797119879
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-13 02:41:25",
+        updated_at = "2026-12-13 02:57:59",
         money = 72710,
-        empty = 54,
+        empty = 55,
         location = "Оргриммар",
         items = {
             {
@@ -3086,7 +3086,7 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:1169:0:0:0:0:0:0:0:10|h[Черночерепный щит]|h|r",
                 name = "Черночерепный щит",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cffa335ee|Hitem:1204:0:0:0:0:0:0:0:10|h[Зеленая башня]|h|r",
@@ -3195,7 +3195,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797118805,
+            last_update = 1797119806,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3690,7 +3690,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797118817,
+            last_update = 1797119840,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3836,11 +3836,6 @@ ItemStorageDB = {
                     link = "|cffa335ee|Hitem:1168:0:0:0:0:0:0:0:10|h[Щит пылающего черепа]|h|r",
                     name = "Щит пылающего черепа",
                     count = 2,
-                },
-                {
-                    link = "|cffa335ee|Hitem:1169:0:0:0:0:0:0:0:10|h[Черночерепный щит]|h|r",
-                    name = "Черночерепный щит",
-                    count = 1,
                 },
                 {
                     link = "|cffa335ee|Hitem:1204:0:0:0:0:0:0:0:10|h[Зеленая башня]|h|r",
