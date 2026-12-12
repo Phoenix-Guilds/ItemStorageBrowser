@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797077109
+ItemStorageDB_LastUpdate = 1797077652
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9408,9 +9408,9 @@ ItemStorageDB = {
     {
         name = "Медяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-11 20:36:04",
+        updated_at = "2026-12-12 14:14:12",
         money = 41967,
-        empty = 134,
+        empty = 136,
         location = "Оргриммар",
         items = {
             {
@@ -9556,7 +9556,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3575:0:0:0:0:0:0:0:10|h[Железный слиток]|h|r",
                 name = "Железный слиток",
-                count = 596,
+                count = 545,
             },
             {
                 link = "|cffffffff|Hitem:3576:0:0:0:0:0:0:0:10|h[Оловянный слиток]|h|r",
@@ -9585,7 +9585,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797014082,
+            last_update = 1797077548,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9745,7 +9745,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3858:0:0:0:0:0:0:0:10|h[Мифриловая руда]|h|r",
                     name = "Мифриловая руда",
-                    count = 420,
+                    count = 320,
                 },
                 {
                     link = "|cffffffff|Hitem:3859:0:0:0:0:0:0:0:10|h[Стальной слиток]|h|r",
@@ -9760,12 +9760,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797014082,
+            last_update = 1797077549,
             items = {
                 {
-                    link = "|cffffffff|Hitem:3575:0:0:0:0:0:0:0:10|h[Железный слиток]|h|r",
-                    name = "Железный слиток",
-                    count = 51,
+                    link = "|cffffffff|Hitem:3858:0:0:0:0:0:0:0:10|h[Мифриловая руда]|h|r",
+                    name = "Мифриловая руда",
+                    count = 100,
                 },
             },
         },
