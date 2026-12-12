@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797087290
+ItemStorageDB_LastUpdate = 1797087322
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -5758,7 +5758,7 @@ ItemStorageDB = {
     {
         name = "Извечка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-12 16:11:46",
+        updated_at = "2026-12-12 16:55:22",
         money = 899680,
         empty = 78,
         location = "Оргриммар",
@@ -6016,7 +6016,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:7070:0:0:0:0:0:0:0:10|h[Первородная вода]|h|r",
                 name = "Первородная вода",
-                count = 261,
+                count = 265,
             },
             {
                 link = "|cffffffff|Hitem:7075:0:0:0:0:0:0:0:10|h[Ядро земли]|h|r",
@@ -6056,11 +6056,11 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:9262:0:0:0:0:0:0:0:10|h[Черный купорос]|h|r",
                 name = "Черный купорос",
-                count = 110,
+                count = 111,
             },
         },
         bank = {
-            last_update = 1797017247,
+            last_update = 1797087312,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31079:0:0:0:0:0:0:0:10|h[Переменчивый адамантит]|h|r",
@@ -6275,7 +6275,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:7070:0:0:0:0:0:0:0:10|h[Первородная вода]|h|r",
                     name = "Первородная вода",
-                    count = 261,
+                    count = 265,
                 },
                 {
                     link = "|cffffffff|Hitem:7075:0:0:0:0:0:0:0:10|h[Ядро земли]|h|r",
@@ -6315,7 +6315,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797084635,
+            last_update = 1797087317,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
@@ -6360,7 +6360,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:9262:0:0:0:0:0:0:0:10|h[Черный купорос]|h|r",
                     name = "Черный купорос",
-                    count = 110,
+                    count = 111,
                 },
             },
         },
