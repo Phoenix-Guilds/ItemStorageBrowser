@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797082568
+ItemStorageDB_LastUpdate = 1797082684
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23203,9 +23203,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-10 23:47:16",
+        updated_at = "2026-12-12 15:38:04",
         money = 173936,
-        empty = 53,
+        empty = 52,
         location = "Оргриммар",
         items = {
             {
@@ -23357,6 +23357,11 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:13100:0:0:0:0:0:0:0:10|h[Сапоги Фьюрена]|h|r",
                 name = "Сапоги Фьюрена",
                 count = 2,
+            },
+            {
+                link = "|cff0070dd|Hitem:13101:0:0:0:0:0:0:0:10|h[Ботинки Волкогонца]|h|r",
+                name = "Ботинки Волкогонца",
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13102:0:0:0:0:0:0:0:10|h[Милость Кассандры]|h|r",
@@ -23840,7 +23845,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796939225,
+            last_update = 1797082672,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -24375,7 +24380,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796939228,
+            last_update = 1797082675,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12979:0:0:0:0:0:0:0:10|h[Мертвопламенный плащ]|h|r",
@@ -24410,6 +24415,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13073:0:0:0:0:0:0:0:10|h[Шлем Маг-Тола]|h|r",
                     name = "Шлем Маг-Тола",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13101:0:0:0:0:0:0:0:10|h[Ботинки Волкогонца]|h|r",
+                    name = "Ботинки Волкогонца",
                     count = 1,
                 },
                 {
