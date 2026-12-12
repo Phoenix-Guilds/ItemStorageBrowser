@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797087582
+ItemStorageDB_LastUpdate = 1797087624
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23183,9 +23183,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-12 15:40:11",
+        updated_at = "2026-12-12 17:00:24",
         money = 173936,
-        empty = 51,
+        empty = 49,
         location = "Оргриммар",
         items = {
             {
@@ -23294,6 +23294,11 @@ ItemStorageDB = {
                 count = 2,
             },
             {
+                link = "|cff0070dd|Hitem:13070:0:0:0:0:0:0:0:10|h[Чешуйчатые сапоги Сапфирона]|h|r",
+                name = "Чешуйчатые сапоги Сапфирона",
+                count = 1,
+            },
+            {
                 link = "|cff0070dd|Hitem:13071:0:0:0:0:0:0:0:10|h[Латная боевая перчатка Хаку]|h|r",
                 name = "Латная боевая перчатка Хаку",
                 count = 2,
@@ -23341,7 +23346,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13101:0:0:0:0:0:0:0:10|h[Ботинки Волкогонца]|h|r",
                 name = "Ботинки Волкогонца",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13102:0:0:0:0:0:0:0:10|h[Милость Кассандры]|h|r",
@@ -23825,7 +23830,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797082802,
+            last_update = 1797087617,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -24360,7 +24365,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797082806,
+            last_update = 1797087620,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12979:0:0:0:0:0:0:0:10|h[Мертвопламенный плащ]|h|r",
@@ -24393,6 +24398,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cff0070dd|Hitem:13070:0:0:0:0:0:0:0:10|h[Чешуйчатые сапоги Сапфирона]|h|r",
+                    name = "Чешуйчатые сапоги Сапфирона",
+                    count = 1,
+                },
+                {
                     link = "|cff0070dd|Hitem:13073:0:0:0:0:0:0:0:10|h[Шлем Маг-Тола]|h|r",
                     name = "Шлем Маг-Тола",
                     count = 1,
@@ -24400,7 +24410,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13101:0:0:0:0:0:0:0:10|h[Ботинки Волкогонца]|h|r",
                     name = "Ботинки Волкогонца",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:13102:0:0:0:0:0:0:0:10|h[Милость Кассандры]|h|r",
