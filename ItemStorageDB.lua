@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797121937
+ItemStorageDB_LastUpdate = 1797122065
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9352,10 +9352,10 @@ ItemStorageDB = {
     },
     {
         name = "Медяшка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-12 19:34:32",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-13 03:34:25",
         money = 41967,
-        empty = 124,
+        empty = 131,
         location = "Оргриммар",
         items = {
             {
@@ -9489,16 +9489,6 @@ ItemStorageDB = {
                 count = 783,
             },
             {
-                link = "|cffffffff|Hitem:2840:0:0:0:0:0:0:0:10|h[Медный слиток]|h|r",
-                name = "Медный слиток",
-                count = 112,
-            },
-            {
-                link = "|cffffffff|Hitem:2841:0:0:0:0:0:0:0:10|h[Бронзовый слиток]|h|r",
-                name = "Бронзовый слиток",
-                count = 69,
-            },
-            {
                 link = "|cffffffff|Hitem:3575:0:0:0:0:0:0:0:10|h[Железный слиток]|h|r",
                 name = "Железный слиток",
                 count = 545,
@@ -9506,7 +9496,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3576:0:0:0:0:0:0:0:10|h[Оловянный слиток]|h|r",
                 name = "Оловянный слиток",
-                count = 283,
+                count = 171,
             },
             {
                 link = "|cffffffff|Hitem:36909:0:0:0:0:0:0:0:10|h[Кобальтовая руда]|h|r",
@@ -9530,7 +9520,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797096866,
+            last_update = 1797122045,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9560,7 +9550,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:2775:0:0:0:0:0:0:0:10|h[Серебряная руда]|h|r",
                     name = "Серебряная руда",
-                    count = 211,
+                    count = 161,
                 },
                 {
                     link = "|cff1eff00|Hitem:2776:0:0:0:0:0:0:0:10|h[Золотая руда]|h|r",
@@ -9663,16 +9653,6 @@ ItemStorageDB = {
                     count = 783,
                 },
                 {
-                    link = "|cffffffff|Hitem:2840:0:0:0:0:0:0:0:10|h[Медный слиток]|h|r",
-                    name = "Медный слиток",
-                    count = 112,
-                },
-                {
-                    link = "|cffffffff|Hitem:2841:0:0:0:0:0:0:0:10|h[Бронзовый слиток]|h|r",
-                    name = "Бронзовый слиток",
-                    count = 69,
-                },
-                {
                     link = "|cffffffff|Hitem:3575:0:0:0:0:0:0:0:10|h[Железный слиток]|h|r",
                     name = "Железный слиток",
                     count = 545,
@@ -9680,7 +9660,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3576:0:0:0:0:0:0:0:10|h[Оловянный слиток]|h|r",
                     name = "Оловянный слиток",
-                    count = 283,
+                    count = 171,
                 },
                 {
                     link = "|cffffffff|Hitem:36909:0:0:0:0:0:0:0:10|h[Кобальтовая руда]|h|r",
@@ -9705,8 +9685,13 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797096868,
+            last_update = 1797122048,
             items = {
+                {
+                    link = "|cff1eff00|Hitem:2775:0:0:0:0:0:0:0:10|h[Серебряная руда]|h|r",
+                    name = "Серебряная руда",
+                    count = 50,
+                },
             },
         },
     },
