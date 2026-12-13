@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797120292
+ItemStorageDB_LastUpdate = 1797120421
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -14283,7 +14283,7 @@ ItemStorageDB = {
     {
         name = "Пуляша",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-09 20:36:49",
+        updated_at = "2026-12-13 03:07:01",
         money = 13104,
         empty = 59,
         location = "Оргриммар",
@@ -14371,7 +14371,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13136:0:0:0:0:0:0:0:10|h[Пугач маленького Тимми]|h|r",
                 name = "Пугач маленького Тимми",
-                count = 4,
+                count = 3,
             },
             {
                 link = "|cff0070dd|Hitem:13137:0:0:0:0:0:0:0:10|h[Железноткач]|h|r",
@@ -14446,7 +14446,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:4405:0:0:0:0:0:0:0:10|h[Кустарный прицел]|h|r",
                 name = "Кустарный прицел",
-                count = 6,
+                count = 15,
             },
             {
                 link = "|cffffffff|Hitem:44739:0:0:0:0:0:0:0:10|h[Рефракторный прицел с бриллиантовой огранкой]|h|r",
@@ -14455,7 +14455,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796837762,
+            last_update = 1797120364,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12984:0:0:0:0:0:0:0:10|h[Зов небес]|h|r",
@@ -14535,7 +14535,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13136:0:0:0:0:0:0:0:10|h[Пугач маленького Тимми]|h|r",
                     name = "Пугач маленького Тимми",
-                    count = 4,
+                    count = 3,
                 },
                 {
                     link = "|cff0070dd|Hitem:13137:0:0:0:0:0:0:0:10|h[Железноткач]|h|r",
@@ -14585,7 +14585,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796837769,
+            last_update = 1797120415,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11630:0:0:0:0:0:0:0:10|h[Каменноосколочная беспатронная пуля]|h|r",
@@ -14620,7 +14620,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:4405:0:0:0:0:0:0:0:10|h[Кустарный прицел]|h|r",
                     name = "Кустарный прицел",
-                    count = 6,
+                    count = 15,
                 },
                 {
                     link = "|cffffffff|Hitem:44739:0:0:0:0:0:0:0:10|h[Рефракторный прицел с бриллиантовой огранкой]|h|r",
