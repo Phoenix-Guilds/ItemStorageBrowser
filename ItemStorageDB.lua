@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797122065
+ItemStorageDB_LastUpdate = 1797122181
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6742,10 +6742,10 @@ ItemStorageDB = {
     },
     {
         name = "Каменюшка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-12 19:35:16",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-13 03:36:21",
         money = 761001,
-        empty = 38,
+        empty = 44,
         location = "Оргриммар",
         items = {
             {
@@ -6991,12 +6991,12 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2836:0:0:0:0:0:0:0:10|h[Необработанный камень]|h|r",
                 name = "Необработанный камень",
-                count = 119,
+                count = 50,
             },
             {
                 link = "|cffffffff|Hitem:2838:0:0:0:0:0:0:0:10|h[Тяжелый камень]|h|r",
                 name = "Тяжелый камень",
-                count = 408,
+                count = 350,
             },
             {
                 link = "|cffffffff|Hitem:2862:0:0:0:0:0:0:0:10|h[Грубое точило]|h|r",
@@ -7036,7 +7036,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3478:0:0:0:0:0:0:0:10|h[Зернистый шлифовальный камень]|h|r",
                 name = "Зернистый шлифовальный камень",
-                count = 74,
+                count = 24,
             },
             {
                 link = "|cffffffff|Hitem:3486:0:0:0:0:0:0:0:10|h[Тяжелый шлифовальный камень]|h|r",
@@ -7061,7 +7061,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:7912:0:0:0:0:0:0:0:10|h[Твердый камень]|h|r",
                 name = "Твердый камень",
-                count = 510,
+                count = 460,
             },
             {
                 link = "|cffffffff|Hitem:7964:0:0:0:0:0:0:0:10|h[Твердое точило]|h|r",
@@ -7080,7 +7080,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797096907,
+            last_update = 1797122118,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23436:0:0:0:0:0:0:0:10|h[Животворный рубин]|h|r",
@@ -7290,7 +7290,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2836:0:0:0:0:0:0:0:10|h[Необработанный камень]|h|r",
                     name = "Необработанный камень",
-                    count = 100,
+                    count = 50,
                 },
                 {
                     link = "|cffffffff|Hitem:2838:0:0:0:0:0:0:0:10|h[Тяжелый камень]|h|r",
@@ -7305,7 +7305,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3478:0:0:0:0:0:0:0:10|h[Зернистый шлифовальный камень]|h|r",
                     name = "Зернистый шлифовальный камень",
-                    count = 74,
+                    count = 24,
                 },
                 {
                     link = "|cffffffff|Hitem:3486:0:0:0:0:0:0:0:10|h[Тяжелый шлифовальный камень]|h|r",
@@ -7325,7 +7325,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797096911,
+            last_update = 1797122157,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41611:0:0:0:0:0:0:0:10|h[Извечная поясная пряжка]|h|r",
@@ -7383,16 +7383,6 @@ ItemStorageDB = {
                     count = 15,
                 },
                 {
-                    link = "|cffffffff|Hitem:2836:0:0:0:0:0:0:0:10|h[Необработанный камень]|h|r",
-                    name = "Необработанный камень",
-                    count = 19,
-                },
-                {
-                    link = "|cffffffff|Hitem:2838:0:0:0:0:0:0:0:10|h[Тяжелый камень]|h|r",
-                    name = "Тяжелый камень",
-                    count = 58,
-                },
-                {
                     link = "|cffffffff|Hitem:2862:0:0:0:0:0:0:0:10|h[Грубое точило]|h|r",
                     name = "Грубое точило",
                     count = 55,
@@ -7440,7 +7430,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:7912:0:0:0:0:0:0:0:10|h[Твердый камень]|h|r",
                     name = "Твердый камень",
-                    count = 60,
+                    count = 10,
                 },
                 {
                     link = "|cffffffff|Hitem:7964:0:0:0:0:0:0:0:10|h[Твердое точило]|h|r",
