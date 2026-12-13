@@ -1,9 +1,9 @@
-ItemStorageDB_LastUpdate = 1797190787
+ItemStorageDB_LastUpdate = 1797190889
 ItemStorageDB = {
     {
         name = "Бумажная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-13 08:08:03",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-13 22:41:29",
         money = 339404,
         empty = 89,
         location = "Оргриммар",
@@ -976,7 +976,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:43427:0:0:0:0:0:0:0:10|h[Символ раскола брони]|h|r",
                 name = "Символ раскола брони",
-                count = 26,
+                count = 25,
             },
             {
                 link = "|cffffffff|Hitem:43428:0:0:0:0:0:0:0:10|h[Символ размашистого удара]|h|r",
@@ -1270,7 +1270,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797141972,
+            last_update = 1797190858,
             items = {
                 {
                     link = "|cffffffff|Hitem:40896:0:0:0:0:0:0:0:10|h[Символ неистового восстановления]|h|r",
@@ -2530,7 +2530,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797141986,
+            last_update = 1797190863,
             items = {
                 {
                     link = "|cff1eff00|Hitem:45912:0:0:0:0:0:0:0:10|h[Книга познания символов]|h|r",
@@ -2570,7 +2570,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:43427:0:0:0:0:0:0:0:10|h[Символ раскола брони]|h|r",
                     name = "Символ раскола брони",
-                    count = 6,
+                    count = 5,
                 },
             },
         },
