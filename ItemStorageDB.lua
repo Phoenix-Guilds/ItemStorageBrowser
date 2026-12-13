@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797124426
+ItemStorageDB_LastUpdate = 1797124744
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10557,10 +10557,10 @@ ItemStorageDB = {
     },
     {
         name = "Мушкетон",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-12 19:35:55",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-13 04:19:04",
         money = 14062,
-        empty = 100,
+        empty = 101,
         location = "Оргриммар",
         items = {
             {
@@ -10744,11 +10744,6 @@ ItemStorageDB = {
                 count = 7,
             },
             {
-                link = "|cffffffff|Hitem:5051:0:0:0:0:0:0:0:10|h[Пещерная крыса]|h|r",
-                name = "Пещерная крыса",
-                count = 5,
-            },
-            {
                 link = "|cffffffff|Hitem:5075:0:0:0:0:0:0:0:10|h[Кровавые осколки]|h|r",
                 name = "Кровавые осколки",
                 count = 2,
@@ -10770,7 +10765,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797096947,
+            last_update = 1797124719,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -10943,11 +10938,6 @@ ItemStorageDB = {
                     count = 7,
                 },
                 {
-                    link = "|cffffffff|Hitem:5051:0:0:0:0:0:0:0:10|h[Пещерная крыса]|h|r",
-                    name = "Пещерная крыса",
-                    count = 5,
-                },
-                {
                     link = "|cffffffff|Hitem:5075:0:0:0:0:0:0:0:10|h[Кровавые осколки]|h|r",
                     name = "Кровавые осколки",
                     count = 2,
@@ -10970,7 +10960,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797096950,
+            last_update = 1797124730,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
