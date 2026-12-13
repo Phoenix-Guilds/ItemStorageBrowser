@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797141796
+ItemStorageDB_LastUpdate = 1797141886
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10657,10 +10657,10 @@ ItemStorageDB = {
     },
     {
         name = "Мушкетон",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-13 04:19:04",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-13 08:04:46",
         money = 14062,
-        empty = 101,
+        empty = 102,
         location = "Оргриммар",
         items = {
             {
@@ -10691,7 +10691,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
                 name = "Смертоносный мушкетон",
-                count = 16,
+                count = 15,
             },
             {
                 link = "|cff1eff00|Hitem:5770:0:0:0:0:0:0:0:10|h[Одеяния Тайны]|h|r",
@@ -10865,7 +10865,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797124719,
+            last_update = 1797141817,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -11060,12 +11060,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797124730,
+            last_update = 1797141831,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
                     name = "Смертоносный мушкетон",
-                    count = 16,
+                    count = 15,
                 },
                 {
                     link = "|cffffffff|Hitem:10561:0:0:0:0:0:0:0:10|h[Мифриловая обшивка]|h|r",
