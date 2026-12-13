@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797141599
+ItemStorageDB_LastUpdate = 1797141712
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -11077,10 +11077,10 @@ ItemStorageDB = {
     },
     {
         name = "Мясушко",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-13 03:22:10",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-13 08:01:52",
         money = 193874,
-        empty = 35,
+        empty = 36,
         location = "Оргриммар",
         items = {
             {
@@ -11136,7 +11136,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:12208:0:0:0:0:0:0:0:10|h[Нежная волчатина]|h|r",
                 name = "Нежная волчатина",
-                count = 292,
+                count = 250,
             },
             {
                 link = "|cffffffff|Hitem:12223:0:0:0:0:0:0:0:10|h[Мясистое крыло летучей мыши]|h|r",
@@ -11385,7 +11385,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797121169,
+            last_update = 1797141648,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11670,7 +11670,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797121184,
+            last_update = 1797141668,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
@@ -11706,11 +11706,6 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:12206:0:0:0:0:0:0:0:10|h[Нежное крабовое мясо]|h|r",
                     name = "Нежное крабовое мясо",
                     count = 24,
-                },
-                {
-                    link = "|cffffffff|Hitem:12208:0:0:0:0:0:0:0:10|h[Нежная волчатина]|h|r",
-                    name = "Нежная волчатина",
-                    count = 42,
                 },
                 {
                     link = "|cffffffff|Hitem:1468:0:0:0:0:0:0:0:10|h[Плавник мурлока]|h|r",
