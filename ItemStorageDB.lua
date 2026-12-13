@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797184983
+ItemStorageDB_LastUpdate = 1797186064
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -3867,10 +3867,10 @@ ItemStorageDB = {
     },
     {
         name = "Дробящая",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-12 17:32:46",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-13 21:21:04",
         money = 158410,
-        empty = 136,
+        empty = 137,
         location = "Оргриммар",
         items = {
             {
@@ -4016,7 +4016,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:37810:0:0:0:0:0:0:0:10|h[Оплот-мечелом]|h|r",
                 name = "Оплот-мечелом",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:37811:0:0:0:0:0:0:0:10|h[Увещеватель капитана Карвера]|h|r",
@@ -4065,7 +4065,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797089539,
+            last_update = 1797185030,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23197:0:0:0:0:0:0:0:10|h[Идол Луны]|h|r",
@@ -4260,13 +4260,8 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797089540,
+            last_update = 1797185038,
             items = {
-                {
-                    link = "|cff0070dd|Hitem:37810:0:0:0:0:0:0:0:10|h[Оплот-мечелом]|h|r",
-                    name = "Оплот-мечелом",
-                    count = 1,
-                },
             },
         },
     },
