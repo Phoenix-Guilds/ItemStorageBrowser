@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797119879
+ItemStorageDB_LastUpdate = 1797120029
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23163,9 +23163,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-13 02:56:18",
+        updated_at = "2026-12-13 03:00:29",
         money = 173936,
-        empty = 55,
+        empty = 56,
         location = "Оргриммар",
         items = {
             {
@@ -23766,7 +23766,7 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:14551:0:0:0:0:0:0:0:10|h[Боевые рукавицы виртуоза клинка]|h|r",
                 name = "Боевые рукавицы виртуоза клинка",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cffa335ee|Hitem:14552:0:0:0:0:0:0:0:10|h[Тюремное наплечье]|h|r",
@@ -23795,7 +23795,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797119708,
+            last_update = 1797119902,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -24288,11 +24288,6 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
-                    link = "|cffa335ee|Hitem:14551:0:0:0:0:0:0:0:10|h[Боевые рукавицы виртуоза клинка]|h|r",
-                    name = "Боевые рукавицы виртуоза клинка",
-                    count = 1,
-                },
-                {
                     link = "|cffa335ee|Hitem:14552:0:0:0:0:0:0:0:10|h[Тюремное наплечье]|h|r",
                     name = "Тюремное наплечье",
                     count = 1,
@@ -24320,7 +24315,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797119761,
+            last_update = 1797119917,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12979:0:0:0:0:0:0:0:10|h[Мертвопламенный плащ]|h|r",
