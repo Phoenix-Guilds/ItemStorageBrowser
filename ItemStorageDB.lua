@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797180335
+ItemStorageDB_LastUpdate = 1797181278
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-13 02:57:59",
+        updated_at = "2026-12-13 20:01:18",
         money = 72710,
-        empty = 55,
+        empty = 58,
         location = "Оргриммар",
         items = {
             {
@@ -3021,7 +3021,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:9359:0:0:0:0:0:0:0:10|h[Третья нога Вирта]|h|r",
                 name = "Третья нога Вирта",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:935:0:0:0:0:0:0:0:10|h[Короткий меч Ночного Дозора]|h|r",
@@ -3091,7 +3091,7 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:1204:0:0:0:0:0:0:0:10|h[Зеленая башня]|h|r",
                 name = "Зеленая башня",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cffa335ee|Hitem:1263:0:0:0:0:0:0:0:10|h[Мозгоруб]|h|r",
@@ -3171,7 +3171,7 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:868:0:0:0:0:0:0:0:10|h[Ревностный хранитель]|h|r",
                 name = "Ревностный хранитель",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cffa335ee|Hitem:869:0:0:0:0:0:0:0:10|h[Ослепительный длинный меч]|h|r",
@@ -3195,7 +3195,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797119806,
+            last_update = 1797181215,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3570,7 +3570,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:9359:0:0:0:0:0:0:0:10|h[Третья нога Вирта]|h|r",
                     name = "Третья нога Вирта",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:935:0:0:0:0:0:0:0:10|h[Короткий меч Ночного Дозора]|h|r",
@@ -3665,7 +3665,7 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:868:0:0:0:0:0:0:0:10|h[Ревностный хранитель]|h|r",
                     name = "Ревностный хранитель",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cffa335ee|Hitem:869:0:0:0:0:0:0:0:10|h[Ослепительный длинный меч]|h|r",
@@ -3690,7 +3690,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797119840,
+            last_update = 1797181218,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3840,7 +3840,7 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:1204:0:0:0:0:0:0:0:10|h[Зеленая башня]|h|r",
                     name = "Зеленая башня",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cffa335ee|Hitem:14555:0:0:0:0:0:0:0:10|h[Солнечное лезвие Алькора]|h|r",
