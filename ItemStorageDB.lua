@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797268498
+ItemStorageDB_LastUpdate = 1797268768
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -5667,10 +5667,10 @@ ItemStorageDB = {
     },
     {
         name = "Извечка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-12 16:55:22",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-14 20:19:28",
         money = 899680,
-        empty = 78,
+        empty = 79,
         location = "Оргриммар",
         items = {
             {
@@ -5886,7 +5886,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:37701:0:0:0:0:0:0:0:10|h[Кристаллизованная земля]|h|r",
                 name = "Кристаллизованная земля",
-                count = 184,
+                count = 144,
             },
             {
                 link = "|cffffffff|Hitem:37702:0:0:0:0:0:0:0:10|h[Кристаллизованный огонь]|h|r",
@@ -5906,7 +5906,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:37705:0:0:0:0:0:0:0:10|h[Кристаллизованная вода]|h|r",
                 name = "Кристаллизованная вода",
-                count = 208,
+                count = 168,
             },
             {
                 link = "|cffffffff|Hitem:7067:0:0:0:0:0:0:0:10|h[Первородная земля]|h|r",
@@ -5970,7 +5970,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797087312,
+            last_update = 1797268583,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31079:0:0:0:0:0:0:0:10|h[Переменчивый адамантит]|h|r",
@@ -6145,7 +6145,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:37701:0:0:0:0:0:0:0:10|h[Кристаллизованная земля]|h|r",
                     name = "Кристаллизованная земля",
-                    count = 184,
+                    count = 144,
                 },
                 {
                     link = "|cffffffff|Hitem:37702:0:0:0:0:0:0:0:10|h[Кристаллизованный огонь]|h|r",
@@ -6165,7 +6165,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:37705:0:0:0:0:0:0:0:10|h[Кристаллизованная вода]|h|r",
                     name = "Кристаллизованная вода",
-                    count = 208,
+                    count = 168,
                 },
                 {
                     link = "|cffffffff|Hitem:7067:0:0:0:0:0:0:0:10|h[Первородная земля]|h|r",
@@ -6225,7 +6225,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797087317,
+            last_update = 1797268602,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
