@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797290446
+ItemStorageDB_LastUpdate = 1797290578
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17463,9 +17463,9 @@ ItemStorageDB = {
     {
         name = "Свитковый",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-14 11:58:04",
+        updated_at = "2026-12-15 02:22:58",
         money = 164291,
-        empty = 192,
+        empty = 193,
         location = "Оргриммар",
         items = {
             {
@@ -17629,11 +17629,6 @@ ItemStorageDB = {
                 count = 1,
             },
             {
-                link = "|cffffffff|Hitem:43463:0:0:0:0:0:0:0:10|h[Свиток ловкости VII]|h|r",
-                name = "Свиток ловкости VII",
-                count = 38,
-            },
-            {
                 link = "|cffffffff|Hitem:43465:0:0:0:0:0:0:0:10|h[Свиток силы VII]|h|r",
                 name = "Свиток силы VII",
                 count = 41,
@@ -17666,7 +17661,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:44456:0:0:0:0:0:0:0:10|h[Свиток чар для плаща - скорость I]|h|r",
                 name = "Свиток чар для плаща - скорость I",
-                count = 4,
+                count = 3,
             },
             {
                 link = "|cffffffff|Hitem:44457:0:0:0:0:0:0:0:10|h[Свиток чар для плаща - ловкость V]|h|r",
@@ -17690,7 +17685,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797238662,
+            last_update = 1797290502,
             items = {
                 {
                     link = "|cffffffff|Hitem:10308:0:0:0:0:0:0:0:10|h[Свиток интеллекта IV]|h|r",
@@ -17768,11 +17763,6 @@ ItemStorageDB = {
                     count = 3,
                 },
                 {
-                    link = "|cffffffff|Hitem:43463:0:0:0:0:0:0:0:10|h[Свиток ловкости VII]|h|r",
-                    name = "Свиток ловкости VII",
-                    count = 38,
-                },
-                {
                     link = "|cffffffff|Hitem:43465:0:0:0:0:0:0:0:10|h[Свиток силы VII]|h|r",
                     name = "Свиток силы VII",
                     count = 41,
@@ -17805,7 +17795,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797238671,
+            last_update = 1797290563,
             items = {
                 {
                     link = "|cff0070dd|Hitem:38871:0:0:0:0:0:0:0:10|h[Свиток чар для оружия - похищение жизни]|h|r",
@@ -17900,7 +17890,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:44456:0:0:0:0:0:0:0:10|h[Свиток чар для плаща - скорость I]|h|r",
                     name = "Свиток чар для плаща - скорость I",
-                    count = 4,
+                    count = 3,
                 },
                 {
                     link = "|cffffffff|Hitem:44457:0:0:0:0:0:0:0:10|h[Свиток чар для плаща - ловкость V]|h|r",
