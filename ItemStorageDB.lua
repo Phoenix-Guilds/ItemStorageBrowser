@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797267259
+ItemStorageDB_LastUpdate = 1797268290
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6278,7 +6278,7 @@ ItemStorageDB = {
     {
         name = "Инженерная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-07 04:21:09",
+        updated_at = "2026-12-14 20:11:30",
         money = 16160,
         empty = 139,
         location = "Оргриммар",
@@ -6470,7 +6470,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1796606457,
+            last_update = 1797268035,
             items = {
                 {
                     link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
@@ -6551,16 +6551,6 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:2880:0:0:0:0:0:0:0:10|h[Слабый плавень]|h|r",
                     name = "Слабый плавень",
                     count = 56,
-                },
-                {
-                    link = "|cffffffff|Hitem:39681:0:0:0:0:0:0:0:10|h[Пригоршня кобальтовых болтов]|h|r",
-                    name = "Пригоршня кобальтовых болтов",
-                    count = 26,
-                },
-                {
-                    link = "|cffffffff|Hitem:39683:0:0:0:0:0:0:0:10|h[Труба из ледяной стали]|h|r",
-                    name = "Труба из ледяной стали",
-                    count = 4,
                 },
                 {
                     link = "|cffffffff|Hitem:39690:0:0:0:0:0:0:0:10|h[Неустойчивый детонатор]|h|r",
@@ -6660,8 +6650,18 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1796606457,
+            last_update = 1797268036,
             items = {
+                {
+                    link = "|cffffffff|Hitem:39681:0:0:0:0:0:0:0:10|h[Пригоршня кобальтовых болтов]|h|r",
+                    name = "Пригоршня кобальтовых болтов",
+                    count = 26,
+                },
+                {
+                    link = "|cffffffff|Hitem:39683:0:0:0:0:0:0:0:10|h[Труба из ледяной стали]|h|r",
+                    name = "Труба из ледяной стали",
+                    count = 4,
+                },
             },
         },
     },
