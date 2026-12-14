@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797268290
+ItemStorageDB_LastUpdate = 1797268498
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9378,9 +9378,9 @@ ItemStorageDB = {
     {
         name = "Медяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-13 04:11:36",
+        updated_at = "2026-12-14 20:14:58",
         money = 41967,
-        empty = 131,
+        empty = 132,
         location = "Оргриммар",
         items = {
             {
@@ -9511,7 +9511,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2772:0:0:0:0:0:0:0:10|h[Железная руда]|h|r",
                 name = "Железная руда",
-                count = 783,
+                count = 733,
             },
             {
                 link = "|cffffffff|Hitem:2841:0:0:0:0:0:0:0:10|h[Бронзовый слиток]|h|r",
@@ -9550,7 +9550,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797124235,
+            last_update = 1797268424,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9698,11 +9698,6 @@ ItemStorageDB = {
                     count = 171,
                 },
                 {
-                    link = "|cffffffff|Hitem:36909:0:0:0:0:0:0:0:10|h[Кобальтовая руда]|h|r",
-                    name = "Кобальтовая руда",
-                    count = 258,
-                },
-                {
                     link = "|cffffffff|Hitem:3858:0:0:0:0:0:0:0:10|h[Мифриловая руда]|h|r",
                     name = "Мифриловая руда",
                     count = 410,
@@ -9720,12 +9715,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797124237,
+            last_update = 1797268424,
             items = {
                 {
-                    link = "|cffffffff|Hitem:2772:0:0:0:0:0:0:0:10|h[Железная руда]|h|r",
-                    name = "Железная руда",
-                    count = 50,
+                    link = "|cffffffff|Hitem:36909:0:0:0:0:0:0:0:10|h[Кобальтовая руда]|h|r",
+                    name = "Кобальтовая руда",
+                    count = 258,
                 },
             },
         },
