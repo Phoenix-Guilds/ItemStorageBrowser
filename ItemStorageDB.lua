@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797270686
+ItemStorageDB_LastUpdate = 1797270832
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20238,9 +20238,9 @@ ItemStorageDB = {
     {
         name = "Тканюшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-13 03:32:17",
+        updated_at = "2026-12-14 20:53:52",
         money = 150602,
-        empty = 74,
+        empty = 61,
         location = "Оргриммар",
         items = {
             {
@@ -20319,6 +20319,11 @@ ItemStorageDB = {
                 count = 124,
             },
             {
+                link = "|cffffffff|Hitem:33470:0:0:0:0:0:0:0:10|h[Ледяная ткань]|h|r",
+                name = "Ледяная ткань",
+                count = 570,
+            },
+            {
                 link = "|cffffffff|Hitem:42253:0:0:0:0:0:0:0:10|h[Паутина паука-ледопряда]|h|r",
                 name = "Паутина паука-ледопряда",
                 count = 159,
@@ -20331,7 +20336,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:4306:0:0:0:0:0:0:0:10|h[Шелковый материал]|h|r",
                 name = "Шелковый материал",
-                count = 2577,
+                count = 2628,
             },
             {
                 link = "|cffffffff|Hitem:4337:0:0:0:0:0:0:0:10|h[Плотная паутина]|h|r",
@@ -20370,7 +20375,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797121904,
+            last_update = 1797270787,
             items = {
                 {
                     link = "|cff1eff00|Hitem:21842:0:0:0:0:0:0:0:10|h[Рулон прочной ткани Пустоты]|h|r",
@@ -20450,7 +20455,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:4306:0:0:0:0:0:0:0:10|h[Шелковый материал]|h|r",
                     name = "Шелковый материал",
-                    count = 2227,
+                    count = 2228,
                 },
                 {
                     link = "|cffffffff|Hitem:4337:0:0:0:0:0:0:0:10|h[Плотная паутина]|h|r",
@@ -20490,7 +20495,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797121906,
+            last_update = 1797270796,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41601:0:0:0:0:0:0:0:10|h[Сияющая чародейская нить]|h|r",
@@ -20518,9 +20523,14 @@ ItemStorageDB = {
                     count = 15,
                 },
                 {
+                    link = "|cffffffff|Hitem:33470:0:0:0:0:0:0:0:10|h[Ледяная ткань]|h|r",
+                    name = "Ледяная ткань",
+                    count = 570,
+                },
+                {
                     link = "|cffffffff|Hitem:4306:0:0:0:0:0:0:0:10|h[Шелковый материал]|h|r",
                     name = "Шелковый материал",
-                    count = 350,
+                    count = 400,
                 },
             },
         },
