@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797268907
+ItemStorageDB_LastUpdate = 1797269184
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17973,9 +17973,9 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-13 02:47:53",
+        updated_at = "2026-12-14 20:26:24",
         money = 48852,
-        empty = 46,
+        empty = 47,
         location = "Оргриммар",
         items = {
             {
@@ -18111,11 +18111,6 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:14745:884:0:0:0:0:0:0:10|h[Громадный плащ]|h|r",
                 name = "Громадный плащ",
-                count = 1,
-            },
-            {
-                link = "|cff1eff00|Hitem:14746:0:0:0:0:0:0:0:10|h[Громадный пояс]|h|r",
-                name = "Громадный пояс",
                 count = 1,
             },
             {
@@ -18920,7 +18915,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797119211,
+            last_update = 1797268961,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10047:0:0:0:0:0:0:0:10|h[Простой килт]|h|r",
@@ -19045,11 +19040,6 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:14745:884:0:0:0:0:0:0:10|h[Громадный плащ]|h|r",
                     name = "Громадный плащ",
-                    count = 1,
-                },
-                {
-                    link = "|cff1eff00|Hitem:14746:0:0:0:0:0:0:0:10|h[Громадный пояс]|h|r",
-                    name = "Громадный пояс",
                     count = 1,
                 },
                 {
@@ -19590,7 +19580,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797119218,
+            last_update = 1797268973,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
