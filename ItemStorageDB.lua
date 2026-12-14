@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797269689
+ItemStorageDB_LastUpdate = 1797270184
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20542,10 +20542,10 @@ ItemStorageDB = {
     },
     {
         name = "Травяная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-12 20:25:25",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-14 20:43:04",
         money = 475064,
-        empty = 116,
+        empty = 128,
         location = "Оргриммар",
         items = {
             {
@@ -20634,29 +20634,9 @@ ItemStorageDB = {
                 count = 332,
             },
             {
-                link = "|cffffffff|Hitem:3355:0:0:0:0:0:0:0:10|h[Дикий сталецвет]|h|r",
-                name = "Дикий сталецвет",
-                count = 284,
-            },
-            {
-                link = "|cffffffff|Hitem:3356:0:0:0:0:0:0:0:10|h[Королевская кровь]|h|r",
-                name = "Королевская кровь",
-                count = 56,
-            },
-            {
-                link = "|cffffffff|Hitem:3357:0:0:0:0:0:0:0:10|h[Корень жизни]|h|r",
-                name = "Корень жизни",
-                count = 90,
-            },
-            {
                 link = "|cffffffff|Hitem:3358:0:0:0:0:0:0:0:10|h[Кадгаров ус]|h|r",
                 name = "Кадгаров ус",
                 count = 192,
-            },
-            {
-                link = "|cffffffff|Hitem:3369:0:0:0:0:0:0:0:10|h[Могильный мох]|h|r",
-                name = "Могильный мох",
-                count = 76,
             },
             {
                 link = "|cffffffff|Hitem:3372:0:0:0:0:0:0:0:10|h[Освинцованная колба]|h|r",
@@ -20790,7 +20770,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797099880,
+            last_update = 1797270104,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -20873,29 +20853,9 @@ ItemStorageDB = {
                     count = 332,
                 },
                 {
-                    link = "|cffffffff|Hitem:3355:0:0:0:0:0:0:0:10|h[Дикий сталецвет]|h|r",
-                    name = "Дикий сталецвет",
-                    count = 284,
-                },
-                {
-                    link = "|cffffffff|Hitem:3356:0:0:0:0:0:0:0:10|h[Королевская кровь]|h|r",
-                    name = "Королевская кровь",
-                    count = 56,
-                },
-                {
-                    link = "|cffffffff|Hitem:3357:0:0:0:0:0:0:0:10|h[Корень жизни]|h|r",
-                    name = "Корень жизни",
-                    count = 90,
-                },
-                {
                     link = "|cffffffff|Hitem:3358:0:0:0:0:0:0:0:10|h[Кадгаров ус]|h|r",
                     name = "Кадгаров ус",
                     count = 192,
-                },
-                {
-                    link = "|cffffffff|Hitem:3369:0:0:0:0:0:0:0:10|h[Могильный мох]|h|r",
-                    name = "Могильный мох",
-                    count = 76,
                 },
                 {
                     link = "|cffffffff|Hitem:36901:0:0:0:0:0:0:0:10|h[Золотой клевер]|h|r",
@@ -20995,7 +20955,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797099919,
+            last_update = 1797270131,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
