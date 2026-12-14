@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797270184
+ItemStorageDB_LastUpdate = 1797270573
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17943,7 +17943,7 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-14 20:26:24",
+        updated_at = "2026-12-14 20:49:33",
         money = 48852,
         empty = 47,
         location = "Оргриммар",
@@ -18885,7 +18885,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797268961,
+            last_update = 1797270456,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10047:0:0:0:0:0:0:0:10|h[Простой килт]|h|r",
@@ -19550,7 +19550,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797268973,
+            last_update = 1797270483,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
