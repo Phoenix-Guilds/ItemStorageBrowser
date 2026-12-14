@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797290578
+ItemStorageDB_LastUpdate = 1797290758
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9688,9 +9688,9 @@ ItemStorageDB = {
     {
         name = "Мензурочка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-14 11:57:29",
+        updated_at = "2026-12-15 02:25:58",
         money = 168636,
-        empty = 56,
+        empty = 59,
         location = "Оргриммар",
         items = {
             {
@@ -9919,11 +9919,6 @@ ItemStorageDB = {
                 count = 52,
             },
             {
-                link = "|cffffffff|Hitem:40068:0:0:0:0:0:0:0:10|h[Эликсир гнева]|h|r",
-                name = "Эликсир гнева",
-                count = 18,
-            },
-            {
                 link = "|cffffffff|Hitem:40070:0:0:0:0:0:0:0:10|h[Эликсир силы заклинаний]|h|r",
                 name = "Эликсир силы заклинаний",
                 count = 118,
@@ -9941,11 +9936,6 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:40077:0:0:0:0:0:0:0:10|h[Зелье сумасшедшего алхимика]|h|r",
                 name = "Зелье сумасшедшего алхимика",
-                count = 21,
-            },
-            {
-                link = "|cffffffff|Hitem:40078:0:0:0:0:0:0:0:10|h[Мощный эликсир стойкости]|h|r",
-                name = "Мощный эликсир стойкости",
                 count = 10,
             },
             {
@@ -9997,11 +9987,6 @@ ItemStorageDB = {
                 link = "|cffffffff|Hitem:44331:0:0:0:0:0:0:0:10|h[Эликсир молниеносности]|h|r",
                 name = "Эликсир молниеносности",
                 count = 9,
-            },
-            {
-                link = "|cffffffff|Hitem:44332:0:0:0:0:0:0:0:10|h[Мощный эликсир разума]|h|r",
-                name = "Мощный эликсир разума",
-                count = 2,
             },
             {
                 link = "|cffffffff|Hitem:44939:0:0:0:0:0:0:0:10|h[Малый настой сопротивления]|h|r",
@@ -10105,7 +10090,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797238626,
+            last_update = 1797290718,
             items = {
                 {
                     link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -10248,11 +10233,6 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cffffffff|Hitem:40068:0:0:0:0:0:0:0:10|h[Эликсир гнева]|h|r",
-                    name = "Эликсир гнева",
-                    count = 18,
-                },
-                {
                     link = "|cffffffff|Hitem:40070:0:0:0:0:0:0:0:10|h[Эликсир силы заклинаний]|h|r",
                     name = "Эликсир силы заклинаний",
                     count = 118,
@@ -10270,11 +10250,6 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:40077:0:0:0:0:0:0:0:10|h[Зелье сумасшедшего алхимика]|h|r",
                     name = "Зелье сумасшедшего алхимика",
-                    count = 21,
-                },
-                {
-                    link = "|cffffffff|Hitem:40078:0:0:0:0:0:0:0:10|h[Мощный эликсир стойкости]|h|r",
-                    name = "Мощный эликсир стойкости",
                     count = 10,
                 },
                 {
@@ -10326,11 +10301,6 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:44331:0:0:0:0:0:0:0:10|h[Эликсир молниеносности]|h|r",
                     name = "Эликсир молниеносности",
                     count = 9,
-                },
-                {
-                    link = "|cffffffff|Hitem:44332:0:0:0:0:0:0:0:10|h[Мощный эликсир разума]|h|r",
-                    name = "Мощный эликсир разума",
-                    count = 2,
                 },
                 {
                     link = "|cffffffff|Hitem:44939:0:0:0:0:0:0:0:10|h[Малый настой сопротивления]|h|r",
@@ -10420,7 +10390,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797238640,
+            last_update = 1797290732,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
