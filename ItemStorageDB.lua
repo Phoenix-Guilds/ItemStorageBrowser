@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797270832
+ItemStorageDB_LastUpdate = 1797271272
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -24242,10 +24242,10 @@ ItemStorageDB = {
     },
     {
         name = "Ювелирная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-11 22:12:44",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-14 21:01:12",
         money = 194111,
-        empty = 54,
+        empty = 56,
         location = "Оргриммар",
         items = {
             {
@@ -24256,7 +24256,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
                 name = "Кольцо защиты",
-                count = 3,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:12996:0:0:0:0:0:0:0:10|h[Кольцо очищения]|h|r",
@@ -24536,7 +24536,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:20827:0:0:0:0:0:0:0:10|h[Серебряное кольцо могущества]|h|r",
                 name = "Серебряное кольцо могущества",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:20828:0:0:0:0:0:0:0:10|h[Кольцо сумеречных призраков]|h|r",
@@ -24690,12 +24690,12 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797019951,
+            last_update = 1797271033,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
                     name = "Кольцо защиты",
-                    count = 3,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:12996:0:0:0:0:0:0:0:10|h[Кольцо очищения]|h|r",
@@ -24890,7 +24890,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:20827:0:0:0:0:0:0:0:10|h[Серебряное кольцо могущества]|h|r",
                     name = "Серебряное кольцо могущества",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:20828:0:0:0:0:0:0:0:10|h[Кольцо сумеречных призраков]|h|r",
@@ -25005,7 +25005,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797019955,
+            last_update = 1797271230,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
