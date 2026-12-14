@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797278746
+ItemStorageDB_LastUpdate = 1797279047
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -24213,9 +24213,9 @@ ItemStorageDB = {
     {
         name = "Ювелирная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-14 21:01:12",
+        updated_at = "2026-12-14 23:10:47",
         money = 194111,
-        empty = 56,
+        empty = 59,
         location = "Оргриммар",
         items = {
             {
@@ -24231,7 +24231,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:12996:0:0:0:0:0:0:0:10|h[Кольцо очищения]|h|r",
                 name = "Кольцо очищения",
-                count = 6,
+                count = 5,
             },
             {
                 link = "|cff0070dd|Hitem:13001:0:0:0:0:0:0:0:10|h[Обруч девушки]|h|r",
@@ -24479,11 +24479,6 @@ ItemStorageDB = {
                 count = 1,
             },
             {
-                link = "|cff1eff00|Hitem:12053:0:0:0:0:0:0:0:10|h[Кольцо из вулканического камня]|h|r",
-                name = "Кольцо из вулканического камня",
-                count = 1,
-            },
-            {
                 link = "|cff1eff00|Hitem:12055:0:0:0:0:0:0:0:10|h[Кольцо звездной пыли]|h|r",
                 name = "Кольцо звездной пыли",
                 count = 1,
@@ -24491,7 +24486,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:20818:0:0:0:0:0:0:0:10|h[Элегантное серебряное кольцо]|h|r",
                 name = "Элегантное серебряное кольцо",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:20820:0:0:0:0:0:0:0:10|h[Простое жемчужное кольцо]|h|r",
@@ -24660,7 +24655,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797271033,
+            last_update = 1797278983,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -24670,7 +24665,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:12996:0:0:0:0:0:0:0:10|h[Кольцо очищения]|h|r",
                     name = "Кольцо очищения",
-                    count = 6,
+                    count = 5,
                 },
                 {
                     link = "|cff0070dd|Hitem:13001:0:0:0:0:0:0:0:10|h[Обруч девушки]|h|r",
@@ -24833,11 +24828,6 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cff1eff00|Hitem:12053:0:0:0:0:0:0:0:10|h[Кольцо из вулканического камня]|h|r",
-                    name = "Кольцо из вулканического камня",
-                    count = 1,
-                },
-                {
                     link = "|cff1eff00|Hitem:12055:0:0:0:0:0:0:0:10|h[Кольцо звездной пыли]|h|r",
                     name = "Кольцо звездной пыли",
                     count = 1,
@@ -24845,7 +24835,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:20818:0:0:0:0:0:0:0:10|h[Элегантное серебряное кольцо]|h|r",
                     name = "Элегантное серебряное кольцо",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:20820:0:0:0:0:0:0:0:10|h[Простое жемчужное кольцо]|h|r",
@@ -24975,7 +24965,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797271230,
+            last_update = 1797279027,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
