@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797279047
+ItemStorageDB_LastUpdate = 1797279485
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-14 19:54:19",
+        updated_at = "2026-12-14 23:18:05",
         money = 72710,
-        empty = 59,
+        empty = 60,
         location = "Оргриммар",
         items = {
             {
@@ -2956,7 +2956,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:5423:0:0:0:0:0:0:0:10|h[Клык Боана]|h|r",
                 name = "Клык Боана",
-                count = 3,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:5756:0:0:0:0:0:0:0:10|h[Серебряный клинок]|h|r",
@@ -3190,7 +3190,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797267185,
+            last_update = 1797279354,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3510,7 +3510,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:5423:0:0:0:0:0:0:0:10|h[Клык Боана]|h|r",
                     name = "Клык Боана",
-                    count = 3,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:5756:0:0:0:0:0:0:0:10|h[Серебряный клинок]|h|r",
@@ -3680,7 +3680,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797267197,
+            last_update = 1797279387,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
