@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797272365
+ItemStorageDB_LastUpdate = 1797278358
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6668,9 +6668,9 @@ ItemStorageDB = {
     {
         name = "Каменюшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-13 04:13:46",
+        updated_at = "2026-12-14 22:59:18",
         money = 761001,
-        empty = 39,
+        empty = 40,
         location = "Оргриммар",
         items = {
             {
@@ -6702,11 +6702,6 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:23441:0:0:0:0:0:0:0:10|h[Око ночи]|h|r",
                 name = "Око ночи",
                 count = 10,
-            },
-            {
-                link = "|cff0070dd|Hitem:36921:0:0:0:0:0:0:0:10|h[Сияние осени]|h|r",
-                name = "Сияние осени",
-                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:36927:0:0:0:0:0:0:0:10|h[Сумеречный опал]|h|r",
@@ -6821,7 +6816,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:36920:0:0:0:0:0:0:0:10|h[Солнечный хрусталь]|h|r",
                 name = "Солнечный хрусталь",
-                count = 28,
+                count = 23,
             },
             {
                 link = "|cff1eff00|Hitem:36923:0:0:0:0:0:0:0:10|h[Кальцедоний]|h|r",
@@ -7005,7 +7000,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797124396,
+            last_update = 1797278214,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23436:0:0:0:0:0:0:0:10|h[Животворный рубин]|h|r",
@@ -7036,11 +7031,6 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:23441:0:0:0:0:0:0:0:10|h[Око ночи]|h|r",
                     name = "Око ночи",
                     count = 10,
-                },
-                {
-                    link = "|cff0070dd|Hitem:36921:0:0:0:0:0:0:0:10|h[Сияние осени]|h|r",
-                    name = "Сияние осени",
-                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:36927:0:0:0:0:0:0:0:10|h[Сумеречный опал]|h|r",
@@ -7150,7 +7140,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:36920:0:0:0:0:0:0:0:10|h[Солнечный хрусталь]|h|r",
                     name = "Солнечный хрусталь",
-                    count = 28,
+                    count = 23,
                 },
                 {
                     link = "|cff1eff00|Hitem:36923:0:0:0:0:0:0:0:10|h[Кальцедоний]|h|r",
@@ -7250,7 +7240,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797124413,
+            last_update = 1797278215,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41611:0:0:0:0:0:0:0:10|h[Извечная поясная пряжка]|h|r",
