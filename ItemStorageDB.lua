@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797375178
+ItemStorageDB_LastUpdate = 1797375214
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6713,7 +6713,7 @@ ItemStorageDB = {
     {
         name = "Каменюшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-16 00:29:24",
+        updated_at = "2026-12-16 00:53:34",
         money = 761001,
         empty = 23,
         location = "Оргриммар",
@@ -6786,7 +6786,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:1210:0:0:0:0:0:0:0:10|h[Камень теней]|h|r",
                 name = "Камень теней",
-                count = 275,
+                count = 278,
             },
             {
                 link = "|cff1eff00|Hitem:12361:0:0:0:0:0:0:0:10|h[Синий сапфир]|h|r",
@@ -6951,7 +6951,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2835:0:0:0:0:0:0:0:10|h[Грубый камень]|h|r",
                 name = "Грубый камень",
-                count = 501,
+                count = 535,
             },
             {
                 link = "|cffffffff|Hitem:2836:0:0:0:0:0:0:0:10|h[Необработанный камень]|h|r",
@@ -7045,7 +7045,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797373751,
+            last_update = 1797375202,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23436:0:0:0:0:0:0:0:10|h[Животворный рубин]|h|r",
@@ -7285,7 +7285,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797373755,
+            last_update = 1797375206,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41611:0:0:0:0:0:0:0:10|h[Извечная поясная пряжка]|h|r",
@@ -7295,7 +7295,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:1210:0:0:0:0:0:0:0:10|h[Камень теней]|h|r",
                     name = "Камень теней",
-                    count = 25,
+                    count = 28,
                 },
                 {
                     link = "|cff1eff00|Hitem:12363:0:0:0:0:0:0:0:10|h[Чародейный кристалл]|h|r",
@@ -7365,7 +7365,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2835:0:0:0:0:0:0:0:10|h[Грубый камень]|h|r",
                     name = "Грубый камень",
-                    count = 251,
+                    count = 285,
                 },
                 {
                     link = "|cffffffff|Hitem:2836:0:0:0:0:0:0:0:10|h[Необработанный камень]|h|r",
