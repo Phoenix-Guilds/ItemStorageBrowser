@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797321362
+ItemStorageDB_LastUpdate = 1797321397
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13568,9 +13568,9 @@ ItemStorageDB = {
     {
         name = "Ожерельная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 10:42:39",
+        updated_at = "2026-12-15 10:56:37",
         money = 13785,
-        empty = 106,
+        empty = 105,
         location = "Оргриммар",
         items = {
             {
@@ -13651,6 +13651,11 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:32508:0:0:0:0:0:0:0:10|h[Ожерелье глубин]|h|r",
                 name = "Ожерелье глубин",
+                count = 1,
+            },
+            {
+                link = "|cff0070dd|Hitem:32658:0:0:0:0:0:0:0:10|h[Жетон упорства]|h|r",
+                name = "Жетон упорства",
                 count = 1,
             },
             {
@@ -13875,7 +13880,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797320550,
+            last_update = 1797321389,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31147:0:0:0:0:0:0:0:10|h[Подвеска Хитрости]|h|r",
@@ -13955,6 +13960,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:32508:0:0:0:0:0:0:0:10|h[Ожерелье глубин]|h|r",
                     name = "Ожерелье глубин",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:32658:0:0:0:0:0:0:0:10|h[Жетон упорства]|h|r",
+                    name = "Жетон упорства",
                     count = 1,
                 },
                 {
@@ -14180,7 +14190,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797320552,
+            last_update = 1797321390,
             items = {
             },
         },
