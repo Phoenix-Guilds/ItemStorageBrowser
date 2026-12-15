@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797321426
+ItemStorageDB_LastUpdate = 1797321455
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10567,8 +10567,8 @@ ItemStorageDB = {
     },
     {
         name = "Мушкетон",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-13 08:04:46",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-15 10:57:35",
         money = 14062,
         empty = 102,
         location = "Оргриммар",
@@ -10751,7 +10751,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:4611:0:0:0:0:0:0:0:10|h[Синяя жемчужина]|h|r",
                 name = "Синяя жемчужина",
-                count = 7,
+                count = 9,
             },
             {
                 link = "|cffffffff|Hitem:5075:0:0:0:0:0:0:0:10|h[Кровавые осколки]|h|r",
@@ -10775,7 +10775,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797141817,
+            last_update = 1797321448,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -10945,7 +10945,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:4611:0:0:0:0:0:0:0:10|h[Синяя жемчужина]|h|r",
                     name = "Синяя жемчужина",
-                    count = 7,
+                    count = 9,
                 },
                 {
                     link = "|cffffffff|Hitem:5075:0:0:0:0:0:0:0:10|h[Кровавые осколки]|h|r",
@@ -10970,7 +10970,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797141831,
+            last_update = 1797321449,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
