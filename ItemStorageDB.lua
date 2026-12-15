@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797323914
+ItemStorageDB_LastUpdate = 1797326833
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6308,9 +6308,9 @@ ItemStorageDB = {
     {
         name = "Инженерная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 11:35:28",
+        updated_at = "2026-12-15 12:27:13",
         money = 16160,
-        empty = 139,
+        empty = 138,
         location = "Оргриммар",
         items = {
             {
@@ -6500,7 +6500,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797323723,
+            last_update = 1797326812,
             items = {
                 {
                     link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
@@ -6595,7 +6595,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:39690:0:0:0:0:0:0:0:10|h[Неустойчивый детонатор]|h|r",
                     name = "Неустойчивый детонатор",
-                    count = 19,
+                    count = 4,
                 },
                 {
                     link = "|cffffffff|Hitem:40772:0:0:0:0:0:0:0:10|h[Гномский армейский нож]|h|r",
@@ -6690,8 +6690,13 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797323723,
+            last_update = 1797326823,
             items = {
+                {
+                    link = "|cffffffff|Hitem:39690:0:0:0:0:0:0:0:10|h[Неустойчивый детонатор]|h|r",
+                    name = "Неустойчивый детонатор",
+                    count = 15,
+                },
             },
         },
     },
