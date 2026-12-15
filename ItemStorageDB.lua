@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797370979
+ItemStorageDB_LastUpdate = 1797371027
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6307,12 +6307,17 @@ ItemStorageDB = {
     },
     {
         name = "Инженерная",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 12:27:13",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-15 23:43:47",
         money = 16160,
-        empty = 138,
+        empty = 136,
         location = "Оргриммар",
         items = {
+            {
+                link = "|cff0070dd|Hitem:41146:0:0:0:0:0:0:0:10|h[Солнечный прицел]|h|r",
+                name = "Солнечный прицел",
+                count = 2,
+            },
             {
                 link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
                 name = "Шлицевой гироинструмент",
@@ -6321,7 +6326,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:10505:0:0:0:0:0:0:0:10|h[Твердое взрывчатое вещество]|h|r",
                 name = "Твердое взрывчатое вещество",
-                count = 47,
+                count = 61,
             },
             {
                 link = "|cffffffff|Hitem:10558:0:0:0:0:0:0:0:10|h[Золотое силовое ядро]|h|r",
@@ -6362,6 +6367,11 @@ ItemStorageDB = {
                 link = "|cffffffff|Hitem:20816:0:0:0:0:0:0:0:10|h[Тонкая медная проволока]|h|r",
                 name = "Тонкая медная проволока",
                 count = 28,
+            },
+            {
+                link = "|cffffffff|Hitem:21752:0:0:0:0:0:0:0:10|h[Ториевая оправа]|h|r",
+                name = "Ториевая оправа",
+                count = 15,
             },
             {
                 link = "|cffffffff|Hitem:23737:0:0:0:0:0:0:0:10|h[Адамантитовая граната]|h|r",
@@ -6406,7 +6416,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:39690:0:0:0:0:0:0:0:10|h[Неустойчивый детонатор]|h|r",
                 name = "Неустойчивый детонатор",
-                count = 19,
+                count = 4,
             },
             {
                 link = "|cffffffff|Hitem:40772:0:0:0:0:0:0:0:10|h[Гномский армейский нож]|h|r",
@@ -6500,7 +6510,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797326812,
+            last_update = 1797371007,
             items = {
                 {
                     link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
@@ -6510,7 +6520,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:10505:0:0:0:0:0:0:0:10|h[Твердое взрывчатое вещество]|h|r",
                     name = "Твердое взрывчатое вещество",
-                    count = 47,
+                    count = 61,
                 },
                 {
                     link = "|cffffffff|Hitem:10558:0:0:0:0:0:0:0:10|h[Золотое силовое ядро]|h|r",
@@ -6551,6 +6561,11 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:20816:0:0:0:0:0:0:0:10|h[Тонкая медная проволока]|h|r",
                     name = "Тонкая медная проволока",
                     count = 28,
+                },
+                {
+                    link = "|cffffffff|Hitem:21752:0:0:0:0:0:0:0:10|h[Ториевая оправа]|h|r",
+                    name = "Ториевая оправа",
+                    count = 15,
                 },
                 {
                     link = "|cffffffff|Hitem:23737:0:0:0:0:0:0:0:10|h[Адамантитовая граната]|h|r",
@@ -6690,12 +6705,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797326823,
+            last_update = 1797371011,
             items = {
                 {
-                    link = "|cffffffff|Hitem:39690:0:0:0:0:0:0:0:10|h[Неустойчивый детонатор]|h|r",
-                    name = "Неустойчивый детонатор",
-                    count = 15,
+                    link = "|cff0070dd|Hitem:41146:0:0:0:0:0:0:0:10|h[Солнечный прицел]|h|r",
+                    name = "Солнечный прицел",
+                    count = 2,
                 },
             },
         },
