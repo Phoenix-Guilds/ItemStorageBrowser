@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797331814
+ItemStorageDB_LastUpdate = 1797370265
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23257,10 +23257,10 @@ ItemStorageDB = {
     },
     {
         name = "Шмоточка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 11:38:34",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-15 23:31:05",
         money = 173936,
-        empty = 58,
+        empty = 59,
         location = "Оргриммар",
         items = {
             {
@@ -23286,7 +23286,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:12987:0:0:0:0:0:0:0:10|h[Темнотканые брюки]|h|r",
                 name = "Темнотканые брюки",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:12988:0:0:0:0:0:0:0:10|h[Мундир Звездного зрения]|h|r",
@@ -23880,7 +23880,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797323905,
+            last_update = 1797370242,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -23900,7 +23900,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:12987:0:0:0:0:0:0:0:10|h[Темнотканые брюки]|h|r",
                     name = "Темнотканые брюки",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:12988:0:0:0:0:0:0:0:10|h[Мундир Звездного зрения]|h|r",
@@ -24405,7 +24405,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797323906,
+            last_update = 1797370254,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
