@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797321920
+ItemStorageDB_LastUpdate = 1797322173
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 10:40:17",
+        updated_at = "2026-12-15 11:09:33",
         money = 72710,
-        empty = 57,
+        empty = 55,
         location = "Оргриммар",
         items = {
             {
@@ -3016,7 +3016,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:9359:0:0:0:0:0:0:0:10|h[Третья нога Вирта]|h|r",
                 name = "Третья нога Вирта",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:935:0:0:0:0:0:0:0:10|h[Короткий меч Ночного Дозора]|h|r",
@@ -3121,7 +3121,7 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:2244:0:0:0:0:0:0:0:10|h[Клинок Крола]|h|r",
                 name = "Клинок Крола",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cffa335ee|Hitem:2291:0:0:0:0:0:0:0:10|h[Канг Обезглавливатель]|h|r",
@@ -3195,7 +3195,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797320408,
+            last_update = 1797322167,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3565,7 +3565,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:9359:0:0:0:0:0:0:0:10|h[Третья нога Вирта]|h|r",
                     name = "Третья нога Вирта",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:935:0:0:0:0:0:0:0:10|h[Короткий меч Ночного Дозора]|h|r",
@@ -3625,7 +3625,7 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:2244:0:0:0:0:0:0:0:10|h[Клинок Крола]|h|r",
                     name = "Клинок Крола",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cffa335ee|Hitem:2801:0:0:0:0:0:0:0:10|h[Клинок Ханны]|h|r",
@@ -3690,7 +3690,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797320410,
+            last_update = 1797322167,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
