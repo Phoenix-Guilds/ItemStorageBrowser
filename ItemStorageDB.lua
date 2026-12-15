@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797321498
+ItemStorageDB_LastUpdate = 1797321538
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6308,7 +6308,7 @@ ItemStorageDB = {
     {
         name = "Инженерная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-14 20:11:30",
+        updated_at = "2026-12-15 10:58:58",
         money = 16160,
         empty = 139,
         location = "Оргриммар",
@@ -6406,7 +6406,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:39690:0:0:0:0:0:0:0:10|h[Неустойчивый детонатор]|h|r",
                 name = "Неустойчивый детонатор",
-                count = 18,
+                count = 19,
             },
             {
                 link = "|cffffffff|Hitem:40772:0:0:0:0:0:0:0:10|h[Гномский армейский нож]|h|r",
@@ -6500,7 +6500,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797268035,
+            last_update = 1797321531,
             items = {
                 {
                     link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
@@ -6583,9 +6583,19 @@ ItemStorageDB = {
                     count = 56,
                 },
                 {
+                    link = "|cffffffff|Hitem:39681:0:0:0:0:0:0:0:10|h[Пригоршня кобальтовых болтов]|h|r",
+                    name = "Пригоршня кобальтовых болтов",
+                    count = 26,
+                },
+                {
+                    link = "|cffffffff|Hitem:39683:0:0:0:0:0:0:0:10|h[Труба из ледяной стали]|h|r",
+                    name = "Труба из ледяной стали",
+                    count = 4,
+                },
+                {
                     link = "|cffffffff|Hitem:39690:0:0:0:0:0:0:0:10|h[Неустойчивый детонатор]|h|r",
                     name = "Неустойчивый детонатор",
-                    count = 18,
+                    count = 19,
                 },
                 {
                     link = "|cffffffff|Hitem:40772:0:0:0:0:0:0:0:10|h[Гномский армейский нож]|h|r",
@@ -6680,18 +6690,8 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797268036,
+            last_update = 1797321531,
             items = {
-                {
-                    link = "|cffffffff|Hitem:39681:0:0:0:0:0:0:0:10|h[Пригоршня кобальтовых болтов]|h|r",
-                    name = "Пригоршня кобальтовых болтов",
-                    count = 26,
-                },
-                {
-                    link = "|cffffffff|Hitem:39683:0:0:0:0:0:0:0:10|h[Труба из ледяной стали]|h|r",
-                    name = "Труба из ледяной стали",
-                    count = 4,
-                },
             },
         },
     },
