@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797373453
+ItemStorageDB_LastUpdate = 1797373684
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -5697,10 +5697,10 @@ ItemStorageDB = {
     },
     {
         name = "Извечка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 11:32:03",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-16 00:28:04",
         money = 899680,
-        empty = 77,
+        empty = 78,
         location = "Оргриммар",
         items = {
             {
@@ -5846,11 +5846,6 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:7080:0:0:0:0:0:0:0:10|h[Субстанция Воды]|h|r",
                 name = "Субстанция Воды",
-                count = 3,
-            },
-            {
-                link = "|cff1eff00|Hitem:7082:0:0:0:0:0:0:0:10|h[Субстанция Воздуха]|h|r",
-                name = "Субстанция Воздуха",
                 count = 3,
             },
             {
@@ -6000,7 +5995,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797323517,
+            last_update = 1797373482,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31079:0:0:0:0:0:0:0:10|h[Переменчивый адамантит]|h|r",
@@ -6110,11 +6105,6 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:7080:0:0:0:0:0:0:0:10|h[Субстанция Воды]|h|r",
                     name = "Субстанция Воды",
-                    count = 3,
-                },
-                {
-                    link = "|cff1eff00|Hitem:7082:0:0:0:0:0:0:0:10|h[Субстанция Воздуха]|h|r",
-                    name = "Субстанция Воздуха",
                     count = 3,
                 },
                 {
@@ -6255,7 +6245,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797323518,
+            last_update = 1797373490,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
