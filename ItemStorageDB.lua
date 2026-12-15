@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797323882
+ItemStorageDB_LastUpdate = 1797323914
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23263,9 +23263,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 11:25:57",
+        updated_at = "2026-12-15 11:38:34",
         money = 173936,
-        empty = 59,
+        empty = 58,
         location = "Оргриммар",
         items = {
             {
@@ -23546,7 +23546,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13132:0:0:0:0:0:0:0:10|h[Скелетные наплечники]|h|r",
                 name = "Скелетные наплечники",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13133:0:0:0:0:0:0:0:10|h[Эполеты Драконьего огня]|h|r",
@@ -23885,7 +23885,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797323151,
+            last_update = 1797323905,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -24410,7 +24410,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797323152,
+            last_update = 1797323906,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -24475,6 +24475,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13131:0:0:0:0:0:0:0:10|h[Искрящееся оплечье]|h|r",
                     name = "Искрящееся оплечье",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13132:0:0:0:0:0:0:0:10|h[Скелетные наплечники]|h|r",
+                    name = "Скелетные наплечники",
                     count = 1,
                 },
                 {
