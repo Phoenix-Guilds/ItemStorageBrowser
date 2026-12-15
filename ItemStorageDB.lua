@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797300499
+ItemStorageDB_LastUpdate = 1797300647
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2577,10 +2577,10 @@ ItemStorageDB = {
     },
     {
         name = "Дробяшка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-14 23:18:05",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-15 04:10:47",
         money = 72710,
-        empty = 60,
+        empty = 61,
         location = "Оргриммар",
         items = {
             {
@@ -3019,11 +3019,6 @@ ItemStorageDB = {
                 count = 1,
             },
             {
-                link = "|cff0070dd|Hitem:935:0:0:0:0:0:0:0:10|h[Короткий меч Ночного Дозора]|h|r",
-                name = "Короткий меч Ночного Дозора",
-                count = 1,
-            },
-            {
                 link = "|cff0070dd|Hitem:936:0:0:0:0:0:0:0:10|h[Полночная палица]|h|r",
                 name = "Полночная палица",
                 count = 2,
@@ -3190,7 +3185,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797279354,
+            last_update = 1797300528,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3563,11 +3558,6 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cff0070dd|Hitem:935:0:0:0:0:0:0:0:10|h[Короткий меч Ночного Дозора]|h|r",
-                    name = "Короткий меч Ночного Дозора",
-                    count = 1,
-                },
-                {
                     link = "|cff0070dd|Hitem:936:0:0:0:0:0:0:0:10|h[Полночная палица]|h|r",
                     name = "Полночная палица",
                     count = 2,
@@ -3680,7 +3670,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797279387,
+            last_update = 1797300562,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
