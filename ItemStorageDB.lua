@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797323185
+ItemStorageDB_LastUpdate = 1797323217
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -7868,9 +7868,9 @@ ItemStorageDB = {
     {
         name = "Кожистая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 11:03:38",
+        updated_at = "2026-12-15 11:26:57",
         money = 324084,
-        empty = 91,
+        empty = 89,
         location = "Оргриммар",
         items = {
             {
@@ -8036,7 +8036,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:33568:0:0:0:0:0:0:0:10|h[Борейская кожа]|h|r",
                 name = "Борейская кожа",
-                count = 1002,
+                count = 1138,
             },
             {
                 link = "|cffffffff|Hitem:38375:0:0:0:0:0:0:0:10|h[Накладки из борейской кожи]|h|r",
@@ -8195,7 +8195,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797321802,
+            last_update = 1797323209,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12607:0:0:0:0:0:0:0:10|h[Сверкающая многоцветная чешуя]|h|r",
@@ -8445,7 +8445,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797321803,
+            last_update = 1797323212,
             items = {
                 {
                     link = "|cff0070dd|Hitem:29534:0:0:0:0:0:0:0:10|h[Накладки для поножей из шкуры копытня]|h|r",
@@ -8515,7 +8515,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:33568:0:0:0:0:0:0:0:10|h[Борейская кожа]|h|r",
                     name = "Борейская кожа",
-                    count = 52,
+                    count = 188,
                 },
                 {
                     link = "|cffffffff|Hitem:38375:0:0:0:0:0:0:0:10|h[Накладки из борейской кожи]|h|r",
