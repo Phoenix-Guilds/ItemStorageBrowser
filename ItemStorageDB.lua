@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797323584
+ItemStorageDB_LastUpdate = 1797323630
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -7868,9 +7868,9 @@ ItemStorageDB = {
     {
         name = "Кожистая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 11:31:17",
+        updated_at = "2026-12-15 11:33:50",
         money = 324084,
-        empty = 79,
+        empty = 74,
         location = "Оргриммар",
         items = {
             {
@@ -7932,6 +7932,11 @@ ItemStorageDB = {
                 link = "|cffffffff|Hitem:15419:0:0:0:0:0:0:0:10|h[Кожа боевого медведя]|h|r",
                 name = "Кожа боевого медведя",
                 count = 50,
+            },
+            {
+                link = "|cffffffff|Hitem:15846:0:0:0:0:0:0:0:10|h[Солонка]|h|r",
+                name = "Солонка",
+                count = 5,
             },
             {
                 link = "|cffffffff|Hitem:17056:0:0:0:0:0:0:0:10|h[Легкое перышко]|h|r",
@@ -8195,7 +8200,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797323470,
+            last_update = 1797323623,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12607:0:0:0:0:0:0:0:10|h[Сверкающая многоцветная чешуя]|h|r",
@@ -8445,7 +8450,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797323472,
+            last_update = 1797323625,
             items = {
                 {
                     link = "|cff0070dd|Hitem:29534:0:0:0:0:0:0:0:10|h[Накладки для поножей из шкуры копытня]|h|r",
@@ -8466,6 +8471,11 @@ ItemStorageDB = {
                     link = "|cff1eff00|Hitem:38376:0:0:0:0:0:0:0:10|h[Накладки из толстой борейской кожи]|h|r",
                     name = "Накладки из толстой борейской кожи",
                     count = 10,
+                },
+                {
+                    link = "|cffffffff|Hitem:15846:0:0:0:0:0:0:0:10|h[Солонка]|h|r",
+                    name = "Солонка",
+                    count = 5,
                 },
                 {
                     link = "|cffffffff|Hitem:17056:0:0:0:0:0:0:0:10|h[Легкое перышко]|h|r",
