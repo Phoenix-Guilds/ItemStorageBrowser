@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797290758
+ItemStorageDB_LastUpdate = 1797300499
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22832,11 +22832,11 @@ ItemStorageDB = {
     },
     {
         name = "Шмоточка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 00:13:04",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-15 04:08:19",
         money = 173936,
-        empty = 68,
-        location = "",
+        empty = 70,
+        location = "Оргриммар",
         items = {
             {
                 link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -22846,7 +22846,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
                 name = "Перчатки Волшебного кулака",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:12979:0:0:0:0:0:0:0:10|h[Мертвопламенный плащ]|h|r",
@@ -23296,7 +23296,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:43515:0:0:0:0:0:0:0:10|h[Мистический том]|h|r",
                 name = "Мистический том",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:43655:0:0:0:0:0:0:0:10|h[Фолиант выживания]|h|r",
@@ -23440,7 +23440,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797278607,
+            last_update = 1797300447,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -23450,7 +23450,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
                     name = "Перчатки Волшебного кулака",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:12987:0:0:0:0:0:0:0:10|h[Темнотканые брюки]|h|r",
@@ -23945,7 +23945,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797282771,
+            last_update = 1797300478,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12979:0:0:0:0:0:0:0:10|h[Мертвопламенный плащ]|h|r",
@@ -24045,7 +24045,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:43515:0:0:0:0:0:0:0:10|h[Мистический том]|h|r",
                     name = "Мистический том",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:43655:0:0:0:0:0:0:0:10|h[Фолиант выживания]|h|r",
