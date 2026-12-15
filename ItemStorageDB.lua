@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797371429
+ItemStorageDB_LastUpdate = 1797371861
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20153,9 +20153,9 @@ ItemStorageDB = {
     {
         name = "Сумчатая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 23:49:14",
+        updated_at = "2026-12-15 23:57:41",
         money = 45,
-        empty = 89,
+        empty = 43,
         location = "Оргриммар",
         items = {
             {
@@ -20176,7 +20176,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:21841:0:0:0:0:0:0:0:10|h[Сумка из ткани Пустоты]|h|r",
                 name = "Сумка из ткани Пустоты",
-                count = 69,
+                count = 115,
             },
             {
                 link = "|cff1eff00|Hitem:30745:0:0:0:0:0:0:0:10|h[Тяжелый ящик с инструментами]|h|r",
@@ -20215,7 +20215,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797371197,
+            last_update = 1797371782,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23775:0:0:0:0:0:0:0:10|h[Титановый ящик с инструментами]|h|r",
@@ -20235,7 +20235,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:21841:0:0:0:0:0:0:0:10|h[Сумка из ткани Пустоты]|h|r",
                     name = "Сумка из ткани Пустоты",
-                    count = 51,
+                    count = 75,
                 },
                 {
                     link = "|cff1eff00|Hitem:30745:0:0:0:0:0:0:0:10|h[Тяжелый ящик с инструментами]|h|r",
@@ -20246,6 +20246,11 @@ ItemStorageDB = {
                     link = "|cff1eff00|Hitem:30747:0:0:0:0:0:0:0:10|h[Мешочек для самоцветов]|h|r",
                     name = "Мешочек для самоцветов",
                     count = 2,
+                },
+                {
+                    link = "|cff1eff00|Hitem:41599:0:0:0:0:0:0:0:10|h[Сумка из ледяной ткани]|h|r",
+                    name = "Сумка из ледяной ткани",
+                    count = 7,
                 },
                 {
                     link = "|cff1eff00|Hitem:4500:0:0:0:0:0:0:0:10|h[Рюкзак путника]|h|r",
@@ -20270,17 +20275,17 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797371251,
+            last_update = 1797371857,
             items = {
                 {
                     link = "|cff1eff00|Hitem:21841:0:0:0:0:0:0:0:10|h[Сумка из ткани Пустоты]|h|r",
                     name = "Сумка из ткани Пустоты",
-                    count = 18,
+                    count = 40,
                 },
                 {
                     link = "|cff1eff00|Hitem:41599:0:0:0:0:0:0:0:10|h[Сумка из ледяной ткани]|h|r",
                     name = "Сумка из ледяной ткани",
-                    count = 23,
+                    count = 16,
                 },
             },
         },
