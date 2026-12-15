@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797302058
+ItemStorageDB_LastUpdate = 1797302179
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -7362,10 +7362,10 @@ ItemStorageDB = {
     },
     {
         name = "Карточка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 02:20:46",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-15 04:36:19",
         money = 374282,
-        empty = 142,
+        empty = 143,
         location = "Оргриммар",
         items = {
             {
@@ -7516,7 +7516,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:37163:0:0:0:0:0:0:0:10|h[Колода Разбойников]|h|r",
                 name = "Колода Разбойников",
-                count = 5,
+                count = 4,
             },
             {
                 link = "|cffffffff|Hitem:37140:0:0:0:0:0:0:0:10|h[Туз из колоды Разбойников]|h|r",
@@ -7585,7 +7585,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797290434,
+            last_update = 1797302084,
             items = {
                 {
                     link = "|cff0070dd|Hitem:19230:0:0:0:0:0:0:0:10|h[Двойка из колоды Зверей]|h|r",
@@ -7720,7 +7720,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797290437,
+            last_update = 1797302104,
             items = {
                 {
                     link = "|cff0070dd|Hitem:37164:0:0:0:0:0:0:0:10|h[Колода Мечей]|h|r",
@@ -7740,7 +7740,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:37163:0:0:0:0:0:0:0:10|h[Колода Разбойников]|h|r",
                     name = "Колода Разбойников",
-                    count = 5,
+                    count = 4,
                 },
                 {
                     link = "|cffffffff|Hitem:37140:0:0:0:0:0:0:0:10|h[Туз из колоды Разбойников]|h|r",
