@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797370338
+ItemStorageDB_LastUpdate = 1797370919
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9417,10 +9417,10 @@ ItemStorageDB = {
     },
     {
         name = "Медяшка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 11:34:32",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-15 23:41:59",
         money = 41967,
-        empty = 127,
+        empty = 124,
         location = "Оргриммар",
         items = {
             {
@@ -9541,17 +9541,17 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2770:0:0:0:0:0:0:0:10|h[Медная руда]|h|r",
                 name = "Медная руда",
-                count = 189,
+                count = 239,
             },
             {
                 link = "|cffffffff|Hitem:2771:0:0:0:0:0:0:0:10|h[Оловянная руда]|h|r",
                 name = "Оловянная руда",
-                count = 174,
+                count = 189,
             },
             {
                 link = "|cffffffff|Hitem:2772:0:0:0:0:0:0:0:10|h[Железная руда]|h|r",
                 name = "Железная руда",
-                count = 733,
+                count = 815,
             },
             {
                 link = "|cffffffff|Hitem:2840:0:0:0:0:0:0:0:10|h[Медный слиток]|h|r",
@@ -9595,7 +9595,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797323656,
+            last_update = 1797370911,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9715,17 +9715,17 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2770:0:0:0:0:0:0:0:10|h[Медная руда]|h|r",
                     name = "Медная руда",
-                    count = 189,
+                    count = 239,
                 },
                 {
                     link = "|cffffffff|Hitem:2771:0:0:0:0:0:0:0:10|h[Оловянная руда]|h|r",
                     name = "Оловянная руда",
-                    count = 174,
+                    count = 189,
                 },
                 {
                     link = "|cffffffff|Hitem:2772:0:0:0:0:0:0:0:10|h[Железная руда]|h|r",
                     name = "Железная руда",
-                    count = 733,
+                    count = 815,
                 },
                 {
                     link = "|cffffffff|Hitem:2840:0:0:0:0:0:0:0:10|h[Медный слиток]|h|r",
@@ -9770,7 +9770,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797323656,
+            last_update = 1797370914,
             items = {
             },
         },
