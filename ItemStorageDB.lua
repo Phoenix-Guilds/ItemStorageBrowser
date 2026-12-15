@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797320029
+ItemStorageDB_LastUpdate = 1797320417
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2577,10 +2577,10 @@ ItemStorageDB = {
     },
     {
         name = "Дробяшка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 04:10:47",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-15 10:40:17",
         money = 72710,
-        empty = 61,
+        empty = 57,
         location = "Оргриммар",
         items = {
             {
@@ -3019,6 +3019,11 @@ ItemStorageDB = {
                 count = 1,
             },
             {
+                link = "|cff0070dd|Hitem:935:0:0:0:0:0:0:0:10|h[Короткий меч Ночного Дозора]|h|r",
+                name = "Короткий меч Ночного Дозора",
+                count = 2,
+            },
+            {
                 link = "|cff0070dd|Hitem:936:0:0:0:0:0:0:0:10|h[Полночная палица]|h|r",
                 name = "Полночная палица",
                 count = 2,
@@ -3161,7 +3166,7 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:868:0:0:0:0:0:0:0:10|h[Ревностный хранитель]|h|r",
                 name = "Ревностный хранитель",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cffa335ee|Hitem:869:0:0:0:0:0:0:0:10|h[Ослепительный длинный меч]|h|r",
@@ -3172,6 +3177,11 @@ ItemStorageDB = {
                 link = "|cffa335ee|Hitem:870:0:0:0:0:0:0:0:10|h[Огненная секира]|h|r",
                 name = "Огненная секира",
                 count = 2,
+            },
+            {
+                link = "|cffa335ee|Hitem:871:0:0:0:0:0:0:0:10|h[Топор шквала]|h|r",
+                name = "Топор шквала",
+                count = 1,
             },
             {
                 link = "|cffa335ee|Hitem:943:0:0:0:0:0:0:0:10|h[Посох тюремщика]|h|r",
@@ -3185,7 +3195,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797300528,
+            last_update = 1797320408,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3558,6 +3568,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cff0070dd|Hitem:935:0:0:0:0:0:0:0:10|h[Короткий меч Ночного Дозора]|h|r",
+                    name = "Короткий меч Ночного Дозора",
+                    count = 2,
+                },
+                {
                     link = "|cff0070dd|Hitem:936:0:0:0:0:0:0:0:10|h[Полночная палица]|h|r",
                     name = "Полночная палица",
                     count = 2,
@@ -3645,7 +3660,7 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:868:0:0:0:0:0:0:0:10|h[Ревностный хранитель]|h|r",
                     name = "Ревностный хранитель",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cffa335ee|Hitem:869:0:0:0:0:0:0:0:10|h[Ослепительный длинный меч]|h|r",
@@ -3656,6 +3671,11 @@ ItemStorageDB = {
                     link = "|cffa335ee|Hitem:870:0:0:0:0:0:0:0:10|h[Огненная секира]|h|r",
                     name = "Огненная секира",
                     count = 2,
+                },
+                {
+                    link = "|cffa335ee|Hitem:871:0:0:0:0:0:0:0:10|h[Топор шквала]|h|r",
+                    name = "Топор шквала",
+                    count = 1,
                 },
                 {
                     link = "|cffa335ee|Hitem:943:0:0:0:0:0:0:0:10|h[Посох тюремщика]|h|r",
@@ -3670,7 +3690,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797300562,
+            last_update = 1797320410,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
