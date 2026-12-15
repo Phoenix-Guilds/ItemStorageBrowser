@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797322227
+ItemStorageDB_LastUpdate = 1797322254
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13578,9 +13578,9 @@ ItemStorageDB = {
     {
         name = "Ожерельная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 10:56:37",
+        updated_at = "2026-12-15 11:10:54",
         money = 13785,
-        empty = 105,
+        empty = 103,
         location = "Оргриммар",
         items = {
             {
@@ -13651,12 +13651,12 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:31277:0:0:0:0:0:0:0:10|h[Кольцо землепроходца]|h|r",
                 name = "Кольцо землепроходца",
-                count = 2,
+                count = 3,
             },
             {
                 link = "|cff0070dd|Hitem:31290:0:0:0:0:0:0:0:10|h[Кольцо власти]|h|r",
                 name = "Кольцо власти",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:32508:0:0:0:0:0:0:0:10|h[Ожерелье глубин]|h|r",
@@ -13890,7 +13890,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797321389,
+            last_update = 1797322249,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31147:0:0:0:0:0:0:0:10|h[Подвеска Хитрости]|h|r",
@@ -13960,12 +13960,12 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:31277:0:0:0:0:0:0:0:10|h[Кольцо землепроходца]|h|r",
                     name = "Кольцо землепроходца",
-                    count = 2,
+                    count = 3,
                 },
                 {
                     link = "|cff0070dd|Hitem:31290:0:0:0:0:0:0:0:10|h[Кольцо власти]|h|r",
                     name = "Кольцо власти",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:32508:0:0:0:0:0:0:0:10|h[Ожерелье глубин]|h|r",
@@ -14200,7 +14200,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797321390,
+            last_update = 1797322249,
             items = {
             },
         },
