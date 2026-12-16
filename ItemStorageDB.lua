@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797377317
+ItemStorageDB_LastUpdate = 1797404046
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -11048,9 +11048,9 @@ ItemStorageDB = {
     {
         name = "Мясушко",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 11:32:30",
+        updated_at = "2026-12-16 09:54:06",
         money = 193874,
-        empty = 35,
+        empty = 36,
         location = "Оргриммар",
         items = {
             {
@@ -11071,7 +11071,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:12037:0:0:0:0:0:0:0:10|h[Таинственное мясо]|h|r",
                 name = "Таинственное мясо",
-                count = 328,
+                count = 300,
             },
             {
                 link = "|cffffffff|Hitem:12184:0:0:0:0:0:0:0:10|h[Плоть ящера]|h|r",
@@ -11336,7 +11336,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:6889:0:0:0:0:0:0:0:10|h[Небольшое яйцо]|h|r",
                 name = "Небольшое яйцо",
-                count = 100,
+                count = 90,
             },
             {
                 link = "|cffffffff|Hitem:729:0:0:0:0:0:0:0:10|h[Жилистое мясо стервятника]|h|r",
@@ -11355,7 +11355,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797323545,
+            last_update = 1797404018,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11620,7 +11620,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:6889:0:0:0:0:0:0:0:10|h[Небольшое яйцо]|h|r",
                     name = "Небольшое яйцо",
-                    count = 100,
+                    count = 90,
                 },
                 {
                     link = "|cffffffff|Hitem:729:0:0:0:0:0:0:0:10|h[Жилистое мясо стервятника]|h|r",
@@ -11640,7 +11640,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797323545,
+            last_update = 1797404041,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
@@ -11650,7 +11650,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:12037:0:0:0:0:0:0:0:10|h[Таинственное мясо]|h|r",
                     name = "Таинственное мясо",
-                    count = 78,
+                    count = 50,
                 },
                 {
                     link = "|cffffffff|Hitem:12184:0:0:0:0:0:0:0:10|h[Плоть ящера]|h|r",
