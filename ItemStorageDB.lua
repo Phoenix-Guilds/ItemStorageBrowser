@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797439538
+ItemStorageDB_LastUpdate = 1797439572
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -24593,9 +24593,9 @@ ItemStorageDB = {
     {
         name = "Ювелирная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-16 18:16:49",
+        updated_at = "2026-12-16 18:46:12",
         money = 194111,
-        empty = 45,
+        empty = 43,
         location = "Оргриммар",
         items = {
             {
@@ -24984,6 +24984,11 @@ ItemStorageDB = {
                 count = 3,
             },
             {
+                link = "|cff1eff00|Hitem:21933:0:0:0:0:0:0:0:10|h[Толстое бронзовое ожерелье]|h|r",
+                name = "Толстое бронзовое ожерелье",
+                count = 2,
+            },
+            {
                 link = "|cff1eff00|Hitem:25439:0:0:0:0:0:0:0:10|h[Кольцо с тигровым глазом]|h|r",
                 name = "Кольцо с тигровым глазом",
                 count = 2,
@@ -25050,7 +25055,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797437776,
+            last_update = 1797439563,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -25370,7 +25375,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797437785,
+            last_update = 1797439567,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
@@ -25485,6 +25490,11 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:21790:0:0:0:0:0:0:0:10|h[Сапфировая подвеска зимней ночи]|h|r",
                     name = "Сапфировая подвеска зимней ночи",
+                    count = 2,
+                },
+                {
+                    link = "|cff1eff00|Hitem:21933:0:0:0:0:0:0:0:10|h[Толстое бронзовое ожерелье]|h|r",
+                    name = "Толстое бронзовое ожерелье",
                     count = 2,
                 },
                 {
