@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797441947
+ItemStorageDB_LastUpdate = 1797441990
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9428,9 +9428,9 @@ ItemStorageDB = {
     {
         name = "Медяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-16 00:52:58",
+        updated_at = "2026-12-16 19:26:30",
         money = 41967,
-        empty = 119,
+        empty = 118,
         location = "Оргриммар",
         items = {
             {
@@ -9589,6 +9589,11 @@ ItemStorageDB = {
                 count = 28,
             },
             {
+                link = "|cffffffff|Hitem:36913:0:0:0:0:0:0:0:10|h[Слиток саронита]|h|r",
+                name = "Слиток саронита",
+                count = 50,
+            },
+            {
                 link = "|cffffffff|Hitem:3858:0:0:0:0:0:0:0:10|h[Мифриловая руда]|h|r",
                 name = "Мифриловая руда",
                 count = 423,
@@ -9605,7 +9610,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797375171,
+            last_update = 1797441977,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9763,6 +9768,11 @@ ItemStorageDB = {
                     count = 28,
                 },
                 {
+                    link = "|cffffffff|Hitem:36913:0:0:0:0:0:0:0:10|h[Слиток саронита]|h|r",
+                    name = "Слиток саронита",
+                    count = 50,
+                },
+                {
                     link = "|cffffffff|Hitem:3858:0:0:0:0:0:0:0:10|h[Мифриловая руда]|h|r",
                     name = "Мифриловая руда",
                     count = 423,
@@ -9780,7 +9790,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797375173,
+            last_update = 1797441985,
             items = {
             },
         },
