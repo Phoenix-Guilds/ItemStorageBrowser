@@ -1,11 +1,11 @@
-ItemStorageDB_LastUpdate = 1797455429
+ItemStorageDB_LastUpdate = 1797455821
 ItemStorageDB = {
     {
         name = "Бумажная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-16 23:10:29",
+        updated_at = "2026-12-16 23:17:01",
         money = 339404,
-        empty = 90,
+        empty = 89,
         location = "Оргриммар",
         items = {
             {
@@ -724,6 +724,11 @@ ItemStorageDB = {
                 count = 5,
             },
             {
+                link = "|cffffffff|Hitem:43335:0:0:0:0:0:0:0:10|h[Символ дикой природы]|h|r",
+                name = "Символ дикой природы",
+                count = 10,
+            },
+            {
                 link = "|cffffffff|Hitem:43338:0:0:0:0:0:0:0:10|h[Символ воскрешения питомца]|h|r",
                 name = "Символ воскрешения питомца",
                 count = 4,
@@ -1265,7 +1270,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797455372,
+            last_update = 1797455778,
             items = {
                 {
                     link = "|cffffffff|Hitem:40896:0:0:0:0:0:0:0:10|h[Символ неистового восстановления]|h|r",
@@ -1978,6 +1983,11 @@ ItemStorageDB = {
                     count = 5,
                 },
                 {
+                    link = "|cffffffff|Hitem:43335:0:0:0:0:0:0:0:10|h[Символ дикой природы]|h|r",
+                    name = "Символ дикой природы",
+                    count = 10,
+                },
+                {
                     link = "|cffffffff|Hitem:43338:0:0:0:0:0:0:0:10|h[Символ воскрешения питомца]|h|r",
                     name = "Символ воскрешения питомца",
                     count = 4,
@@ -2520,7 +2530,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797455419,
+            last_update = 1797455779,
             items = {
                 {
                     link = "|cff1eff00|Hitem:45912:0:0:0:0:0:0:0:10|h[Книга познания символов]|h|r",
