@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797442994
+ItemStorageDB_LastUpdate = 1797443035
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23323,9 +23323,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-16 18:45:06",
+        updated_at = "2026-12-16 19:43:55",
         money = 173936,
-        empty = 58,
+        empty = 56,
         location = "Оргриммар",
         items = {
             {
@@ -23576,6 +23576,11 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13122:0:0:0:0:0:0:0:10|h[Накидка черного призрака]|h|r",
                 name = "Накидка черного призрака",
+                count = 2,
+            },
+            {
+                link = "|cff0070dd|Hitem:13124:0:0:0:0:0:0:0:10|h[Сапоги из чешуи равазавра]|h|r",
+                name = "Сапоги из чешуи равазавра",
                 count = 2,
             },
             {
@@ -23950,7 +23955,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797439498,
+            last_update = 1797443025,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -24480,7 +24485,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797439500,
+            last_update = 1797443029,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -24536,6 +24541,11 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:13120:0:0:0:0:0:0:0:10|h[Наручи Гневливого]|h|r",
                     name = "Наручи Гневливого",
                     count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13124:0:0:0:0:0:0:0:10|h[Сапоги из чешуи равазавра]|h|r",
+                    name = "Сапоги из чешуи равазавра",
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:13128:0:0:0:0:0:0:0:10|h[Шлем Большого Берга]|h|r",
