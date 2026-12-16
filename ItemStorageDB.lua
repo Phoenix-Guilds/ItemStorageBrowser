@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797442897
+ItemStorageDB_LastUpdate = 1797442940
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13792,10 +13792,10 @@ ItemStorageDB = {
     },
     {
         name = "Ожерельная",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 11:20:30",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-16 19:42:20",
         money = 13785,
-        empty = 100,
+        empty = 99,
         location = "Оргриммар",
         items = {
             {
@@ -13922,6 +13922,11 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:37822:0:0:0:0:0:0:0:10|h[Крученое кольцо-головоломка]|h|r",
                 name = "Крученое кольцо-головоломка",
                 count = 2,
+            },
+            {
+                link = "|cff0070dd|Hitem:37823:0:0:0:0:0:0:0:10|h[Драконье колье лютости]|h|r",
+                name = "Драконье колье лютости",
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:42338:0:0:0:0:0:0:0:10|h[Нефритовый кинжал-подвеска]|h|r",
@@ -14110,7 +14115,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797322825,
+            last_update = 1797442933,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31147:0:0:0:0:0:0:0:10|h[Подвеска Хитрости]|h|r",
@@ -14236,6 +14241,11 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:37822:0:0:0:0:0:0:0:10|h[Крученое кольцо-головоломка]|h|r",
                     name = "Крученое кольцо-головоломка",
                     count = 2,
+                },
+                {
+                    link = "|cff0070dd|Hitem:37823:0:0:0:0:0:0:0:10|h[Драконье колье лютости]|h|r",
+                    name = "Драконье колье лютости",
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:42338:0:0:0:0:0:0:0:10|h[Нефритовый кинжал-подвеска]|h|r",
@@ -14425,7 +14435,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797322825,
+            last_update = 1797442934,
             items = {
             },
         },
