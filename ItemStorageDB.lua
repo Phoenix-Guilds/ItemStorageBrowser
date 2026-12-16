@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797438789
+ItemStorageDB_LastUpdate = 1797439471
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-16 00:33:28",
+        updated_at = "2026-12-16 18:44:31",
         money = 72710,
-        empty = 55,
+        empty = 54,
         location = "Оргриммар",
         items = {
             {
@@ -2646,7 +2646,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13003:0:0:0:0:0:0:0:10|h[Боевой топор лорда Александра]|h|r",
                 name = "Боевой топор лорда Александра",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13006:0:0:0:0:0:0:0:10|h[Молот Макхоуэна]|h|r",
@@ -3195,7 +3195,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797374000,
+            last_update = 1797439465,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3700,7 +3700,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797374003,
+            last_update = 1797439466,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3710,7 +3710,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13003:0:0:0:0:0:0:0:10|h[Боевой топор лорда Александра]|h|r",
                     name = "Боевой топор лорда Александра",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:13006:0:0:0:0:0:0:0:10|h[Молот Макхоуэна]|h|r",
