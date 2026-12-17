@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797488539
+ItemStorageDB_LastUpdate = 1797489495
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -7902,8 +7902,8 @@ ItemStorageDB = {
     },
     {
         name = "Кожистая",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-16 20:15:54",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-17 09:38:15",
         money = 324084,
         empty = 122,
         location = "Оргриммар",
@@ -8171,12 +8171,12 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:6470:0:0:0:0:0:0:0:10|h[Искаженная чешуя]|h|r",
                 name = "Искаженная чешуя",
-                count = 73,
+                count = 69,
             },
             {
                 link = "|cffffffff|Hitem:6471:0:0:0:0:0:0:0:10|h[Идеальная искаженная чешуя]|h|r",
                 name = "Идеальная искаженная чешуя",
-                count = 8,
+                count = 2,
             },
             {
                 link = "|cffffffff|Hitem:7392:0:0:0:0:0:0:0:10|h[Чешуя зеленого дракончика]|h|r",
@@ -8235,7 +8235,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797444884,
+            last_update = 1797489480,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12607:0:0:0:0:0:0:0:10|h[Сверкающая многоцветная чешуя]|h|r",
@@ -8430,12 +8430,12 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:6470:0:0:0:0:0:0:0:10|h[Искаженная чешуя]|h|r",
                     name = "Искаженная чешуя",
-                    count = 73,
+                    count = 69,
                 },
                 {
                     link = "|cffffffff|Hitem:6471:0:0:0:0:0:0:0:10|h[Идеальная искаженная чешуя]|h|r",
                     name = "Идеальная искаженная чешуя",
-                    count = 8,
+                    count = 2,
                 },
                 {
                     link = "|cffffffff|Hitem:7392:0:0:0:0:0:0:0:10|h[Чешуя зеленого дракончика]|h|r",
@@ -8485,7 +8485,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797444949,
+            last_update = 1797489486,
             items = {
                 {
                     link = "|cff0070dd|Hitem:29534:0:0:0:0:0:0:0:10|h[Накладки для поножей из шкуры копытня]|h|r",
