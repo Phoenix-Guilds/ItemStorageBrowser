@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797494029
+ItemStorageDB_LastUpdate = 1797499565
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-17 10:53:49",
+        updated_at = "2026-12-17 12:26:05",
         money = 72710,
-        empty = 54,
+        empty = 56,
         location = "Оргриммар",
         items = {
             {
@@ -2826,7 +2826,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13079:0:0:0:0:0:0:0:10|h[Щит Торсена]|h|r",
                 name = "Щит Торсена",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13081:0:0:0:0:0:0:0:10|h[Копейный щит Черепа]|h|r",
@@ -2952,11 +2952,6 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:5423:0:0:0:0:0:0:0:10|h[Клык Боана]|h|r",
                 name = "Клык Боана",
                 count = 2,
-            },
-            {
-                link = "|cff0070dd|Hitem:5756:0:0:0:0:0:0:0:10|h[Серебряный клинок]|h|r",
-                name = "Серебряный клинок",
-                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:6622:0:0:0:0:0:0:0:10|h[Меч рвения]|h|r",
@@ -3190,7 +3185,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797493745,
+            last_update = 1797497625,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3518,11 +3513,6 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
-                    link = "|cff0070dd|Hitem:5756:0:0:0:0:0:0:0:10|h[Серебряный клинок]|h|r",
-                    name = "Серебряный клинок",
-                    count = 1,
-                },
-                {
                     link = "|cff0070dd|Hitem:6622:0:0:0:0:0:0:0:10|h[Меч рвения]|h|r",
                     name = "Меч рвения",
                     count = 1,
@@ -3690,7 +3680,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797493753,
+            last_update = 1797497721,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3745,7 +3735,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13079:0:0:0:0:0:0:0:10|h[Щит Торсена]|h|r",
                     name = "Щит Торсена",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13081:0:0:0:0:0:0:0:10|h[Копейный щит Черепа]|h|r",
