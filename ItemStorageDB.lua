@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797502929
+ItemStorageDB_LastUpdate = 1797502965
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -24332,10 +24332,10 @@ ItemStorageDB = {
     },
     {
         name = "Ювелирная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-16 18:46:12",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-17 13:22:45",
         money = 194111,
-        empty = 43,
+        empty = 44,
         location = "Оргриммар",
         items = {
             {
@@ -24714,11 +24714,6 @@ ItemStorageDB = {
                 count = 2,
             },
             {
-                link = "|cff1eff00|Hitem:21931:0:0:0:0:0:0:0:10|h[Плетеное медное кольцо]|h|r",
-                name = "Плетеное медное кольцо",
-                count = 1,
-            },
-            {
                 link = "|cff1eff00|Hitem:21932:0:0:0:0:0:0:0:10|h[Тяжелое медное кольцо]|h|r",
                 name = "Тяжелое медное кольцо",
                 count = 3,
@@ -24795,7 +24790,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797439563,
+            last_update = 1797502946,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -25058,11 +25053,6 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cff1eff00|Hitem:21931:0:0:0:0:0:0:0:10|h[Плетеное медное кольцо]|h|r",
-                    name = "Плетеное медное кольцо",
-                    count = 1,
-                },
-                {
                     link = "|cff1eff00|Hitem:21932:0:0:0:0:0:0:0:10|h[Тяжелое медное кольцо]|h|r",
                     name = "Тяжелое медное кольцо",
                     count = 3,
@@ -25115,7 +25105,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797439567,
+            last_update = 1797502956,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
