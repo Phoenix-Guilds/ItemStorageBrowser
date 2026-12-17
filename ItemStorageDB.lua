@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797541490
+ItemStorageDB_LastUpdate = 1797541915
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6613,11 +6613,16 @@ ItemStorageDB = {
     {
         name = "Каменюшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-16 19:25:47",
+        updated_at = "2026-12-17 23:11:55",
         money = 761001,
-        empty = 23,
+        empty = 22,
         location = "Оргриммар",
         items = {
+            {
+                link = "|cff0070dd|Hitem:18335:0:0:0:0:0:0:0:10|h[Нетронутый черный алмаз]|h|r",
+                name = "Нетронутый черный алмаз",
+                count = 12,
+            },
             {
                 link = "|cff0070dd|Hitem:23436:0:0:0:0:0:0:0:10|h[Животворный рубин]|h|r",
                 name = "Животворный рубин",
@@ -6945,7 +6950,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797441940,
+            last_update = 1797541904,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23436:0:0:0:0:0:0:0:10|h[Животворный рубин]|h|r",
@@ -7185,8 +7190,13 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797441942,
+            last_update = 1797541909,
             items = {
+                {
+                    link = "|cff0070dd|Hitem:18335:0:0:0:0:0:0:0:10|h[Нетронутый черный алмаз]|h|r",
+                    name = "Нетронутый черный алмаз",
+                    count = 12,
+                },
                 {
                     link = "|cff0070dd|Hitem:41611:0:0:0:0:0:0:0:10|h[Извечная поясная пряжка]|h|r",
                     name = "Извечная поясная пряжка",
