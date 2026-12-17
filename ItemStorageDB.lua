@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797492917
+ItemStorageDB_LastUpdate = 1797492976
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20512,10 +20512,10 @@ ItemStorageDB = {
     },
     {
         name = "Тканюшка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-16 18:46:57",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-17 10:36:16",
         money = 312642,
-        empty = 138,
+        empty = 150,
         location = "Оргриммар",
         items = {
             {
@@ -20569,11 +20569,6 @@ ItemStorageDB = {
                 count = 1173,
             },
             {
-                link = "|cffffffff|Hitem:2592:0:0:0:0:0:0:0:10|h[Шерсть]|h|r",
-                name = "Шерсть",
-                count = 343,
-            },
-            {
                 link = "|cffffffff|Hitem:2996:0:0:0:0:0:0:0:10|h[Рулон льняной ткани]|h|r",
                 name = "Рулон льняной ткани",
                 count = 750,
@@ -20586,7 +20581,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3182:0:0:0:0:0:0:0:10|h[Паутина]|h|r",
                 name = "Паутина",
-                count = 114,
+                count = 109,
             },
             {
                 link = "|cffffffff|Hitem:42253:0:0:0:0:0:0:0:10|h[Паутина паука-ледопряда]|h|r",
@@ -20596,7 +20591,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:4305:0:0:0:0:0:0:0:10|h[Рулон шелка]|h|r",
                 name = "Рулон шелка",
-                count = 696,
+                count = 446,
             },
             {
                 link = "|cffffffff|Hitem:4306:0:0:0:0:0:0:0:10|h[Шелковый материал]|h|r",
@@ -20640,7 +20635,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797439609,
+            last_update = 1797492947,
             items = {
                 {
                     link = "|cff1eff00|Hitem:21842:0:0:0:0:0:0:0:10|h[Рулон прочной ткани Пустоты]|h|r",
@@ -20683,11 +20678,6 @@ ItemStorageDB = {
                     count = 1173,
                 },
                 {
-                    link = "|cffffffff|Hitem:2592:0:0:0:0:0:0:0:10|h[Шерсть]|h|r",
-                    name = "Шерсть",
-                    count = 343,
-                },
-                {
                     link = "|cffffffff|Hitem:2996:0:0:0:0:0:0:0:10|h[Рулон льняной ткани]|h|r",
                     name = "Рулон льняной ткани",
                     count = 750,
@@ -20700,7 +20690,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3182:0:0:0:0:0:0:0:10|h[Паутина]|h|r",
                     name = "Паутина",
-                    count = 114,
+                    count = 109,
                 },
                 {
                     link = "|cffffffff|Hitem:42253:0:0:0:0:0:0:0:10|h[Паутина паука-ледопряда]|h|r",
@@ -20710,7 +20700,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:4305:0:0:0:0:0:0:0:10|h[Рулон шелка]|h|r",
                     name = "Рулон шелка",
-                    count = 696,
+                    count = 446,
                 },
                 {
                     link = "|cffffffff|Hitem:4306:0:0:0:0:0:0:0:10|h[Шелковый материал]|h|r",
@@ -20755,7 +20745,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797439611,
+            last_update = 1797492963,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41601:0:0:0:0:0:0:0:10|h[Сияющая чародейская нить]|h|r",
