@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797508186
+ItemStorageDB_LastUpdate = 1797508226
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-17 14:26:21",
+        updated_at = "2026-12-17 14:50:26",
         money = 72710,
-        empty = 73,
+        empty = 74,
         location = "Оргриммар",
         items = {
             {
@@ -2884,11 +2884,6 @@ ItemStorageDB = {
                 count = 2,
             },
             {
-                link = "|cff0070dd|Hitem:2878:0:0:0:0:0:0:0:10|h[Зазубренный боевой топор]|h|r",
-                name = "Зазубренный боевой топор",
-                count = 1,
-            },
-            {
                 link = "|cff0070dd|Hitem:2912:0:0:0:0:0:0:0:10|h[Коготь Тенеманта]|h|r",
                 name = "Коготь Тенеманта",
                 count = 2,
@@ -3155,7 +3150,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797506737,
+            last_update = 1797508206,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3625,7 +3620,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797506773,
+            last_update = 1797508217,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3700,11 +3695,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:2877:0:0:0:0:0:0:0:10|h[Клеймор бойца]|h|r",
                     name = "Клеймор бойца",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:2878:0:0:0:0:0:0:0:10|h[Зазубренный боевой топор]|h|r",
-                    name = "Зазубренный боевой топор",
                     count = 1,
                 },
                 {
