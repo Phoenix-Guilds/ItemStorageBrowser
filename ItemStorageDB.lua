@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797504947
+ItemStorageDB_LastUpdate = 1797504999
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-17 12:26:05",
+        updated_at = "2026-12-17 13:56:39",
         money = 72710,
-        empty = 56,
+        empty = 57,
         location = "Оргриммар",
         items = {
             {
@@ -2612,11 +2612,6 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:12975:0:0:0:0:0:0:0:10|h[Топор геолога]|h|r",
                 name = "Топор геолога",
                 count = 2,
-            },
-            {
-                link = "|cff0070dd|Hitem:12976:0:0:0:0:0:0:0:10|h[Клинок Многоглаза]|h|r",
-                name = "Клинок Многоглаза",
-                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:12983:0:0:0:0:0:0:0:10|h[Дубина Ракзура]|h|r",
@@ -3185,7 +3180,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797497625,
+            last_update = 1797504985,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3211,11 +3206,6 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:12975:0:0:0:0:0:0:0:10|h[Топор геолога]|h|r",
                     name = "Топор геолога",
                     count = 2,
-                },
-                {
-                    link = "|cff0070dd|Hitem:12976:0:0:0:0:0:0:0:10|h[Клинок Многоглаза]|h|r",
-                    name = "Клинок Многоглаза",
-                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:12983:0:0:0:0:0:0:0:10|h[Дубина Ракзура]|h|r",
@@ -3680,7 +3670,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797497721,
+            last_update = 1797504993,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
