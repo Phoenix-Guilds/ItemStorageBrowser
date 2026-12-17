@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797541915
+ItemStorageDB_LastUpdate = 1797543244
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9288,10 +9288,10 @@ ItemStorageDB = {
     {
         name = "Медяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-17 14:51:34",
+        updated_at = "2026-12-18 00:34:04",
         money = 41967,
-        empty = 118,
-        location = "",
+        empty = 117,
+        location = "Оргриммар",
         items = {
             {
                 link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9416,7 +9416,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2771:0:0:0:0:0:0:0:10|h[Оловянная руда]|h|r",
                 name = "Оловянная руда",
-                count = 189,
+                count = 139,
             },
             {
                 link = "|cffffffff|Hitem:2772:0:0:0:0:0:0:0:10|h[Железная руда]|h|r",
@@ -9470,7 +9470,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797508047,
+            last_update = 1797543228,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9490,12 +9490,12 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:23448:0:0:0:0:0:0:0:10|h[Слиток оскверненной стали]|h|r",
                     name = "Слиток оскверненной стали",
-                    count = 10,
+                    count = 2,
                 },
                 {
                     link = "|cff1eff00|Hitem:23449:0:0:0:0:0:0:0:10|h[Кориевый слиток]|h|r",
                     name = "Кориевый слиток",
-                    count = 39,
+                    count = 36,
                 },
                 {
                     link = "|cff1eff00|Hitem:2775:0:0:0:0:0:0:0:10|h[Серебряная руда]|h|r",
@@ -9650,12 +9650,17 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797508231,
+            last_update = 1797543231,
             items = {
                 {
-                    link = "|cffffffff|Hitem:2771:0:0:0:0:0:0:0:10|h[Оловянная руда]|h|r",
-                    name = "Оловянная руда",
-                    count = 50,
+                    link = "|cff1eff00|Hitem:23448:0:0:0:0:0:0:0:10|h[Слиток оскверненной стали]|h|r",
+                    name = "Слиток оскверненной стали",
+                    count = 8,
+                },
+                {
+                    link = "|cff1eff00|Hitem:23449:0:0:0:0:0:0:0:10|h[Кориевый слиток]|h|r",
+                    name = "Кориевый слиток",
+                    count = 3,
                 },
             },
         },
