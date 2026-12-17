@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797502987
+ItemStorageDB_LastUpdate = 1797503148
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -7432,10 +7432,10 @@ ItemStorageDB = {
     },
     {
         name = "Карточка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 04:36:19",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-17 13:25:48",
         money = 374282,
-        empty = 143,
+        empty = 147,
         location = "Оргриммар",
         items = {
             {
@@ -7571,7 +7571,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:37164:0:0:0:0:0:0:0:10|h[Колода Мечей]|h|r",
                 name = "Колода Мечей",
-                count = 4,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:44148:0:0:0:0:0:0:0:10|h[Колода Магов]|h|r",
@@ -7581,27 +7581,27 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:44158:0:0:0:0:0:0:0:10|h[Колода Демонов]|h|r",
                 name = "Колода Демонов",
-                count = 4,
+                count = 2,
             },
             {
                 link = "|cff1eff00|Hitem:37163:0:0:0:0:0:0:0:10|h[Колода Разбойников]|h|r",
                 name = "Колода Разбойников",
-                count = 4,
+                count = 5,
             },
             {
                 link = "|cffffffff|Hitem:37140:0:0:0:0:0:0:0:10|h[Туз из колоды Разбойников]|h|r",
                 name = "Туз из колоды Разбойников",
-                count = 46,
+                count = 42,
             },
             {
                 link = "|cffffffff|Hitem:37143:0:0:0:0:0:0:0:10|h[Двойка из колоды Разбойников]|h|r",
                 name = "Двойка из колоды Разбойников",
-                count = 42,
+                count = 38,
             },
             {
                 link = "|cffffffff|Hitem:37156:0:0:0:0:0:0:0:10|h[Тройка из колоды Разбойников]|h|r",
                 name = "Тройка из колоды Разбойников",
-                count = 11,
+                count = 7,
             },
             {
                 link = "|cffffffff|Hitem:44143:0:0:0:0:0:0:0:10|h[Туз из колоды Демонов]|h|r",
@@ -7609,24 +7609,19 @@ ItemStorageDB = {
                 count = 26,
             },
             {
-                link = "|cffffffff|Hitem:44144:0:0:0:0:0:0:0:10|h[Двойка колоды Магов]|h|r",
-                name = "Двойка колоды Магов",
-                count = 2,
-            },
-            {
                 link = "|cffffffff|Hitem:44145:0:0:0:0:0:0:0:10|h[Тройка колоды Магов]|h|r",
                 name = "Тройка колоды Магов",
-                count = 12,
+                count = 10,
             },
             {
                 link = "|cffffffff|Hitem:44146:0:0:0:0:0:0:0:10|h[Четверка из колоды Магов]|h|r",
                 name = "Четверка из колоды Магов",
-                count = 12,
+                count = 10,
             },
             {
                 link = "|cffffffff|Hitem:44147:0:0:0:0:0:0:0:10|h[Пятерка из колоды Магов]|h|r",
                 name = "Пятерка из колоды Магов",
-                count = 12,
+                count = 10,
             },
             {
                 link = "|cffffffff|Hitem:44154:0:0:0:0:0:0:0:10|h[Двойка колоды Демонов]|h|r",
@@ -7646,7 +7641,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:44165:0:0:0:0:0:0:0:10|h[Туз из колоды Магов]|h|r",
                 name = "Туз из колоды Магов",
-                count = 9,
+                count = 7,
             },
             {
                 link = "|cffffffff|Hitem:6265:0:0:0:0:0:0:0:10|h[Осколок души]|h|r",
@@ -7655,7 +7650,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797302084,
+            last_update = 1797503099,
             items = {
                 {
                     link = "|cff0070dd|Hitem:19230:0:0:0:0:0:0:0:10|h[Двойка из колоды Зверей]|h|r",
@@ -7790,12 +7785,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797302104,
+            last_update = 1797503105,
             items = {
                 {
                     link = "|cff0070dd|Hitem:37164:0:0:0:0:0:0:0:10|h[Колода Мечей]|h|r",
                     name = "Колода Мечей",
-                    count = 4,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:44148:0:0:0:0:0:0:0:10|h[Колода Магов]|h|r",
@@ -7805,27 +7800,27 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:44158:0:0:0:0:0:0:0:10|h[Колода Демонов]|h|r",
                     name = "Колода Демонов",
-                    count = 4,
+                    count = 2,
                 },
                 {
                     link = "|cff1eff00|Hitem:37163:0:0:0:0:0:0:0:10|h[Колода Разбойников]|h|r",
                     name = "Колода Разбойников",
-                    count = 4,
+                    count = 5,
                 },
                 {
                     link = "|cffffffff|Hitem:37140:0:0:0:0:0:0:0:10|h[Туз из колоды Разбойников]|h|r",
                     name = "Туз из колоды Разбойников",
-                    count = 46,
+                    count = 42,
                 },
                 {
                     link = "|cffffffff|Hitem:37143:0:0:0:0:0:0:0:10|h[Двойка из колоды Разбойников]|h|r",
                     name = "Двойка из колоды Разбойников",
-                    count = 42,
+                    count = 38,
                 },
                 {
                     link = "|cffffffff|Hitem:37156:0:0:0:0:0:0:0:10|h[Тройка из колоды Разбойников]|h|r",
                     name = "Тройка из колоды Разбойников",
-                    count = 11,
+                    count = 7,
                 },
                 {
                     link = "|cffffffff|Hitem:44143:0:0:0:0:0:0:0:10|h[Туз из колоды Демонов]|h|r",
@@ -7833,24 +7828,19 @@ ItemStorageDB = {
                     count = 26,
                 },
                 {
-                    link = "|cffffffff|Hitem:44144:0:0:0:0:0:0:0:10|h[Двойка колоды Магов]|h|r",
-                    name = "Двойка колоды Магов",
-                    count = 2,
-                },
-                {
                     link = "|cffffffff|Hitem:44145:0:0:0:0:0:0:0:10|h[Тройка колоды Магов]|h|r",
                     name = "Тройка колоды Магов",
-                    count = 12,
+                    count = 10,
                 },
                 {
                     link = "|cffffffff|Hitem:44146:0:0:0:0:0:0:0:10|h[Четверка из колоды Магов]|h|r",
                     name = "Четверка из колоды Магов",
-                    count = 12,
+                    count = 10,
                 },
                 {
                     link = "|cffffffff|Hitem:44147:0:0:0:0:0:0:0:10|h[Пятерка из колоды Магов]|h|r",
                     name = "Пятерка из колоды Магов",
-                    count = 12,
+                    count = 10,
                 },
                 {
                     link = "|cffffffff|Hitem:44154:0:0:0:0:0:0:0:10|h[Двойка колоды Демонов]|h|r",
@@ -7870,7 +7860,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:44165:0:0:0:0:0:0:0:10|h[Туз из колоды Магов]|h|r",
                     name = "Туз из колоды Магов",
-                    count = 9,
+                    count = 7,
                 },
                 {
                     link = "|cffffffff|Hitem:6265:0:0:0:0:0:0:0:10|h[Осколок души]|h|r",
