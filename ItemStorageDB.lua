@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797505132
+ItemStorageDB_LastUpdate = 1797505191
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9723,9 +9723,9 @@ ItemStorageDB = {
     {
         name = "Мензурочка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-17 13:26:14",
+        updated_at = "2026-12-17 13:59:51",
         money = 168636,
-        empty = 57,
+        empty = 61,
         location = "Оргриммар",
         items = {
             {
@@ -9831,7 +9831,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2454:0:0:0:0:0:0:0:10|h[Эликсир львиной силы]|h|r",
                 name = "Эликсир львиной силы",
-                count = 100,
+                count = 50,
             },
             {
                 link = "|cffffffff|Hitem:2455:0:0:0:0:0:0:0:10|h[Крохотный флакон с зельем маны]|h|r",
@@ -10054,11 +10054,6 @@ ItemStorageDB = {
                 count = 82,
             },
             {
-                link = "|cffffffff|Hitem:5997:0:0:0:0:0:0:0:10|h[Слабый эликсир защиты]|h|r",
-                name = "Слабый эликсир защиты",
-                count = 47,
-            },
-            {
                 link = "|cffffffff|Hitem:6149:0:0:0:0:0:0:0:10|h[Средний флакон с зельем маны]|h|r",
                 name = "Средний флакон с зельем маны",
                 count = 304,
@@ -10074,19 +10069,9 @@ ItemStorageDB = {
                 count = 22,
             },
             {
-                link = "|cffffffff|Hitem:858:0:0:0:0:0:0:0:10|h[Маленький флакон с лечебным зельем]|h|r",
-                name = "Маленький флакон с лечебным зельем",
-                count = 48,
-            },
-            {
                 link = "|cffffffff|Hitem:8949:0:0:0:0:0:0:0:10|h[Эликсир ловкости]|h|r",
                 name = "Эликсир ловкости",
                 count = 8,
-            },
-            {
-                link = "|cffffffff|Hitem:8951:0:0:0:0:0:0:0:10|h[Сильный эликсир защиты]|h|r",
-                name = "Сильный эликсир защиты",
-                count = 40,
             },
             {
                 link = "|cffffffff|Hitem:9030:0:0:0:0:0:0:0:10|h[Приводящее в сознание зелье]|h|r",
@@ -10135,7 +10120,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797503129,
+            last_update = 1797505164,
             items = {
                 {
                     link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -10200,7 +10185,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2454:0:0:0:0:0:0:0:10|h[Эликсир львиной силы]|h|r",
                     name = "Эликсир львиной силы",
-                    count = 100,
+                    count = 50,
                 },
                 {
                     link = "|cffffffff|Hitem:2456:0:0:0:0:0:0:0:10|h[Слабое зелье омоложения]|h|r",
@@ -10368,11 +10353,6 @@ ItemStorageDB = {
                     count = 82,
                 },
                 {
-                    link = "|cffffffff|Hitem:5997:0:0:0:0:0:0:0:10|h[Слабый эликсир защиты]|h|r",
-                    name = "Слабый эликсир защиты",
-                    count = 47,
-                },
-                {
                     link = "|cffffffff|Hitem:6372:0:0:0:0:0:0:0:10|h[Зелье быстрого плавания]|h|r",
                     name = "Зелье быстрого плавания",
                     count = 70,
@@ -10386,11 +10366,6 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:8949:0:0:0:0:0:0:0:10|h[Эликсир ловкости]|h|r",
                     name = "Эликсир ловкости",
                     count = 8,
-                },
-                {
-                    link = "|cffffffff|Hitem:8951:0:0:0:0:0:0:0:10|h[Сильный эликсир защиты]|h|r",
-                    name = "Сильный эликсир защиты",
-                    count = 40,
                 },
                 {
                     link = "|cffffffff|Hitem:9030:0:0:0:0:0:0:0:10|h[Приводящее в сознание зелье]|h|r",
@@ -10435,7 +10410,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797503164,
+            last_update = 1797505183,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
@@ -10551,11 +10526,6 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:6149:0:0:0:0:0:0:0:10|h[Средний флакон с зельем маны]|h|r",
                     name = "Средний флакон с зельем маны",
                     count = 304,
-                },
-                {
-                    link = "|cffffffff|Hitem:858:0:0:0:0:0:0:0:10|h[Маленький флакон с лечебным зельем]|h|r",
-                    name = "Маленький флакон с лечебным зельем",
-                    count = 48,
                 },
                 {
                     link = "|cffffffff|Hitem:929:0:0:0:0:0:0:0:10|h[Лечебное зелье]|h|r",
