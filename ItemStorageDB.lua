@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797603010
+ItemStorageDB_LastUpdate = 1797603576
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -25327,10 +25327,10 @@ ItemStorageDB = {
     },
     {
         name = "Сокетная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-12 17:42:23",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-18 17:19:36",
         money = 13534,
-        empty = 203,
+        empty = 204,
         location = "Оргриммар",
         items = {
             {
@@ -25361,7 +25361,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:39974:0:0:0:0:0:0:0:10|h[Зазубренный темный нефрит]|h|r",
                 name = "Зазубренный темный нефрит",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cffa335ee|Hitem:45881:0:0:0:0:0:0:0:10|h[Искрящийся самоцвет бури]|h|r",
@@ -25370,7 +25370,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797089762,
+            last_update = 1797603159,
             items = {
                 {
                     link = "|cff0070dd|Hitem:40012:0:0:0:0:0:0:0:10|h[Сверкающее сияние осени]|h|r",
@@ -25410,13 +25410,8 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797089764,
+            last_update = 1797603271,
             items = {
-                {
-                    link = "|cff1eff00|Hitem:39974:0:0:0:0:0:0:0:10|h[Зазубренный темный нефрит]|h|r",
-                    name = "Зазубренный темный нефрит",
-                    count = 1,
-                },
             },
         },
     },
