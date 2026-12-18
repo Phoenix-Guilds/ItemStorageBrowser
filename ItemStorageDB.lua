@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797580287
+ItemStorageDB_LastUpdate = 1797581188
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -14648,9 +14648,9 @@ ItemStorageDB = {
     {
         name = "Пыляшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 10:50:42",
+        updated_at = "2026-12-18 11:06:28",
         money = 2157478,
-        empty = 113,
+        empty = 109,
         location = "Оргриммар",
         items = {
             {
@@ -14709,9 +14709,14 @@ ItemStorageDB = {
                 count = 101,
             },
             {
+                link = "|cff1eff00|Hitem:10938:0:0:0:0:0:0:0:10|h[Малая магическая субстанция]|h|r",
+                name = "Малая магическая субстанция",
+                count = 53,
+            },
+            {
                 link = "|cff1eff00|Hitem:10998:0:0:0:0:0:0:0:10|h[Простая Астральная субстанция]|h|r",
                 name = "Простая Астральная субстанция",
-                count = 7,
+                count = 18,
             },
             {
                 link = "|cff1eff00|Hitem:11082:0:0:0:0:0:0:0:10|h[Великая астральная субстанция]|h|r",
@@ -14761,7 +14766,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:10940:0:0:0:0:0:0:0:10|h[Странная пыль]|h|r",
                 name = "Странная пыль",
-                count = 188,
+                count = 205,
             },
             {
                 link = "|cffffffff|Hitem:11083:0:0:0:0:0:0:0:10|h[Пыль духа]|h|r",
@@ -15040,8 +15045,23 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797579934,
+            last_update = 1797581182,
             items = {
+                {
+                    link = "|cff1eff00|Hitem:10938:0:0:0:0:0:0:0:10|h[Малая магическая субстанция]|h|r",
+                    name = "Малая магическая субстанция",
+                    count = 53,
+                },
+                {
+                    link = "|cff1eff00|Hitem:10998:0:0:0:0:0:0:0:10|h[Простая Астральная субстанция]|h|r",
+                    name = "Простая Астральная субстанция",
+                    count = 11,
+                },
+                {
+                    link = "|cffffffff|Hitem:10940:0:0:0:0:0:0:0:10|h[Странная пыль]|h|r",
+                    name = "Странная пыль",
+                    count = 17,
+                },
                 {
                     link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
                     name = "Золотой жезл",
