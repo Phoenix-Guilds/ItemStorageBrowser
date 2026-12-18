@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797594436
+ItemStorageDB_LastUpdate = 1797594674
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 14:33:47",
+        updated_at = "2026-12-18 14:51:14",
         money = 72710,
-        empty = 67,
+        empty = 63,
         location = "Оргриммар",
         items = {
             {
@@ -2646,7 +2646,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13015:0:0:0:0:0:0:0:10|h[Сератил]|h|r",
                 name = "Сератил",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13016:0:0:0:0:0:0:0:10|h[Убойная алебарда]|h|r",
@@ -2681,7 +2681,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13027:0:0:0:0:0:0:0:10|h[Костегрыз]|h|r",
                 name = "Костегрыз",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13028:0:0:0:0:0:0:0:10|h[Ляпис-лазурный молот]|h|r",
@@ -2806,6 +2806,11 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13060:0:0:0:0:0:0:0:10|h[Игольщик]|h|r",
                 name = "Игольщик",
+                count = 1,
+            },
+            {
+                link = "|cff0070dd|Hitem:13079:0:0:0:0:0:0:0:10|h[Щит Торсена]|h|r",
+                name = "Щит Торсена",
                 count = 1,
             },
             {
@@ -3106,7 +3111,7 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:810:0:0:0:0:0:0:0:10|h[Молот Северного ветра]|h|r",
                 name = "Молот Северного ветра",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cffa335ee|Hitem:811:0:0:0:0:0:0:0:10|h[Топор Лесных чащоб]|h|r",
@@ -3150,7 +3155,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797593617,
+            last_update = 1797594653,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3205,7 +3210,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13015:0:0:0:0:0:0:0:10|h[Сератил]|h|r",
                     name = "Сератил",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:13017:0:0:0:0:0:0:0:10|h[Боевой топор Рубаки]|h|r",
@@ -3230,6 +3235,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13026:0:0:0:0:0:0:0:10|h[Небесный свет]|h|r",
                     name = "Небесный свет",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13027:0:0:0:0:0:0:0:10|h[Костегрыз]|h|r",
+                    name = "Костегрыз",
                     count = 1,
                 },
                 {
@@ -3345,6 +3355,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13060:0:0:0:0:0:0:0:10|h[Игольщик]|h|r",
                     name = "Игольщик",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13079:0:0:0:0:0:0:0:10|h[Щит Торсена]|h|r",
+                    name = "Щит Торсена",
                     count = 1,
                 },
                 {
@@ -3585,7 +3600,7 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:810:0:0:0:0:0:0:0:10|h[Молот Северного ветра]|h|r",
                     name = "Молот Северного ветра",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cffa335ee|Hitem:812:0:0:0:0:0:0:0:10|h[Светящийся посох Светлой рощи]|h|r",
@@ -3625,7 +3640,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797593622,
+            last_update = 1797594655,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
