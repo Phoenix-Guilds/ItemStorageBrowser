@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797594108
+ItemStorageDB_LastUpdate = 1797594135
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -5608,7 +5608,7 @@ ItemStorageDB = {
     {
         name = "Извечка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 14:35:18",
+        updated_at = "2026-12-18 14:42:15",
         money = 899680,
         empty = 72,
         location = "Оргриммар",
@@ -5856,7 +5856,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:7069:0:0:0:0:0:0:0:10|h[Первородный воздух]|h|r",
                 name = "Первородный воздух",
-                count = 182,
+                count = 183,
             },
             {
                 link = "|cffffffff|Hitem:7070:0:0:0:0:0:0:0:10|h[Первородная вода]|h|r",
@@ -5901,11 +5901,11 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:9262:0:0:0:0:0:0:0:10|h[Черный купорос]|h|r",
                 name = "Черный купорос",
-                count = 112,
+                count = 114,
             },
         },
         bank = {
-            last_update = 1797593712,
+            last_update = 1797594129,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31079:0:0:0:0:0:0:0:10|h[Переменчивый адамантит]|h|r",
@@ -6110,7 +6110,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:7069:0:0:0:0:0:0:0:10|h[Первородный воздух]|h|r",
                     name = "Первородный воздух",
-                    count = 182,
+                    count = 183,
                 },
                 {
                     link = "|cffffffff|Hitem:7070:0:0:0:0:0:0:0:10|h[Первородная вода]|h|r",
@@ -6155,7 +6155,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797593713,
+            last_update = 1797594129,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
@@ -6200,7 +6200,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:9262:0:0:0:0:0:0:0:10|h[Черный купорос]|h|r",
                     name = "Черный купорос",
-                    count = 112,
+                    count = 114,
                 },
             },
         },
