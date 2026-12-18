@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797594355
+ItemStorageDB_LastUpdate = 1797594436
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23078,9 +23078,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 14:19:26",
+        updated_at = "2026-12-18 14:47:16",
         money = 173936,
-        empty = 54,
+        empty = 52,
         location = "Оргриммар",
         items = {
             {
@@ -23151,7 +23151,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13012:0:0:0:0:0:0:0:10|h[Наручи Йоргена]|h|r",
                 name = "Наручи Йоргена",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13013:0:0:0:0:0:0:0:10|h[Оплечье старшего волшебника]|h|r",
@@ -23536,7 +23536,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:2278:0:0:0:0:0:0:0:10|h[Эполеты лесного следопыта]|h|r",
                 name = "Эполеты лесного следопыта",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:2564:0:0:0:0:0:0:0:10|h[Когти эльфийского духа]|h|r",
@@ -23720,7 +23720,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797592757,
+            last_update = 1797594428,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -24255,7 +24255,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797592760,
+            last_update = 1797594430,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
@@ -24265,6 +24265,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:12982:0:0:0:0:0:0:0:10|h[Окованные серебром прочные ботинки]|h|r",
                     name = "Окованные серебром прочные ботинки",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13012:0:0:0:0:0:0:0:10|h[Наручи Йоргена]|h|r",
+                    name = "Наручи Йоргена",
                     count = 1,
                 },
                 {
@@ -24375,7 +24380,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:2278:0:0:0:0:0:0:0:10|h[Эполеты лесного следопыта]|h|r",
                     name = "Эполеты лесного следопыта",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:2721:0:0:0:0:0:0:0:10|h[Святой капюшон]|h|r",
