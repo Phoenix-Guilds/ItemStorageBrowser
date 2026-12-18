@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797594917
+ItemStorageDB_LastUpdate = 1797595061
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -18333,9 +18333,9 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 14:10:14",
+        updated_at = "2026-12-18 14:57:41",
         money = 28852,
-        empty = 100,
+        empty = 102,
         location = "Оргриммар",
         items = {
             {
@@ -18394,14 +18394,9 @@ ItemStorageDB = {
                 count = 1,
             },
             {
-                link = "|cff1eff00|Hitem:14371:1892:0:0:0:0:0:0:10|h[Одеяние мистика]|h|r",
-                name = "Одеяние мистика",
-                count = 1,
-            },
-            {
                 link = "|cff1eff00|Hitem:14373:0:0:0:0:0:0:0:10|h[Пояс цвета крови]|h|r",
                 name = "Пояс цвета крови",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:14376:884:0:0:0:0:0:0:10|h[Накидка цвета крови]|h|r",
@@ -19050,7 +19045,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797592205,
+            last_update = 1797595027,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10401:927:0:0:0:0:0:0:10|h[Черненые перчатки Братства Справедливости]|h|r",
@@ -19098,14 +19093,9 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cff1eff00|Hitem:14371:1892:0:0:0:0:0:0:10|h[Одеяние мистика]|h|r",
-                    name = "Одеяние мистика",
-                    count = 1,
-                },
-                {
                     link = "|cff1eff00|Hitem:14373:0:0:0:0:0:0:0:10|h[Пояс цвета крови]|h|r",
                     name = "Пояс цвета крови",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:14376:884:0:0:0:0:0:0:10|h[Накидка цвета крови]|h|r",
@@ -19500,7 +19490,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797592209,
+            last_update = 1797595034,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
