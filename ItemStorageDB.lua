@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797593417
+ItemStorageDB_LastUpdate = 1797593477
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6613,9 +6613,9 @@ ItemStorageDB = {
     {
         name = "Каменюшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 14:26:48",
+        updated_at = "2026-12-18 14:31:17",
         money = 761001,
-        empty = 15,
+        empty = 4,
         location = "Оргриммар",
         items = {
             {
@@ -6836,7 +6836,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:12365:0:0:0:0:0:0:0:10|h[Массивный камень]|h|r",
                 name = "Массивный камень",
-                count = 644,
+                count = 887,
             },
             {
                 link = "|cffffffff|Hitem:12404:0:0:0:0:0:0:0:10|h[Массивное точило]|h|r",
@@ -6856,17 +6856,17 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2835:0:0:0:0:0:0:0:10|h[Грубый камень]|h|r",
                 name = "Грубый камень",
-                count = 535,
+                count = 635,
             },
             {
                 link = "|cffffffff|Hitem:2836:0:0:0:0:0:0:0:10|h[Необработанный камень]|h|r",
                 name = "Необработанный камень",
-                count = 150,
+                count = 194,
             },
             {
                 link = "|cffffffff|Hitem:2838:0:0:0:0:0:0:0:10|h[Тяжелый камень]|h|r",
                 name = "Тяжелый камень",
-                count = 400,
+                count = 408,
             },
             {
                 link = "|cffffffff|Hitem:2862:0:0:0:0:0:0:0:10|h[Грубое точило]|h|r",
@@ -6901,7 +6901,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3470:0:0:0:0:0:0:0:10|h[Грубый шлифовальный камень]|h|r",
                 name = "Грубый шлифовальный камень",
-                count = 112,
+                count = 129,
             },
             {
                 link = "|cffffffff|Hitem:3478:0:0:0:0:0:0:0:10|h[Зернистый шлифовальный камень]|h|r",
@@ -6911,7 +6911,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3486:0:0:0:0:0:0:0:10|h[Тяжелый шлифовальный камень]|h|r",
                 name = "Тяжелый шлифовальный камень",
-                count = 301,
+                count = 317,
             },
             {
                 link = "|cffffffff|Hitem:6041:0:0:0:0:0:0:0:10|h[Стальная цепь для оружия]|h|r",
@@ -6931,7 +6931,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:7912:0:0:0:0:0:0:0:10|h[Твердый камень]|h|r",
                 name = "Твердый камень",
-                count = 610,
+                count = 726,
             },
             {
                 link = "|cffffffff|Hitem:7964:0:0:0:0:0:0:0:10|h[Твердое точило]|h|r",
@@ -6950,7 +6950,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797593202,
+            last_update = 1797593470,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23436:0:0:0:0:0:0:0:10|h[Животворный рубин]|h|r",
@@ -7175,7 +7175,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3486:0:0:0:0:0:0:0:10|h[Тяжелый шлифовальный камень]|h|r",
                     name = "Тяжелый шлифовальный камень",
-                    count = 301,
+                    count = 317,
                 },
                 {
                     link = "|cffffffff|Hitem:7912:0:0:0:0:0:0:0:10|h[Твердый камень]|h|r",
@@ -7190,7 +7190,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797593203,
+            last_update = 1797593471,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18335:0:0:0:0:0:0:0:10|h[Нетронутый черный алмаз]|h|r",
@@ -7285,7 +7285,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:12365:0:0:0:0:0:0:0:10|h[Массивный камень]|h|r",
                     name = "Массивный камень",
-                    count = 94,
+                    count = 337,
                 },
                 {
                     link = "|cffffffff|Hitem:12404:0:0:0:0:0:0:0:10|h[Массивное точило]|h|r",
@@ -7300,17 +7300,17 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2835:0:0:0:0:0:0:0:10|h[Грубый камень]|h|r",
                     name = "Грубый камень",
-                    count = 285,
+                    count = 385,
                 },
                 {
                     link = "|cffffffff|Hitem:2836:0:0:0:0:0:0:0:10|h[Необработанный камень]|h|r",
                     name = "Необработанный камень",
-                    count = 100,
+                    count = 144,
                 },
                 {
                     link = "|cffffffff|Hitem:2838:0:0:0:0:0:0:0:10|h[Тяжелый камень]|h|r",
                     name = "Тяжелый камень",
-                    count = 50,
+                    count = 58,
                 },
                 {
                     link = "|cffffffff|Hitem:2862:0:0:0:0:0:0:0:10|h[Грубое точило]|h|r",
@@ -7345,7 +7345,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3470:0:0:0:0:0:0:0:10|h[Грубый шлифовальный камень]|h|r",
                     name = "Грубый шлифовальный камень",
-                    count = 12,
+                    count = 29,
                 },
                 {
                     link = "|cffffffff|Hitem:6041:0:0:0:0:0:0:0:10|h[Стальная цепь для оружия]|h|r",
@@ -7365,7 +7365,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:7912:0:0:0:0:0:0:0:10|h[Твердый камень]|h|r",
                     name = "Твердый камень",
-                    count = 160,
+                    count = 276,
                 },
                 {
                     link = "|cffffffff|Hitem:7964:0:0:0:0:0:0:0:10|h[Твердое точило]|h|r",
