@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797594326
+ItemStorageDB_LastUpdate = 1797594355
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6208,7 +6208,7 @@ ItemStorageDB = {
     {
         name = "Инженерная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 14:34:43",
+        updated_at = "2026-12-18 14:45:55",
         money = 16160,
         empty = 136,
         location = "Оргриммар",
@@ -6301,7 +6301,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2880:0:0:0:0:0:0:0:10|h[Слабый плавень]|h|r",
                 name = "Слабый плавень",
-                count = 56,
+                count = 74,
             },
             {
                 link = "|cffffffff|Hitem:39681:0:0:0:0:0:0:0:10|h[Пригоршня кобальтовых болтов]|h|r",
@@ -6410,7 +6410,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797593667,
+            last_update = 1797594350,
             items = {
                 {
                     link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
@@ -6500,7 +6500,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2880:0:0:0:0:0:0:0:10|h[Слабый плавень]|h|r",
                     name = "Слабый плавень",
-                    count = 56,
+                    count = 74,
                 },
                 {
                     link = "|cffffffff|Hitem:39681:0:0:0:0:0:0:0:10|h[Пригоршня кобальтовых болтов]|h|r",
@@ -6610,7 +6610,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797593667,
+            last_update = 1797594350,
             items = {
             },
         },
