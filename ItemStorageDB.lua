@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797593627
+ItemStorageDB_LastUpdate = 1797593683
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6207,17 +6207,12 @@ ItemStorageDB = {
     },
     {
         name = "Инженерная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-15 23:43:47",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-18 14:34:43",
         money = 16160,
         empty = 136,
         location = "Оргриммар",
         items = {
-            {
-                link = "|cff0070dd|Hitem:41146:0:0:0:0:0:0:0:10|h[Солнечный прицел]|h|r",
-                name = "Солнечный прицел",
-                count = 2,
-            },
             {
                 link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
                 name = "Шлицевой гироинструмент",
@@ -6269,6 +6264,11 @@ ItemStorageDB = {
                 count = 28,
             },
             {
+                link = "|cffffffff|Hitem:20817:0:0:0:0:0:0:0:10|h[Бронзовая оправа]|h|r",
+                name = "Бронзовая оправа",
+                count = 9,
+            },
+            {
                 link = "|cffffffff|Hitem:21752:0:0:0:0:0:0:0:10|h[Ториевая оправа]|h|r",
                 name = "Ториевая оправа",
                 count = 15,
@@ -6296,7 +6296,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:23785:0:0:0:0:0:0:0:10|h[Труба из закаленного адамантита]|h|r",
                 name = "Труба из закаленного адамантита",
-                count = 8,
+                count = 11,
             },
             {
                 link = "|cffffffff|Hitem:2880:0:0:0:0:0:0:0:10|h[Слабый плавень]|h|r",
@@ -6306,7 +6306,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:39681:0:0:0:0:0:0:0:10|h[Пригоршня кобальтовых болтов]|h|r",
                 name = "Пригоршня кобальтовых болтов",
-                count = 26,
+                count = 27,
             },
             {
                 link = "|cffffffff|Hitem:39683:0:0:0:0:0:0:0:10|h[Труба из ледяной стали]|h|r",
@@ -6410,7 +6410,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797371007,
+            last_update = 1797593667,
             items = {
                 {
                     link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
@@ -6463,6 +6463,11 @@ ItemStorageDB = {
                     count = 28,
                 },
                 {
+                    link = "|cffffffff|Hitem:20817:0:0:0:0:0:0:0:10|h[Бронзовая оправа]|h|r",
+                    name = "Бронзовая оправа",
+                    count = 9,
+                },
+                {
                     link = "|cffffffff|Hitem:21752:0:0:0:0:0:0:0:10|h[Ториевая оправа]|h|r",
                     name = "Ториевая оправа",
                     count = 15,
@@ -6490,7 +6495,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:23785:0:0:0:0:0:0:0:10|h[Труба из закаленного адамантита]|h|r",
                     name = "Труба из закаленного адамантита",
-                    count = 8,
+                    count = 11,
                 },
                 {
                     link = "|cffffffff|Hitem:2880:0:0:0:0:0:0:0:10|h[Слабый плавень]|h|r",
@@ -6500,7 +6505,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:39681:0:0:0:0:0:0:0:10|h[Пригоршня кобальтовых болтов]|h|r",
                     name = "Пригоршня кобальтовых болтов",
-                    count = 26,
+                    count = 27,
                 },
                 {
                     link = "|cffffffff|Hitem:39683:0:0:0:0:0:0:0:10|h[Труба из ледяной стали]|h|r",
@@ -6605,13 +6610,8 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797371011,
+            last_update = 1797593667,
             items = {
-                {
-                    link = "|cff0070dd|Hitem:41146:0:0:0:0:0:0:0:10|h[Солнечный прицел]|h|r",
-                    name = "Солнечный прицел",
-                    count = 2,
-                },
             },
         },
     },
