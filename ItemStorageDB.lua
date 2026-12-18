@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797591602
+ItemStorageDB_LastUpdate = 1797591643
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -7798,7 +7798,7 @@ ItemStorageDB = {
     {
         name = "Кожистая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 13:57:33",
+        updated_at = "2026-12-18 14:00:43",
         money = 324084,
         empty = 122,
         location = "Оргриммар",
@@ -8126,11 +8126,11 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:8173:0:0:0:0:0:0:0:10|h[Накладки из плотной кожи]|h|r",
                 name = "Накладки из плотной кожи",
-                count = 12,
+                count = 16,
             },
         },
         bank = {
-            last_update = 1797591447,
+            last_update = 1797591627,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12607:0:0:0:0:0:0:0:10|h[Сверкающая многоцветная чешуя]|h|r",
@@ -8380,7 +8380,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797591448,
+            last_update = 1797591628,
             items = {
                 {
                     link = "|cff0070dd|Hitem:29534:0:0:0:0:0:0:0:10|h[Накладки для поножей из шкуры копытня]|h|r",
@@ -8460,7 +8460,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:8173:0:0:0:0:0:0:0:10|h[Накладки из плотной кожи]|h|r",
                     name = "Накладки из плотной кожи",
-                    count = 12,
+                    count = 16,
                 },
             },
         },
