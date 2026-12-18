@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797593868
+ItemStorageDB_LastUpdate = 1797593952
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10493,9 +10493,9 @@ ItemStorageDB = {
     {
         name = "Мушкетон",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 14:37:48",
+        updated_at = "2026-12-18 14:39:12",
         money = 14062,
-        empty = 102,
+        empty = 100,
         location = "Оргриммар",
         items = {
             {
@@ -10534,6 +10534,11 @@ ItemStorageDB = {
                 count = 3,
             },
             {
+                link = "|cff1eff00|Hitem:9327:0:0:0:0:0:0:0:10|h[Карта безопасного доступа ДЕЛЬТА]|h|r",
+                name = "Карта безопасного доступа ДЕЛЬТА",
+                count = 1,
+            },
+            {
                 link = "|cffffffff|Hitem:10561:0:0:0:0:0:0:0:10|h[Мифриловая обшивка]|h|r",
                 name = "Мифриловая обшивка",
                 count = 15,
@@ -10566,7 +10571,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:17057:0:0:0:0:0:0:0:10|h[Блестящая рыбья чешуя]|h|r",
                 name = "Блестящая рыбья чешуя",
-                count = 108,
+                count = 123,
             },
             {
                 link = "|cffffffff|Hitem:17058:0:0:0:0:0:0:0:10|h[Рыбий жир]|h|r",
@@ -10576,7 +10581,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:18944:0:0:0:0:0:0:0:10|h[Чешуя пламезавра]|h|r",
                 name = "Чешуя пламезавра",
-                count = 58,
+                count = 116,
             },
             {
                 link = "|cffffffff|Hitem:18945:0:0:0:0:0:0:0:10|h[Окалина черного железа]|h|r",
@@ -10705,7 +10710,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797593863,
+            last_update = 1797593946,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -10738,6 +10743,11 @@ ItemStorageDB = {
                     count = 3,
                 },
                 {
+                    link = "|cff1eff00|Hitem:9327:0:0:0:0:0:0:0:10|h[Карта безопасного доступа ДЕЛЬТА]|h|r",
+                    name = "Карта безопасного доступа ДЕЛЬТА",
+                    count = 1,
+                },
+                {
                     link = "|cffffffff|Hitem:10562:0:0:0:0:0:0:0:10|h[Фугасная бомба]|h|r",
                     name = "Фугасная бомба",
                     count = 20,
@@ -10765,7 +10775,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:17057:0:0:0:0:0:0:0:10|h[Блестящая рыбья чешуя]|h|r",
                     name = "Блестящая рыбья чешуя",
-                    count = 108,
+                    count = 123,
                 },
                 {
                     link = "|cffffffff|Hitem:17058:0:0:0:0:0:0:0:10|h[Рыбий жир]|h|r",
@@ -10775,7 +10785,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:18944:0:0:0:0:0:0:0:10|h[Чешуя пламезавра]|h|r",
                     name = "Чешуя пламезавра",
-                    count = 58,
+                    count = 116,
                 },
                 {
                     link = "|cffffffff|Hitem:18945:0:0:0:0:0:0:0:10|h[Окалина черного железа]|h|r",
@@ -10905,7 +10915,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797593863,
+            last_update = 1797593947,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
