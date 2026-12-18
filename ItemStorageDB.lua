@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797627044
+ItemStorageDB_LastUpdate = 1797627151
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23152,10 +23152,10 @@ ItemStorageDB = {
     },
     {
         name = "Шмоточка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 14:55:17",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-18 22:52:30",
         money = 173936,
-        empty = 50,
+        empty = 49,
         location = "Оргриммар",
         items = {
             {
@@ -23411,7 +23411,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13124:0:0:0:0:0:0:0:10|h[Сапоги из чешуи равазавра]|h|r",
                 name = "Сапоги из чешуи равазавра",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13125:0:0:0:0:0:0:0:10|h[Эльфийские плетеные сапоги]|h|r",
@@ -23795,7 +23795,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797594883,
+            last_update = 1797627136,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -24030,6 +24030,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13122:0:0:0:0:0:0:0:10|h[Накидка черного призрака]|h|r",
                     name = "Накидка черного призрака",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13124:0:0:0:0:0:0:0:10|h[Сапоги из чешуи равазавра]|h|r",
+                    name = "Сапоги из чешуи равазавра",
                     count = 1,
                 },
                 {
@@ -24283,6 +24288,11 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
+                    link = "|cff0070dd|Hitem:9405:0:0:0:0:0:0:0:10|h[Ремень силы голема]|h|r",
+                    name = "Ремень силы голема",
+                    count = 1,
+                },
+                {
                     link = "|cff0070dd|Hitem:9433:0:0:0:0:0:0:0:10|h[Забытые напульсники]|h|r",
                     name = "Забытые напульсники",
                     count = 2,
@@ -24325,7 +24335,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797594893,
+            last_update = 1797627143,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
@@ -24485,11 +24495,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:43655:0:0:0:0:0:0:0:10|h[Фолиант выживания]|h|r",
                     name = "Фолиант выживания",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:9405:0:0:0:0:0:0:0:10|h[Ремень силы голема]|h|r",
-                    name = "Ремень силы голема",
                     count = 1,
                 },
                 {
