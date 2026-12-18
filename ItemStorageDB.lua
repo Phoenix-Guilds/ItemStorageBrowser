@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797581662
+ItemStorageDB_LastUpdate = 1797582228
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -18162,10 +18162,10 @@ ItemStorageDB = {
     },
     {
         name = "Стартовая",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-17 21:41:04",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-18 11:23:48",
         money = 28852,
-        empty = 103,
+        empty = 104,
         location = "Оргриммар",
         items = {
             {
@@ -18699,11 +18699,6 @@ ItemStorageDB = {
                 count = 1,
             },
             {
-                link = "|cff1eff00|Hitem:6541:931:0:0:0:0:2030:0:10|h[Ивовые перчатки с печатью исцеления]|h|r",
-                name = "Ивовые перчатки с печатью исцеления",
-                count = 1,
-            },
-            {
                 link = "|cff1eff00|Hitem:6553:0:0:0:0:0:758:0:10|h[Брюки барда со знаком совы]|h|r",
                 name = "Брюки барда со знаком совы",
                 count = 1,
@@ -18865,7 +18860,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797536455,
+            last_update = 1797582174,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10401:927:0:0:0:0:0:0:10|h[Черненые перчатки Братства Справедливости]|h|r",
@@ -19198,11 +19193,6 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cff1eff00|Hitem:6541:931:0:0:0:0:2030:0:10|h[Ивовые перчатки с печатью исцеления]|h|r",
-                    name = "Ивовые перчатки с печатью исцеления",
-                    count = 1,
-                },
-                {
                     link = "|cff1eff00|Hitem:6553:0:0:0:0:0:758:0:10|h[Брюки барда со знаком совы]|h|r",
                     name = "Брюки барда со знаком совы",
                     count = 1,
@@ -19315,7 +19305,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797536457,
+            last_update = 1797582208,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
