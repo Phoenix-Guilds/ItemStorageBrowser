@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797624750
+ItemStorageDB_LastUpdate = 1797624800
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10937,10 +10937,10 @@ ItemStorageDB = {
     },
     {
         name = "Мясушко",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 14:14:04",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-18 22:13:20",
         money = 193874,
-        empty = 30,
+        empty = 28,
         location = "Оргриммар",
         items = {
             {
@@ -11022,6 +11022,16 @@ ItemStorageDB = {
                 link = "|cffffffff|Hitem:22644:0:0:0:0:0:0:0:10|h[Хрустящая паучья лапка]|h|r",
                 name = "Хрустящая паучья лапка",
                 count = 175,
+            },
+            {
+                link = "|cffffffff|Hitem:22788:0:0:0:0:0:0:0:10|h[Огненный зев]|h|r",
+                name = "Огненный зев",
+                count = 3,
+            },
+            {
+                link = "|cffffffff|Hitem:22795:0:0:0:0:0:0:0:10|h[Скверноцвет]|h|r",
+                name = "Скверноцвет",
+                count = 5,
             },
             {
                 link = "|cffffffff|Hitem:24477:0:0:0:0:0:0:0:10|h[Мясо джаггала]|h|r",
@@ -11245,7 +11255,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797592438,
+            last_update = 1797624787,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11510,7 +11520,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:6889:0:0:0:0:0:0:0:10|h[Небольшое яйцо]|h|r",
                     name = "Небольшое яйцо",
-                    count = 40,
+                    count = 50,
                 },
                 {
                     link = "|cffffffff|Hitem:729:0:0:0:0:0:0:0:10|h[Жилистое мясо стервятника]|h|r",
@@ -11530,7 +11540,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797592439,
+            last_update = 1797624790,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
@@ -11571,6 +11581,16 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:1468:0:0:0:0:0:0:0:10|h[Плавник мурлока]|h|r",
                     name = "Плавник мурлока",
                     count = 1,
+                },
+                {
+                    link = "|cffffffff|Hitem:22788:0:0:0:0:0:0:0:10|h[Огненный зев]|h|r",
+                    name = "Огненный зев",
+                    count = 3,
+                },
+                {
+                    link = "|cffffffff|Hitem:22795:0:0:0:0:0:0:0:10|h[Скверноцвет]|h|r",
+                    name = "Скверноцвет",
+                    count = 5,
                 },
                 {
                     link = "|cffffffff|Hitem:24477:0:0:0:0:0:0:0:10|h[Мясо джаггала]|h|r",
@@ -11645,7 +11665,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:6889:0:0:0:0:0:0:0:10|h[Небольшое яйцо]|h|r",
                     name = "Небольшое яйцо",
-                    count = 25,
+                    count = 15,
                 },
                 {
                     link = "|cffffffff|Hitem:7974:0:0:0:0:0:0:0:10|h[Острое мясо моллюска]|h|r",
