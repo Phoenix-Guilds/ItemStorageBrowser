@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797592214
+ItemStorageDB_LastUpdate = 1797592246
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10462,8 +10462,8 @@ ItemStorageDB = {
     },
     {
         name = "Мушкетон",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-17 20:16:37",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-18 14:10:46",
         money = 14062,
         empty = 105,
         location = "Оргриммар",
@@ -10621,7 +10621,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:42780:0:0:0:0:0:0:0:10|h[Реликвия Ульдуара]|h|r",
                 name = "Реликвия Ульдуара",
-                count = 114,
+                count = 139,
             },
             {
                 link = "|cffffffff|Hitem:4389:0:0:0:0:0:0:0:10|h[Гирохронатом]|h|r",
@@ -10670,7 +10670,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797445947,
+            last_update = 1797592241,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -10815,7 +10815,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:42780:0:0:0:0:0:0:0:10|h[Реликвия Ульдуара]|h|r",
                     name = "Реликвия Ульдуара",
-                    count = 114,
+                    count = 139,
                 },
                 {
                     link = "|cffffffff|Hitem:4389:0:0:0:0:0:0:0:10|h[Гирохронатом]|h|r",
@@ -10865,7 +10865,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797531212,
+            last_update = 1797592241,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
