@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797577298
+ItemStorageDB_LastUpdate = 1797577621
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20208,9 +20208,9 @@ ItemStorageDB = {
     {
         name = "Травяная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 10:01:38",
+        updated_at = "2026-12-18 10:07:01",
         money = 475064,
-        empty = 135,
+        empty = 136,
         location = "Оргриммар",
         items = {
             {
@@ -20401,7 +20401,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:785:0:0:0:0:0:0:0:10|h[Магороза]|h|r",
                 name = "Магороза",
-                count = 336,
+                count = 286,
             },
             {
                 link = "|cffffffff|Hitem:8831:0:0:0:0:0:0:0:10|h[Лиловый лотос]|h|r",
@@ -20430,7 +20430,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797577162,
+            last_update = 1797577600,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -20580,7 +20580,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:785:0:0:0:0:0:0:0:10|h[Магороза]|h|r",
                     name = "Магороза",
-                    count = 336,
+                    count = 286,
                 },
                 {
                     link = "|cffffffff|Hitem:8831:0:0:0:0:0:0:0:10|h[Лиловый лотос]|h|r",
@@ -20610,7 +20610,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797577238,
+            last_update = 1797577617,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
