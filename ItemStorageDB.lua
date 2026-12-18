@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797593835
+ItemStorageDB_LastUpdate = 1797593868
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10493,9 +10493,9 @@ ItemStorageDB = {
     {
         name = "Мушкетон",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 14:10:46",
+        updated_at = "2026-12-18 14:37:48",
         money = 14062,
-        empty = 105,
+        empty = 102,
         location = "Оргриммар",
         items = {
             {
@@ -10649,6 +10649,11 @@ ItemStorageDB = {
                 count = 13,
             },
             {
+                link = "|cffffffff|Hitem:32464:0:0:0:0:0:0:0:10|h[Хаотитовая руда]|h|r",
+                name = "Хаотитовая руда",
+                count = 9,
+            },
+            {
                 link = "|cffffffff|Hitem:42780:0:0:0:0:0:0:0:10|h[Реликвия Ульдуара]|h|r",
                 name = "Реликвия Ульдуара",
                 count = 139,
@@ -10681,7 +10686,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:5075:0:0:0:0:0:0:0:10|h[Кровавые осколки]|h|r",
                 name = "Кровавые осколки",
-                count = 2,
+                count = 22,
             },
             {
                 link = "|cffffffff|Hitem:5117:0:0:0:0:0:0:0:10|h[Радужное перо]|h|r",
@@ -10700,7 +10705,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797592241,
+            last_update = 1797593863,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -10843,6 +10848,11 @@ ItemStorageDB = {
                     count = 13,
                 },
                 {
+                    link = "|cffffffff|Hitem:32464:0:0:0:0:0:0:0:10|h[Хаотитовая руда]|h|r",
+                    name = "Хаотитовая руда",
+                    count = 9,
+                },
+                {
                     link = "|cffffffff|Hitem:42780:0:0:0:0:0:0:0:10|h[Реликвия Ульдуара]|h|r",
                     name = "Реликвия Ульдуара",
                     count = 139,
@@ -10875,7 +10885,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:5075:0:0:0:0:0:0:0:10|h[Кровавые осколки]|h|r",
                     name = "Кровавые осколки",
-                    count = 2,
+                    count = 22,
                 },
                 {
                     link = "|cffffffff|Hitem:5117:0:0:0:0:0:0:0:10|h[Радужное перо]|h|r",
@@ -10895,7 +10905,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797592241,
+            last_update = 1797593863,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
