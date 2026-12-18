@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797591643
+ItemStorageDB_LastUpdate = 1797591660
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -8467,10 +8467,10 @@ ItemStorageDB = {
     },
     {
         name = "Колбасная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-13 07:59:59",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-18 14:01:00",
         money = 0,
-        empty = 177,
+        empty = 178,
         location = "Оргриммар",
         items = {
             {
@@ -8532,11 +8532,6 @@ ItemStorageDB = {
                 link = "|cffffffff|Hitem:27659:0:0:0:0:0:0:0:10|h[Котлета из прыгуаны]|h|r",
                 name = "Котлета из прыгуаны",
                 count = 7,
-            },
-            {
-                link = "|cffffffff|Hitem:27660:0:0:0:0:0:0:0:10|h[Стейк из талбука]|h|r",
-                name = "Стейк из талбука",
-                count = 12,
             },
             {
                 link = "|cffffffff|Hitem:27666:0:0:0:0:0:0:0:10|h[Палочки из золотой рыбки]|h|r",
@@ -8630,7 +8625,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797141528,
+            last_update = 1797591655,
             items = {
                 {
                     link = "|cffffffff|Hitem:12210:0:0:0:0:0:0:0:10|h[Жареный ящер]|h|r",
@@ -8651,6 +8646,11 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:13927:0:0:0:0:0:0:0:10|h[Мощь-рыба в кляре]|h|r",
                     name = "Мощь-рыба в кляре",
                     count = 65,
+                },
+                {
+                    link = "|cffffffff|Hitem:17222:0:0:0:0:0:0:0:10|h[Паучья колбаска]|h|r",
+                    name = "Паучья колбаска",
+                    count = 8,
                 },
                 {
                     link = "|cffffffff|Hitem:22645:0:0:0:0:0:0:0:10|h[Хрустящий паучий десерт]|h|r",
@@ -8780,18 +8780,8 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797141537,
+            last_update = 1797591656,
             items = {
-                {
-                    link = "|cffffffff|Hitem:17222:0:0:0:0:0:0:0:10|h[Паучья колбаска]|h|r",
-                    name = "Паучья колбаска",
-                    count = 8,
-                },
-                {
-                    link = "|cffffffff|Hitem:27660:0:0:0:0:0:0:0:10|h[Стейк из талбука]|h|r",
-                    name = "Стейк из талбука",
-                    count = 12,
-                },
             },
         },
     },
