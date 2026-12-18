@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797624511
+ItemStorageDB_LastUpdate = 1797624583
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -14708,7 +14708,7 @@ ItemStorageDB = {
     {
         name = "Пыляшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 22:06:47",
+        updated_at = "2026-12-18 22:09:43",
         money = 2157478,
         empty = 86,
         location = "Оргриммар",
@@ -14756,7 +14756,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:22448:0:0:0:0:0:0:0:10|h[Малый радужный осколок]|h|r",
                 name = "Малый радужный осколок",
-                count = 81,
+                count = 85,
             },
             {
                 link = "|cff0070dd|Hitem:22449:0:0:0:0:0:0:0:10|h[Большой радужный осколок]|h|r",
@@ -14960,7 +14960,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797624398,
+            last_update = 1797624576,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10978:0:0:0:0:0:0:0:10|h[Малый мерцающий осколок]|h|r",
@@ -15005,7 +15005,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:22448:0:0:0:0:0:0:0:10|h[Малый радужный осколок]|h|r",
                     name = "Малый радужный осколок",
-                    count = 81,
+                    count = 85,
                 },
                 {
                     link = "|cff0070dd|Hitem:22449:0:0:0:0:0:0:0:10|h[Большой радужный осколок]|h|r",
@@ -15170,7 +15170,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797624402,
+            last_update = 1797624577,
             items = {
                 {
                     link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
