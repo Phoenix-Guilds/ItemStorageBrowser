@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797591576
+ItemStorageDB_LastUpdate = 1797591602
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10903,9 +10903,9 @@ ItemStorageDB = {
     {
         name = "Мясушко",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 13:59:06",
+        updated_at = "2026-12-18 14:00:02",
         money = 193874,
-        empty = 32,
+        empty = 31,
         location = "Оргриммар",
         items = {
             {
@@ -10946,7 +10946,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:12205:0:0:0:0:0:0:0:10|h[Белое мясо паука]|h|r",
                 name = "Белое мясо паука",
-                count = 95,
+                count = 105,
             },
             {
                 link = "|cffffffff|Hitem:12206:0:0:0:0:0:0:0:10|h[Нежное крабовое мясо]|h|r",
@@ -11210,7 +11210,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797591539,
+            last_update = 1797591594,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11495,7 +11495,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797591540,
+            last_update = 1797591596,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
@@ -11525,7 +11525,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:12205:0:0:0:0:0:0:0:10|h[Белое мясо паука]|h|r",
                     name = "Белое мясо паука",
-                    count = 45,
+                    count = 55,
                 },
                 {
                     link = "|cffffffff|Hitem:12206:0:0:0:0:0:0:0:10|h[Нежное крабовое мясо]|h|r",
