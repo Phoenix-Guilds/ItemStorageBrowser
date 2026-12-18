@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797624800
+ItemStorageDB_LastUpdate = 1797624924
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9682,8 +9682,8 @@ ItemStorageDB = {
     },
     {
         name = "Мензурочка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 11:07:31",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-18 22:15:24",
         money = 168636,
         empty = 61,
         location = "Оргриммар",
@@ -10064,6 +10064,11 @@ ItemStorageDB = {
                 count = 1,
             },
             {
+                link = "|cffffffff|Hitem:9224:0:0:0:0:0:0:0:10|h[Эликсир истребления демонов]|h|r",
+                name = "Эликсир истребления демонов",
+                count = 1,
+            },
+            {
                 link = "|cffffffff|Hitem:9233:0:0:0:0:0:0:0:10|h[Эликсир обнаружения демонов]|h|r",
                 name = "Эликсир обнаружения демонов",
                 count = 44,
@@ -10080,7 +10085,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797581204,
+            last_update = 1797624914,
             items = {
                 {
                     link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -10208,11 +10213,6 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cffffffff|Hitem:34440:0:0:0:0:0:0:0:10|h[Зелье безумного алхимика]|h|r",
-                    name = "Зелье безумного алхимика",
-                    count = 50,
-                },
-                {
                     link = "|cffffffff|Hitem:3823:0:0:0:0:0:0:0:10|h[Зелье простой невидимости]|h|r",
                     name = "Зелье простой невидимости",
                     count = 6,
@@ -10235,11 +10235,6 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:40076:0:0:0:0:0:0:0:10|h[Эликсир гуру]|h|r",
                     name = "Эликсир гуру",
-                    count = 10,
-                },
-                {
-                    link = "|cffffffff|Hitem:40077:0:0:0:0:0:0:0:10|h[Зелье сумасшедшего алхимика]|h|r",
-                    name = "Зелье сумасшедшего алхимика",
                     count = 10,
                 },
                 {
@@ -10358,6 +10353,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cffffffff|Hitem:9224:0:0:0:0:0:0:0:10|h[Эликсир истребления демонов]|h|r",
+                    name = "Эликсир истребления демонов",
+                    count = 1,
+                },
+                {
                     link = "|cffffffff|Hitem:9233:0:0:0:0:0:0:0:10|h[Эликсир обнаружения демонов]|h|r",
                     name = "Эликсир обнаружения демонов",
                     count = 44,
@@ -10370,7 +10370,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797581242,
+            last_update = 1797624916,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
@@ -10450,7 +10450,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:34440:0:0:0:0:0:0:0:10|h[Зелье безумного алхимика]|h|r",
                     name = "Зелье безумного алхимика",
-                    count = 36,
+                    count = 86,
                 },
                 {
                     link = "|cffffffff|Hitem:3827:0:0:0:0:0:0:0:10|h[Зелье маны]|h|r",
@@ -10470,7 +10470,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:40077:0:0:0:0:0:0:0:10|h[Зелье сумасшедшего алхимика]|h|r",
                     name = "Зелье сумасшедшего алхимика",
-                    count = 2,
+                    count = 12,
                 },
                 {
                     link = "|cffffffff|Hitem:40087:0:0:0:0:0:0:0:10|h[Мощное зелье омоложения]|h|r",
