@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797717811
+ItemStorageDB_LastUpdate = 1797717848
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -5688,7 +5688,7 @@ ItemStorageDB = {
     {
         name = "Извечка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 23:24:06",
+        updated_at = "2026-12-20 00:04:08",
         money = 899680,
         empty = 71,
         location = "Оргриммар",
@@ -5716,7 +5716,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:12808:0:0:0:0:0:0:0:10|h[Субстанция Нежити]|h|r",
                 name = "Субстанция Нежити",
-                count = 10,
+                count = 12,
             },
             {
                 link = "|cff1eff00|Hitem:13926:0:0:0:0:0:0:0:10|h[Золотая жемчужина]|h|r",
@@ -5956,7 +5956,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:7972:0:0:0:0:0:0:0:10|h[Лимфа нежити]|h|r",
                 name = "Лимфа нежити",
-                count = 116,
+                count = 121,
             },
             {
                 link = "|cffffffff|Hitem:8151:0:0:0:0:0:0:0:10|h[Настой колдунства]|h|r",
@@ -5975,7 +5975,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797715380,
+            last_update = 1797717836,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31079:0:0:0:0:0:0:0:10|h[Переменчивый адамантит]|h|r",
@@ -5995,7 +5995,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:12808:0:0:0:0:0:0:0:10|h[Субстанция Нежити]|h|r",
                     name = "Субстанция Нежити",
-                    count = 10,
+                    count = 12,
                 },
                 {
                     link = "|cff1eff00|Hitem:21884:0:0:0:0:0:0:0:10|h[Изначальный Огонь]|h|r",
@@ -6200,7 +6200,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:7972:0:0:0:0:0:0:0:10|h[Лимфа нежити]|h|r",
                     name = "Лимфа нежити",
-                    count = 116,
+                    count = 121,
                 },
                 {
                     link = "|cffffffff|Hitem:8151:0:0:0:0:0:0:0:10|h[Настой колдунства]|h|r",
@@ -6215,7 +6215,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797715381,
+            last_update = 1797717844,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
