@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797717112
+ItemStorageDB_LastUpdate = 1797717184
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13123,11 +13123,21 @@ ItemStorageDB = {
     {
         name = "Ожерельная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 23:47:13",
+        updated_at = "2026-12-19 23:53:04",
         money = 13785,
-        empty = 97,
+        empty = 95,
         location = "Оргриммар",
         items = {
+            {
+                link = "|cff0070dd|Hitem:23199:0:0:0:0:0:0:0:10|h[Тотем бури]|h|r",
+                name = "Тотем бури",
+                count = 1,
+            },
+            {
+                link = "|cff0070dd|Hitem:29158:0:0:0:0:0:0:0:10|h[Кольцо командора из истинного серебра]|h|r",
+                name = "Кольцо командора из истинного серебра",
+                count = 1,
+            },
             {
                 link = "|cff0070dd|Hitem:31147:0:0:0:0:0:0:0:10|h[Подвеска Хитрости]|h|r",
                 name = "Подвеска Хитрости",
@@ -13450,8 +13460,18 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797716826,
+            last_update = 1797717166,
             items = {
+                {
+                    link = "|cff0070dd|Hitem:23199:0:0:0:0:0:0:0:10|h[Тотем бури]|h|r",
+                    name = "Тотем бури",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:29158:0:0:0:0:0:0:0:10|h[Кольцо командора из истинного серебра]|h|r",
+                    name = "Кольцо командора из истинного серебра",
+                    count = 1,
+                },
                 {
                     link = "|cff0070dd|Hitem:31147:0:0:0:0:0:0:0:10|h[Подвеска Хитрости]|h|r",
                     name = "Подвеска Хитрости",
@@ -13775,7 +13795,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797716828,
+            last_update = 1797717179,
             items = {
             },
         },
