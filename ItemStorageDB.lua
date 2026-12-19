@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797708823
+ItemStorageDB_LastUpdate = 1797708862
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6603,9 +6603,9 @@ ItemStorageDB = {
     {
         name = "Каменюшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 13:42:07",
+        updated_at = "2026-12-19 21:34:22",
         money = 761001,
-        empty = 0,
+        empty = 1,
         location = "Оргриммар",
         items = {
             {
@@ -6851,7 +6851,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2836:0:0:0:0:0:0:0:10|h[Необработанный камень]|h|r",
                 name = "Необработанный камень",
-                count = 194,
+                count = 150,
             },
             {
                 link = "|cffffffff|Hitem:2838:0:0:0:0:0:0:0:10|h[Тяжелый камень]|h|r",
@@ -6940,7 +6940,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797680434,
+            last_update = 1797708840,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23436:0:0:0:0:0:0:0:10|h[Животворный рубин]|h|r",
@@ -7180,7 +7180,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797680510,
+            last_update = 1797708855,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18335:0:0:0:0:0:0:0:10|h[Нетронутый черный алмаз]|h|r",
@@ -7295,7 +7295,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2836:0:0:0:0:0:0:0:10|h[Необработанный камень]|h|r",
                     name = "Необработанный камень",
-                    count = 144,
+                    count = 100,
                 },
                 {
                     link = "|cffffffff|Hitem:2838:0:0:0:0:0:0:0:10|h[Тяжелый камень]|h|r",
