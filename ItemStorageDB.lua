@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797705109
+ItemStorageDB_LastUpdate = 1797705529
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23028,9 +23028,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 22:52:30",
+        updated_at = "2026-12-19 20:38:49",
         money = 173936,
-        empty = 49,
+        empty = 51,
         location = "Оргриммар",
         items = {
             {
@@ -23634,11 +23634,6 @@ ItemStorageDB = {
                 count = 1,
             },
             {
-                link = "|cffa335ee|Hitem:1447:0:0:0:0:0:0:0:10|h[Кольцо спасителей]|h|r",
-                name = "Кольцо спасителей",
-                count = 2,
-            },
-            {
                 link = "|cffa335ee|Hitem:14549:0:0:0:0:0:0:0:10|h[Сапоги Избежания]|h|r",
                 name = "Сапоги Избежания",
                 count = 1,
@@ -23670,7 +23665,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797627136,
+            last_update = 1797705435,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -23993,6 +23988,11 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
+                    link = "|cff0070dd|Hitem:16681:0:0:0:0:0:0:0:10|h[Наручники загонщика]|h|r",
+                    name = "Наручники загонщика",
+                    count = 1,
+                },
+                {
                     link = "|cff0070dd|Hitem:16684:0:0:0:0:0:0:0:10|h[Перчатки Магистра]|h|r",
                     name = "Перчатки Магистра",
                     count = 1,
@@ -24015,7 +24015,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:16697:0:0:0:0:0:0:0:10|h[Наручи преданности]|h|r",
                     name = "Наручи преданности",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:16702:0:0:0:0:0:0:0:10|h[Пояс Багрового Тумана]|h|r",
@@ -24183,11 +24183,6 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cffa335ee|Hitem:1447:0:0:0:0:0:0:0:10|h[Кольцо спасителей]|h|r",
-                    name = "Кольцо спасителей",
-                    count = 2,
-                },
-                {
                     link = "|cffa335ee|Hitem:14553:0:0:0:0:0:0:0:10|h[Кушак милосердия]|h|r",
                     name = "Кушак милосердия",
                     count = 1,
@@ -24210,7 +24205,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797627143,
+            last_update = 1797705470,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
@@ -24298,11 +24293,6 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cff0070dd|Hitem:16681:0:0:0:0:0:0:0:10|h[Наручники загонщика]|h|r",
-                    name = "Наручники загонщика",
-                    count = 1,
-                },
-                {
                     link = "|cff0070dd|Hitem:16685:0:0:0:0:0:0:0:10|h[Пояс Магистра]|h|r",
                     name = "Пояс Магистра",
                     count = 1,
@@ -24310,11 +24300,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:16696:0:0:0:0:0:0:0:10|h[Пояс преданности]|h|r",
                     name = "Пояс преданности",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:16697:0:0:0:0:0:0:0:10|h[Наручи преданности]|h|r",
-                    name = "Наручи преданности",
                     count = 1,
                 },
                 {
