@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797715132
+ItemStorageDB_LastUpdate = 1797715173
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9723,9 +9723,9 @@ ItemStorageDB = {
     {
         name = "Мензурочка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 22:36:10",
+        updated_at = "2026-12-19 23:19:33",
         money = 168636,
-        empty = 61,
+        empty = 59,
         location = "Оргриммар",
         items = {
             {
@@ -9979,6 +9979,11 @@ ItemStorageDB = {
                 count = 12,
             },
             {
+                link = "|cffffffff|Hitem:40078:0:0:0:0:0:0:0:10|h[Мощный эликсир стойкости]|h|r",
+                name = "Мощный эликсир стойкости",
+                count = 9,
+            },
+            {
                 link = "|cffffffff|Hitem:40081:0:0:0:0:0:0:0:10|h[Зелье ночных кошмаров]|h|r",
                 name = "Зелье ночных кошмаров",
                 count = 5,
@@ -9991,7 +9996,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:40093:0:0:0:0:0:0:0:10|h[Зелье несокрушимости]|h|r",
                 name = "Зелье несокрушимости",
-                count = 50,
+                count = 63,
             },
             {
                 link = "|cffffffff|Hitem:40109:0:0:0:0:0:0:0:10|h[Мощный эликсир крови волшебника]|h|r",
@@ -10125,7 +10130,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797712216,
+            last_update = 1797715163,
             items = {
                 {
                     link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -10283,6 +10288,11 @@ ItemStorageDB = {
                     count = 10,
                 },
                 {
+                    link = "|cffffffff|Hitem:40078:0:0:0:0:0:0:0:10|h[Мощный эликсир стойкости]|h|r",
+                    name = "Мощный эликсир стойкости",
+                    count = 9,
+                },
+                {
                     link = "|cffffffff|Hitem:40081:0:0:0:0:0:0:0:10|h[Зелье ночных кошмаров]|h|r",
                     name = "Зелье ночных кошмаров",
                     count = 5,
@@ -10290,7 +10300,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:40093:0:0:0:0:0:0:0:10|h[Зелье несокрушимости]|h|r",
                     name = "Зелье несокрушимости",
-                    count = 50,
+                    count = 63,
                 },
                 {
                     link = "|cffffffff|Hitem:40109:0:0:0:0:0:0:0:10|h[Мощный эликсир крови волшебника]|h|r",
@@ -10410,7 +10420,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797712561,
+            last_update = 1797715168,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
