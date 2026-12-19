@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797717924
+ItemStorageDB_LastUpdate = 1797717996
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6268,9 +6268,9 @@ ItemStorageDB = {
     {
         name = "Инженерная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 23:27:55",
+        updated_at = "2026-12-20 00:06:36",
         money = 16160,
-        empty = 129,
+        empty = 128,
         location = "Оргриммар",
         items = {
             {
@@ -6362,6 +6362,11 @@ ItemStorageDB = {
                 link = "|cffffffff|Hitem:23785:0:0:0:0:0:0:0:10|h[Труба из закаленного адамантита]|h|r",
                 name = "Труба из закаленного адамантита",
                 count = 11,
+            },
+            {
+                link = "|cffffffff|Hitem:23821:0:0:0:0:0:0:0:10|h[Удаленный конденсатор выхлопов]|h|r",
+                name = "Удаленный конденсатор выхлопов",
+                count = 1,
             },
             {
                 link = "|cffffffff|Hitem:2880:0:0:0:0:0:0:0:10|h[Слабый плавень]|h|r",
@@ -6485,7 +6490,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797715670,
+            last_update = 1797717977,
             items = {
                 {
                     link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
@@ -6576,6 +6581,11 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:23785:0:0:0:0:0:0:0:10|h[Труба из закаленного адамантита]|h|r",
                     name = "Труба из закаленного адамантита",
                     count = 11,
+                },
+                {
+                    link = "|cffffffff|Hitem:23821:0:0:0:0:0:0:0:10|h[Удаленный конденсатор выхлопов]|h|r",
+                    name = "Удаленный конденсатор выхлопов",
+                    count = 1,
                 },
                 {
                     link = "|cffffffff|Hitem:2880:0:0:0:0:0:0:0:10|h[Слабый плавень]|h|r",
@@ -6700,7 +6710,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797715671,
+            last_update = 1797717978,
             items = {
             },
         },
