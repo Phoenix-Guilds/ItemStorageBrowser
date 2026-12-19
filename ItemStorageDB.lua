@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797717774
+ItemStorageDB_LastUpdate = 1797717811
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -8518,9 +8518,9 @@ ItemStorageDB = {
     {
         name = "Колбасная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 23:20:46",
+        updated_at = "2026-12-20 00:03:31",
         money = 0,
-        empty = 176,
+        empty = 175,
         location = "Оргриммар",
         items = {
             {
@@ -8649,6 +8649,11 @@ ItemStorageDB = {
                 count = 8,
             },
             {
+                link = "|cffffffff|Hitem:43652:0:0:0:0:0:0:0:10|h[Скользкий угорь]|h|r",
+                name = "Скользкий угорь",
+                count = 3,
+            },
+            {
                 link = "|cffffffff|Hitem:5477:0:0:0:0:0:0:0:10|h[Похлебка из долгонога]|h|r",
                 name = "Похлебка из долгонога",
                 count = 21,
@@ -8685,7 +8690,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797715239,
+            last_update = 1797717803,
             items = {
                 {
                     link = "|cffffffff|Hitem:12210:0:0:0:0:0:0:0:10|h[Жареный ящер]|h|r",
@@ -8813,6 +8818,11 @@ ItemStorageDB = {
                     count = 8,
                 },
                 {
+                    link = "|cffffffff|Hitem:43652:0:0:0:0:0:0:0:10|h[Скользкий угорь]|h|r",
+                    name = "Скользкий угорь",
+                    count = 3,
+                },
+                {
                     link = "|cffffffff|Hitem:5477:0:0:0:0:0:0:0:10|h[Похлебка из долгонога]|h|r",
                     name = "Похлебка из долгонога",
                     count = 21,
@@ -8850,7 +8860,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797715241,
+            last_update = 1797717806,
             items = {
             },
         },
