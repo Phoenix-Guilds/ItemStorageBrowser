@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797716932
+ItemStorageDB_LastUpdate = 1797717112
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10502,10 +10502,10 @@ ItemStorageDB = {
     },
     {
         name = "Мушкетон",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 14:39:12",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-19 23:51:52",
         money = 14062,
-        empty = 100,
+        empty = 87,
         location = "Оргриммар",
         items = {
             {
@@ -10586,7 +10586,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:17058:0:0:0:0:0:0:0:10|h[Рыбий жир]|h|r",
                 name = "Рыбий жир",
-                count = 147,
+                count = 167,
             },
             {
                 link = "|cffffffff|Hitem:18944:0:0:0:0:0:0:0:10|h[Чешуя пламезавра]|h|r",
@@ -10596,7 +10596,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:18945:0:0:0:0:0:0:0:10|h[Окалина черного железа]|h|r",
                 name = "Окалина черного железа",
-                count = 117,
+                count = 680,
             },
             {
                 link = "|cffffffff|Hitem:19933:0:0:0:0:0:0:0:10|h[Светящаяся кровь скорпида]|h|r",
@@ -10611,7 +10611,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:22526:0:0:0:0:0:0:0:10|h[Обломки костей]|h|r",
                 name = "Обломки костей",
-                count = 77,
+                count = 96,
             },
             {
                 link = "|cffffffff|Hitem:22527:0:0:0:0:0:0:0:10|h[Средоточие Стихий]|h|r",
@@ -10621,7 +10621,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:22528:0:0:0:0:0:0:0:10|h[Пластины из темного железа]|h|r",
                 name = "Пластины из темного железа",
-                count = 136,
+                count = 594,
             },
             {
                 link = "|cffffffff|Hitem:22529:0:0:0:0:0:0:0:10|h[Дикий росток]|h|r",
@@ -10634,14 +10634,29 @@ ItemStorageDB = {
                 count = 93,
             },
             {
+                link = "|cffffffff|Hitem:24290:0:0:0:0:0:0:0:10|h[Мешочек зрелых спор]|h|r",
+                name = "Мешочек зрелых спор",
+                count = 10,
+            },
+            {
+                link = "|cffffffff|Hitem:24291:0:0:0:0:0:0:0:10|h[Усик болотника]|h|r",
+                name = "Усик болотника",
+                count = 16,
+            },
+            {
                 link = "|cffffffff|Hitem:24401:0:0:0:0:0:0:0:10|h[Неопознанные части растений]|h|r",
                 name = "Неопознанные части растений",
-                count = 172,
+                count = 318,
             },
             {
                 link = "|cffffffff|Hitem:25719:0:0:0:0:0:0:0:10|h[Перо араккоа]|h|r",
                 name = "Перо араккоа",
                 count = 35,
+            },
+            {
+                link = "|cffffffff|Hitem:27676:0:0:0:0:0:0:0:10|h[Странные споры]|h|r",
+                name = "Странные споры",
+                count = 7,
             },
             {
                 link = "|cffffffff|Hitem:29425:0:0:0:0:0:0:0:10|h[Знак Кил'джедена]|h|r",
@@ -10714,13 +10729,18 @@ ItemStorageDB = {
                 count = 4,
             },
             {
+                link = "|cffffffff|Hitem:8492:0:0:0:0:0:0:0:10|h[Клетка с попугаем (зеленокрылый ара)]|h|r",
+                name = "Клетка с попугаем (зеленокрылый ара)",
+                count = 1,
+            },
+            {
                 link = "|cffffffff|Hitem:8932:0:0:0:0:0:0:0:10|h[Альтеракский сыр]|h|r",
                 name = "Альтеракский сыр",
                 count = 7,
             },
         },
         bank = {
-            last_update = 1797593946,
+            last_update = 1797717106,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -10790,7 +10810,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:17058:0:0:0:0:0:0:0:10|h[Рыбий жир]|h|r",
                     name = "Рыбий жир",
-                    count = 147,
+                    count = 167,
                 },
                 {
                     link = "|cffffffff|Hitem:18944:0:0:0:0:0:0:0:10|h[Чешуя пламезавра]|h|r",
@@ -10800,7 +10820,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:18945:0:0:0:0:0:0:0:10|h[Окалина черного железа]|h|r",
                     name = "Окалина черного железа",
-                    count = 117,
+                    count = 680,
                 },
                 {
                     link = "|cffffffff|Hitem:19933:0:0:0:0:0:0:0:10|h[Светящаяся кровь скорпида]|h|r",
@@ -10815,7 +10835,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:22526:0:0:0:0:0:0:0:10|h[Обломки костей]|h|r",
                     name = "Обломки костей",
-                    count = 77,
+                    count = 96,
                 },
                 {
                     link = "|cffffffff|Hitem:22527:0:0:0:0:0:0:0:10|h[Средоточие Стихий]|h|r",
@@ -10825,7 +10845,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:22528:0:0:0:0:0:0:0:10|h[Пластины из темного железа]|h|r",
                     name = "Пластины из темного железа",
-                    count = 136,
+                    count = 594,
                 },
                 {
                     link = "|cffffffff|Hitem:22529:0:0:0:0:0:0:0:10|h[Дикий росток]|h|r",
@@ -10838,14 +10858,29 @@ ItemStorageDB = {
                     count = 93,
                 },
                 {
+                    link = "|cffffffff|Hitem:24290:0:0:0:0:0:0:0:10|h[Мешочек зрелых спор]|h|r",
+                    name = "Мешочек зрелых спор",
+                    count = 10,
+                },
+                {
+                    link = "|cffffffff|Hitem:24291:0:0:0:0:0:0:0:10|h[Усик болотника]|h|r",
+                    name = "Усик болотника",
+                    count = 16,
+                },
+                {
                     link = "|cffffffff|Hitem:24401:0:0:0:0:0:0:0:10|h[Неопознанные части растений]|h|r",
                     name = "Неопознанные части растений",
-                    count = 172,
+                    count = 318,
                 },
                 {
                     link = "|cffffffff|Hitem:25719:0:0:0:0:0:0:0:10|h[Перо араккоа]|h|r",
                     name = "Перо араккоа",
                     count = 35,
+                },
+                {
+                    link = "|cffffffff|Hitem:27676:0:0:0:0:0:0:0:10|h[Странные споры]|h|r",
+                    name = "Странные споры",
+                    count = 7,
                 },
                 {
                     link = "|cffffffff|Hitem:29425:0:0:0:0:0:0:0:10|h[Знак Кил'джедена]|h|r",
@@ -10918,6 +10953,11 @@ ItemStorageDB = {
                     count = 4,
                 },
                 {
+                    link = "|cffffffff|Hitem:8492:0:0:0:0:0:0:0:10|h[Клетка с попугаем (зеленокрылый ара)]|h|r",
+                    name = "Клетка с попугаем (зеленокрылый ара)",
+                    count = 1,
+                },
+                {
                     link = "|cffffffff|Hitem:8932:0:0:0:0:0:0:0:10|h[Альтеракский сыр]|h|r",
                     name = "Альтеракский сыр",
                     count = 7,
@@ -10925,7 +10965,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797593947,
+            last_update = 1797717108,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
