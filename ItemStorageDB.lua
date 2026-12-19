@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797708773
+ItemStorageDB_LastUpdate = 1797708823
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9248,7 +9248,7 @@ ItemStorageDB = {
     {
         name = "Медяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 02:00:21",
+        updated_at = "2026-12-19 21:33:43",
         money = 41967,
         empty = 99,
         location = "Оргриммар",
@@ -9421,7 +9421,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3858:0:0:0:0:0:0:0:10|h[Мифриловая руда]|h|r",
                 name = "Мифриловая руда",
-                count = 256,
+                count = 254,
             },
             {
                 link = "|cffffffff|Hitem:3859:0:0:0:0:0:0:0:10|h[Стальной слиток]|h|r",
@@ -9435,7 +9435,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797638377,
+            last_update = 1797708809,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9575,7 +9575,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2841:0:0:0:0:0:0:0:10|h[Бронзовый слиток]|h|r",
                     name = "Бронзовый слиток",
-                    count = 158,
+                    count = 133,
                 },
                 {
                     link = "|cffffffff|Hitem:3575:0:0:0:0:0:0:0:10|h[Железный слиток]|h|r",
@@ -9620,12 +9620,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797638386,
+            last_update = 1797708809,
             items = {
                 {
-                    link = "|cffffffff|Hitem:3858:0:0:0:0:0:0:0:10|h[Мифриловая руда]|h|r",
-                    name = "Мифриловая руда",
-                    count = 2,
+                    link = "|cffffffff|Hitem:2841:0:0:0:0:0:0:0:10|h[Бронзовый слиток]|h|r",
+                    name = "Бронзовый слиток",
+                    count = 25,
                 },
             },
         },
