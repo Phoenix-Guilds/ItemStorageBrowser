@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797715173
+ItemStorageDB_LastUpdate = 1797715246
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -8588,9 +8588,9 @@ ItemStorageDB = {
     {
         name = "Колбасная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 13:19:13",
+        updated_at = "2026-12-19 23:20:46",
         money = 0,
-        empty = 178,
+        empty = 176,
         location = "Оргриммар",
         items = {
             {
@@ -8699,9 +8699,19 @@ ItemStorageDB = {
                 count = 51,
             },
             {
+                link = "|cffffffff|Hitem:38706:0:0:0:0:0:0:0:10|h[Мозги и кишки]|h|r",
+                name = "Мозги и кишки",
+                count = 27,
+            },
+            {
                 link = "|cffffffff|Hitem:39691:0:0:0:0:0:0:0:10|h[Наваристая похлебка из косатки]|h|r",
                 name = "Наваристая похлебка из косатки",
-                count = 29,
+                count = 43,
+            },
+            {
+                link = "|cffffffff|Hitem:42994:0:0:0:0:0:0:0:10|h[Люторожий змеестейк]|h|r",
+                name = "Люторожий змеестейк",
+                count = 12,
             },
             {
                 link = "|cffffffff|Hitem:43268:0:0:0:0:0:0:0:10|h[Даларанская похлебка из моллюсков]|h|r",
@@ -8745,7 +8755,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797679100,
+            last_update = 1797715239,
             items = {
                 {
                     link = "|cffffffff|Hitem:12210:0:0:0:0:0:0:0:10|h[Жареный ящер]|h|r",
@@ -8853,14 +8863,29 @@ ItemStorageDB = {
                     count = 51,
                 },
                 {
+                    link = "|cffffffff|Hitem:38706:0:0:0:0:0:0:0:10|h[Мозги и кишки]|h|r",
+                    name = "Мозги и кишки",
+                    count = 27,
+                },
+                {
                     link = "|cffffffff|Hitem:39691:0:0:0:0:0:0:0:10|h[Наваристая похлебка из косатки]|h|r",
                     name = "Наваристая похлебка из косатки",
-                    count = 29,
+                    count = 43,
+                },
+                {
+                    link = "|cffffffff|Hitem:42994:0:0:0:0:0:0:0:10|h[Люторожий змеестейк]|h|r",
+                    name = "Люторожий змеестейк",
+                    count = 12,
                 },
                 {
                     link = "|cffffffff|Hitem:43268:0:0:0:0:0:0:0:10|h[Даларанская похлебка из моллюсков]|h|r",
                     name = "Даларанская похлебка из моллюсков",
                     count = 8,
+                },
+                {
+                    link = "|cffffffff|Hitem:5477:0:0:0:0:0:0:0:10|h[Похлебка из долгонога]|h|r",
+                    name = "Похлебка из долгонога",
+                    count = 21,
                 },
                 {
                     link = "|cffffffff|Hitem:5479:0:0:0:0:0:0:0:10|h[Хрустящий хвост ящерицы]|h|r",
@@ -8895,13 +8920,8 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797679138,
+            last_update = 1797715241,
             items = {
-                {
-                    link = "|cffffffff|Hitem:5477:0:0:0:0:0:0:0:10|h[Похлебка из долгонога]|h|r",
-                    name = "Похлебка из долгонога",
-                    count = 21,
-                },
             },
         },
     },
