@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797718023
+ItemStorageDB_LastUpdate = 1797718444
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9698,9 +9698,9 @@ ItemStorageDB = {
     {
         name = "Мензурочка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 23:19:33",
+        updated_at = "2026-12-20 00:14:04",
         money = 168636,
-        empty = 59,
+        empty = 57,
         location = "Оргриммар",
         items = {
             {
@@ -9946,7 +9946,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:40076:0:0:0:0:0:0:0:10|h[Эликсир гуру]|h|r",
                 name = "Эликсир гуру",
-                count = 10,
+                count = 23,
             },
             {
                 link = "|cffffffff|Hitem:40077:0:0:0:0:0:0:0:10|h[Зелье сумасшедшего алхимика]|h|r",
@@ -9972,6 +9972,11 @@ ItemStorageDB = {
                 link = "|cffffffff|Hitem:40093:0:0:0:0:0:0:0:10|h[Зелье несокрушимости]|h|r",
                 name = "Зелье несокрушимости",
                 count = 63,
+            },
+            {
+                link = "|cffffffff|Hitem:40097:0:0:0:0:0:0:0:10|h[Охранный эликсир]|h|r",
+                name = "Охранный эликсир",
+                count = 1,
             },
             {
                 link = "|cffffffff|Hitem:40109:0:0:0:0:0:0:0:10|h[Мощный эликсир крови волшебника]|h|r",
@@ -10002,6 +10007,11 @@ ItemStorageDB = {
                 link = "|cffffffff|Hitem:44327:0:0:0:0:0:0:0:10|h[Эликсир смертельных ударов]|h|r",
                 name = "Эликсир смертельных ударов",
                 count = 17,
+            },
+            {
+                link = "|cffffffff|Hitem:44328:0:0:0:0:0:0:0:10|h[Мощный эликсир защиты]|h|r",
+                name = "Мощный эликсир защиты",
+                count = 7,
             },
             {
                 link = "|cffffffff|Hitem:44329:0:0:0:0:0:0:0:10|h[Эликсир мастерства]|h|r",
@@ -10105,7 +10115,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797715163,
+            last_update = 1797718057,
             items = {
                 {
                     link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -10260,7 +10270,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:40076:0:0:0:0:0:0:0:10|h[Эликсир гуру]|h|r",
                     name = "Эликсир гуру",
-                    count = 10,
+                    count = 23,
                 },
                 {
                     link = "|cffffffff|Hitem:40078:0:0:0:0:0:0:0:10|h[Мощный эликсир стойкости]|h|r",
@@ -10276,6 +10286,11 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:40093:0:0:0:0:0:0:0:10|h[Зелье несокрушимости]|h|r",
                     name = "Зелье несокрушимости",
                     count = 63,
+                },
+                {
+                    link = "|cffffffff|Hitem:40097:0:0:0:0:0:0:0:10|h[Охранный эликсир]|h|r",
+                    name = "Охранный эликсир",
+                    count = 1,
                 },
                 {
                     link = "|cffffffff|Hitem:40109:0:0:0:0:0:0:0:10|h[Мощный эликсир крови волшебника]|h|r",
@@ -10301,6 +10316,11 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:44327:0:0:0:0:0:0:0:10|h[Эликсир смертельных ударов]|h|r",
                     name = "Эликсир смертельных ударов",
                     count = 17,
+                },
+                {
+                    link = "|cffffffff|Hitem:44328:0:0:0:0:0:0:0:10|h[Мощный эликсир защиты]|h|r",
+                    name = "Мощный эликсир защиты",
+                    count = 7,
                 },
                 {
                     link = "|cffffffff|Hitem:44329:0:0:0:0:0:0:0:10|h[Эликсир мастерства]|h|r",
@@ -10395,7 +10415,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797715168,
+            last_update = 1797718439,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
