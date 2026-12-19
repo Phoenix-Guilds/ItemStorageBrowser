@@ -1,17 +1,17 @@
-ItemStorageDB_LastUpdate = 1797717996
+ItemStorageDB_LastUpdate = 1797718023
 ItemStorageDB = {
     {
         name = "Бумажная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 22:58:40",
+        updated_at = "2026-12-20 00:07:03",
         money = 339404,
-        empty = 90,
+        empty = 89,
         location = "Оргриммар",
         items = {
             {
                 link = "|cff1eff00|Hitem:45912:0:0:0:0:0:0:0:10|h[Книга познания символов]|h|r",
                 name = "Книга познания символов",
-                count = 44,
+                count = 51,
             },
             {
                 link = "|cffffffff|Hitem:40896:0:0:0:0:0:0:0:10|h[Символ неистового восстановления]|h|r",
@@ -1265,7 +1265,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797713603,
+            last_update = 1797718014,
             items = {
                 {
                     link = "|cffffffff|Hitem:40896:0:0:0:0:0:0:0:10|h[Символ неистового восстановления]|h|r",
@@ -2520,12 +2520,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797713618,
+            last_update = 1797718017,
             items = {
                 {
                     link = "|cff1eff00|Hitem:45912:0:0:0:0:0:0:0:10|h[Книга познания символов]|h|r",
                     name = "Книга познания символов",
-                    count = 44,
+                    count = 51,
                 },
                 {
                     link = "|cffffffff|Hitem:41536:0:0:0:0:0:0:0:10|h[Символ молнии]|h|r",
