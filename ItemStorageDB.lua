@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797715675
+ItemStorageDB_LastUpdate = 1797715722
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2568,9 +2568,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 22:37:00",
+        updated_at = "2026-12-19 23:28:42",
         money = 72710,
-        empty = 62,
+        empty = 61,
         location = "Оргриммар",
         items = {
             {
@@ -3074,6 +3074,11 @@ ItemStorageDB = {
                 count = 2,
             },
             {
+                link = "|cffa335ee|Hitem:2243:0:0:0:0:0:0:0:10|h[Рука Эдварда Странного]|h|r",
+                name = "Рука Эдварда Странного",
+                count = 1,
+            },
+            {
                 link = "|cffa335ee|Hitem:2244:0:0:0:0:0:0:0:10|h[Клинок Крола]|h|r",
                 name = "Клинок Крола",
                 count = 1,
@@ -3150,7 +3155,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797712611,
+            last_update = 1797715714,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3650,7 +3655,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797712614,
+            last_update = 1797715716,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3780,6 +3785,11 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:2163:0:0:0:0:0:0:0:10|h[Теневой клинок]|h|r",
                     name = "Теневой клинок",
+                    count = 1,
+                },
+                {
+                    link = "|cffa335ee|Hitem:2243:0:0:0:0:0:0:0:10|h[Рука Эдварда Странного]|h|r",
+                    name = "Рука Эдварда Странного",
                     count = 1,
                 },
                 {
