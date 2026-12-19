@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797705529
+ItemStorageDB_LastUpdate = 1797705577
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -24418,9 +24418,9 @@ ItemStorageDB = {
     {
         name = "Ювелирная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 20:31:49",
+        updated_at = "2026-12-19 20:39:37",
         money = 194111,
-        empty = 74,
+        empty = 73,
         location = "Оргриммар",
         items = {
             {
@@ -24804,6 +24804,11 @@ ItemStorageDB = {
                 count = 1,
             },
             {
+                link = "|cffa335ee|Hitem:1447:0:0:0:0:0:0:0:10|h[Кольцо спасителей]|h|r",
+                name = "Кольцо спасителей",
+                count = 1,
+            },
+            {
                 link = "|cffa335ee|Hitem:1980:0:0:0:0:0:0:0:10|h[Кольцо нижнего мира]|h|r",
                 name = "Кольцо нижнего мира",
                 count = 2,
@@ -24820,7 +24825,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797705075,
+            last_update = 1797705526,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -25078,6 +25083,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cffa335ee|Hitem:1447:0:0:0:0:0:0:0:10|h[Кольцо спасителей]|h|r",
+                    name = "Кольцо спасителей",
+                    count = 1,
+                },
+                {
                     link = "|cffa335ee|Hitem:1980:0:0:0:0:0:0:0:10|h[Кольцо нижнего мира]|h|r",
                     name = "Кольцо нижнего мира",
                     count = 2,
@@ -25090,7 +25100,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797705078,
+            last_update = 1797705566,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
