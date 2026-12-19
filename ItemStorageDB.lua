@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797718579
+ItemStorageDB_LastUpdate = 1797718619
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20113,9 +20113,9 @@ ItemStorageDB = {
     {
         name = "Травяная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 00:02:54",
+        updated_at = "2026-12-20 00:16:59",
         money = 475064,
-        empty = 109,
+        empty = 106,
         location = "Оргриммар",
         items = {
             {
@@ -20251,7 +20251,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:36901:0:0:0:0:0:0:0:10|h[Золотой клевер]|h|r",
                 name = "Золотой клевер",
-                count = 63,
+                count = 92,
             },
             {
                 link = "|cffffffff|Hitem:36903:0:0:0:0:0:0:0:10|h[Язык аспида]|h|r",
@@ -20261,7 +20261,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:36904:0:0:0:0:0:0:0:10|h[Тигровая лилия]|h|r",
                 name = "Тигровая лилия",
-                count = 134,
+                count = 159,
             },
             {
                 link = "|cffffffff|Hitem:36905:0:0:0:0:0:0:0:10|h[Личецвет]|h|r",
@@ -20274,9 +20274,14 @@ ItemStorageDB = {
                 count = 27,
             },
             {
+                link = "|cffffffff|Hitem:36907:0:0:0:0:0:0:0:10|h[Роза Таландры]|h|r",
+                name = "Роза Таландры",
+                count = 11,
+            },
+            {
                 link = "|cffffffff|Hitem:37921:0:0:0:0:0:0:0:10|h[Яснотка]|h|r",
                 name = "Яснотка",
-                count = 97,
+                count = 113,
             },
             {
                 link = "|cffffffff|Hitem:3818:0:0:0:0:0:0:0:10|h[Бледнолист]|h|r",
@@ -20380,7 +20385,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797717766,
+            last_update = 1797718611,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -20505,7 +20510,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:36901:0:0:0:0:0:0:0:10|h[Золотой клевер]|h|r",
                     name = "Золотой клевер",
-                    count = 63,
+                    count = 92,
                 },
                 {
                     link = "|cffffffff|Hitem:36903:0:0:0:0:0:0:0:10|h[Язык аспида]|h|r",
@@ -20515,7 +20520,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:36904:0:0:0:0:0:0:0:10|h[Тигровая лилия]|h|r",
                     name = "Тигровая лилия",
-                    count = 134,
+                    count = 159,
                 },
                 {
                     link = "|cffffffff|Hitem:36905:0:0:0:0:0:0:0:10|h[Личецвет]|h|r",
@@ -20528,9 +20533,14 @@ ItemStorageDB = {
                     count = 27,
                 },
                 {
+                    link = "|cffffffff|Hitem:36907:0:0:0:0:0:0:0:10|h[Роза Таландры]|h|r",
+                    name = "Роза Таландры",
+                    count = 11,
+                },
+                {
                     link = "|cffffffff|Hitem:37921:0:0:0:0:0:0:0:10|h[Яснотка]|h|r",
                     name = "Яснотка",
-                    count = 97,
+                    count = 113,
                 },
                 {
                     link = "|cffffffff|Hitem:3818:0:0:0:0:0:0:0:10|h[Бледнолист]|h|r",
@@ -20615,7 +20625,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797717768,
+            last_update = 1797718614,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
