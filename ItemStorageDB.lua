@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797722077
+ItemStorageDB_LastUpdate = 1797722165
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20713,9 +20713,9 @@ ItemStorageDB = {
     {
         name = "Шмотный",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 00:19:07",
+        updated_at = "2026-12-20 01:16:05",
         money = 336703,
-        empty = 56,
+        empty = 57,
         location = "Оргриммар",
         items = {
             {
@@ -21166,11 +21166,6 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:37743:0:0:0:0:0:0:0:10|h[Набедренники озверения]|h|r",
                 name = "Набедренники озверения",
-                count = 1,
-            },
-            {
-                link = "|cff0070dd|Hitem:37744:0:0:0:0:0:0:0:10|h[Ботинки стылой крови]|h|r",
-                name = "Ботинки стылой крови",
                 count = 1,
             },
             {
@@ -21755,7 +21750,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797718736,
+            last_update = 1797722099,
             items = {
                 {
                     link = "|cff0070dd|Hitem:28494:0:0:0:0:0:-52:41:10|h[Наголенники ворона-стража с символом похода]|h|r",
@@ -22140,11 +22135,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:37743:0:0:0:0:0:0:0:10|h[Набедренники озверения]|h|r",
                     name = "Набедренники озверения",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:37744:0:0:0:0:0:0:0:10|h[Ботинки стылой крови]|h|r",
-                    name = "Ботинки стылой крови",
                     count = 1,
                 },
                 {
@@ -22595,7 +22585,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797718742,
+            last_update = 1797722110,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31136:0:0:0:0:0:0:0:10|h[Кираса отражения клинков]|h|r",
