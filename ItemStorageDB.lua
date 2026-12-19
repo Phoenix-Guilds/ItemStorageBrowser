@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797717737
+ItemStorageDB_LastUpdate = 1797717774
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20073,7 +20073,7 @@ ItemStorageDB = {
     {
         name = "Травяная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 23:57:03",
+        updated_at = "2026-12-20 00:02:54",
         money = 475064,
         empty = 109,
         location = "Оргриммар",
@@ -20276,7 +20276,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:40199:0:0:0:0:0:0:0:10|h[Карликовый сосокунь]|h|r",
                 name = "Карликовый сосокунь",
-                count = 180,
+                count = 182,
             },
             {
                 link = "|cffffffff|Hitem:4625:0:0:0:0:0:0:0:10|h[Огнецвет]|h|r",
@@ -20340,7 +20340,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797717407,
+            last_update = 1797717766,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -20575,7 +20575,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797717415,
+            last_update = 1797717768,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
@@ -20600,7 +20600,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:40199:0:0:0:0:0:0:0:10|h[Карликовый сосокунь]|h|r",
                     name = "Карликовый сосокунь",
-                    count = 130,
+                    count = 132,
                 },
                 {
                     link = "|cffffffff|Hitem:6358:0:0:0:0:0:0:0:10|h[Масляный черноротик]|h|r",
