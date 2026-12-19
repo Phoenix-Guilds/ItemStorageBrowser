@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797719348
+ItemStorageDB_LastUpdate = 1797720303
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -7833,9 +7833,9 @@ ItemStorageDB = {
     {
         name = "Кожистая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 00:18:24",
+        updated_at = "2026-12-20 00:45:03",
         money = 324084,
-        empty = 108,
+        empty = 111,
         location = "Оргриммар",
         items = {
             {
@@ -7926,7 +7926,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:21887:0:0:0:0:0:0:0:10|h[Узловатая кожа]|h|r",
                 name = "Узловатая кожа",
-                count = 134,
+                count = 34,
             },
             {
                 link = "|cffffffff|Hitem:2304:0:0:0:0:0:0:0:10|h[Накладки из тонкой кожи]|h|r",
@@ -7976,7 +7976,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:25700:0:0:0:0:0:0:0:10|h[Скверночешуя]|h|r",
                 name = "Скверночешуя",
-                count = 60,
+                count = 30,
             },
             {
                 link = "|cffffffff|Hitem:25707:0:0:0:0:0:0:0:10|h[Скверношкура]|h|r",
@@ -8175,7 +8175,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797718681,
+            last_update = 1797720237,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12607:0:0:0:0:0:0:0:10|h[Сверкающая многоцветная чешуя]|h|r",
@@ -8230,7 +8230,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:21887:0:0:0:0:0:0:0:10|h[Узловатая кожа]|h|r",
                     name = "Узловатая кожа",
-                    count = 134,
+                    count = 34,
                 },
                 {
                     link = "|cffffffff|Hitem:2318:0:0:0:0:0:0:0:10|h[Тонкая кожа]|h|r",
@@ -8255,7 +8255,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:25700:0:0:0:0:0:0:0:10|h[Скверночешуя]|h|r",
                     name = "Скверночешуя",
-                    count = 60,
+                    count = 30,
                 },
                 {
                     link = "|cffffffff|Hitem:25707:0:0:0:0:0:0:0:10|h[Скверношкура]|h|r",
@@ -8430,7 +8430,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797718684,
+            last_update = 1797720269,
             items = {
                 {
                     link = "|cff0070dd|Hitem:29534:0:0:0:0:0:0:0:10|h[Накладки для поножей из шкуры копытня]|h|r",
