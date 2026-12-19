@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797714565
+ItemStorageDB_LastUpdate = 1797715132
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -18023,9 +18023,9 @@ ItemStorageDB = {
     {
         name = "Свитковый",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 13:17:10",
+        updated_at = "2026-12-19 23:18:52",
         money = 164291,
-        empty = 190,
+        empty = 189,
         location = "Оргриммар",
         items = {
             {
@@ -18201,7 +18201,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:43465:0:0:0:0:0:0:0:10|h[Свиток силы VII]|h|r",
                 name = "Свиток силы VII",
-                count = 46,
+                count = 47,
             },
             {
                 link = "|cffffffff|Hitem:43467:0:0:0:0:0:0:0:10|h[Свиток защиты VII]|h|r",
@@ -18253,9 +18253,14 @@ ItemStorageDB = {
                 name = "Свиток чар для наручей - сила заклинаний III",
                 count = 4,
             },
+            {
+                link = "|cffffffff|Hitem:954:0:0:0:0:0:0:0:10|h[Свиток силы]|h|r",
+                name = "Свиток силы",
+                count = 23,
+            },
         },
         bank = {
-            last_update = 1797678980,
+            last_update = 1797714644,
             items = {
                 {
                     link = "|cffffffff|Hitem:10308:0:0:0:0:0:0:0:10|h[Свиток интеллекта IV]|h|r",
@@ -18335,7 +18340,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:43465:0:0:0:0:0:0:0:10|h[Свиток силы VII]|h|r",
                     name = "Свиток силы VII",
-                    count = 46,
+                    count = 47,
                 },
                 {
                     link = "|cffffffff|Hitem:43467:0:0:0:0:0:0:0:10|h[Свиток защиты VII]|h|r",
@@ -18362,10 +18367,15 @@ ItemStorageDB = {
                     name = "Свиток силы III",
                     count = 27,
                 },
+                {
+                    link = "|cffffffff|Hitem:954:0:0:0:0:0:0:0:10|h[Свиток силы]|h|r",
+                    name = "Свиток силы",
+                    count = 23,
+                },
             },
         },
         bags = {
-            last_update = 1797679002,
+            last_update = 1797715124,
             items = {
                 {
                     link = "|cff0070dd|Hitem:38871:0:0:0:0:0:0:0:10|h[Свиток чар для оружия - похищение жизни]|h|r",
