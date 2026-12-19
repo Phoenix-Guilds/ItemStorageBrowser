@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797712479
+ItemStorageDB_LastUpdate = 1797712570
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9543,9 +9543,9 @@ ItemStorageDB = {
     {
         name = "Мензурочка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 22:53:47",
+        updated_at = "2026-12-19 22:36:10",
         money = 168636,
-        empty = 60,
+        empty = 61,
         location = "Оргриммар",
         items = {
             {
@@ -9894,11 +9894,6 @@ ItemStorageDB = {
                 count = 22,
             },
             {
-                link = "|cffffffff|Hitem:8949:0:0:0:0:0:0:0:10|h[Эликсир ловкости]|h|r",
-                name = "Эликсир ловкости",
-                count = 8,
-            },
-            {
                 link = "|cffffffff|Hitem:9030:0:0:0:0:0:0:0:10|h[Приводящее в сознание зелье]|h|r",
                 name = "Приводящее в сознание зелье",
                 count = 2,
@@ -9950,7 +9945,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797627218,
+            last_update = 1797712216,
             items = {
                 {
                     link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -10188,11 +10183,6 @@ ItemStorageDB = {
                     count = 22,
                 },
                 {
-                    link = "|cffffffff|Hitem:8949:0:0:0:0:0:0:0:10|h[Эликсир ловкости]|h|r",
-                    name = "Эликсир ловкости",
-                    count = 8,
-                },
-                {
                     link = "|cffffffff|Hitem:9030:0:0:0:0:0:0:0:10|h[Приводящее в сознание зелье]|h|r",
                     name = "Приводящее в сознание зелье",
                     count = 2,
@@ -10240,7 +10230,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797627222,
+            last_update = 1797712561,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
