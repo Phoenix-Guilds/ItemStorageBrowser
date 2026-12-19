@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797716750
+ItemStorageDB_LastUpdate = 1797716793
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -3807,10 +3807,10 @@ ItemStorageDB = {
     },
     {
         name = "Дробящая",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 17:10:10",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-19 23:46:33",
         money = 158410,
-        empty = 133,
+        empty = 131,
         location = "Оргриммар",
         items = {
             {
@@ -3897,6 +3897,11 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:31304:0:0:0:0:0:0:0:10|h[Сосредоточитель Сущности]|h|r",
                 name = "Сосредоточитель Сущности",
                 count = 1,
+            },
+            {
+                link = "|cff0070dd|Hitem:31305:0:0:0:0:0:0:0:10|h[Резец Цеда]|h|r",
+                name = "Резец Цеда",
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:31308:0:0:0:0:0:0:0:10|h[Предвестник Смерти]|h|r",
@@ -4010,7 +4015,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797603004,
+            last_update = 1797716786,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23197:0:0:0:0:0:0:0:10|h[Идол Луны]|h|r",
@@ -4096,6 +4101,11 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:31304:0:0:0:0:0:0:0:10|h[Сосредоточитель Сущности]|h|r",
                     name = "Сосредоточитель Сущности",
                     count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:31305:0:0:0:0:0:0:0:10|h[Резец Цеда]|h|r",
+                    name = "Резец Цеда",
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:31308:0:0:0:0:0:0:0:10|h[Предвестник Смерти]|h|r",
@@ -4210,7 +4220,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797603004,
+            last_update = 1797716788,
             items = {
             },
         },
