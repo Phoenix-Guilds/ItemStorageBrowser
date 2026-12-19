@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797714430
+ItemStorageDB_LastUpdate = 1797714454
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23313,9 +23313,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 22:37:43",
+        updated_at = "2026-12-19 23:07:34",
         money = 173936,
-        empty = 51,
+        empty = 50,
         location = "Оргриммар",
         items = {
             {
@@ -23889,6 +23889,11 @@ ItemStorageDB = {
                 count = 2,
             },
             {
+                link = "|cff1eff00|Hitem:10331:0:0:0:0:0:0:0:10|h[Алые рукавицы]|h|r",
+                name = "Алые рукавицы",
+                count = 1,
+            },
+            {
                 link = "|cff1eff00|Hitem:14447:0:0:0:0:0:0:0:10|h[Сапоги высокорожденных]|h|r",
                 name = "Сапоги высокорожденных",
                 count = 1,
@@ -23955,7 +23960,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797712652,
+            last_update = 1797714447,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -24490,7 +24495,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797712657,
+            last_update = 1797714449,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
@@ -24640,6 +24645,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:9435:0:0:0:0:0:0:0:10|h[Решетчатые костяные рукавицы]|h|r",
                     name = "Решетчатые костяные рукавицы",
+                    count = 1,
+                },
+                {
+                    link = "|cff1eff00|Hitem:10331:0:0:0:0:0:0:0:10|h[Алые рукавицы]|h|r",
+                    name = "Алые рукавицы",
                     count = 1,
                 },
                 {
