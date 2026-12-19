@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797716793
+ItemStorageDB_LastUpdate = 1797716833
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13082,8 +13082,8 @@ ItemStorageDB = {
     },
     {
         name = "Ожерельная",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 17:20:31",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-19 23:47:13",
         money = 13785,
         empty = 97,
         location = "Оргриммар",
@@ -13141,7 +13141,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:31196:0:0:0:0:0:0:0:10|h[Амулет посвящения]|h|r",
                 name = "Амулет посвящения",
-                count = 3,
+                count = 4,
             },
             {
                 link = "|cff0070dd|Hitem:31258:0:0:0:0:0:0:0:10|h[Кольцо скорби]|h|r",
@@ -13162,11 +13162,6 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:31290:0:0:0:0:0:0:0:10|h[Кольцо власти]|h|r",
                 name = "Кольцо власти",
                 count = 2,
-            },
-            {
-                link = "|cff0070dd|Hitem:32508:0:0:0:0:0:0:0:10|h[Ожерелье глубин]|h|r",
-                name = "Ожерелье глубин",
-                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:32658:0:0:0:0:0:0:0:10|h[Жетон упорства]|h|r",
@@ -13415,7 +13410,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797603594,
+            last_update = 1797716826,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31147:0:0:0:0:0:0:0:10|h[Подвеска Хитрости]|h|r",
@@ -13470,7 +13465,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:31196:0:0:0:0:0:0:0:10|h[Амулет посвящения]|h|r",
                     name = "Амулет посвящения",
-                    count = 3,
+                    count = 4,
                 },
                 {
                     link = "|cff0070dd|Hitem:31258:0:0:0:0:0:0:0:10|h[Кольцо скорби]|h|r",
@@ -13491,11 +13486,6 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:31290:0:0:0:0:0:0:0:10|h[Кольцо власти]|h|r",
                     name = "Кольцо власти",
                     count = 2,
-                },
-                {
-                    link = "|cff0070dd|Hitem:32508:0:0:0:0:0:0:0:10|h[Ожерелье глубин]|h|r",
-                    name = "Ожерелье глубин",
-                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:32658:0:0:0:0:0:0:0:10|h[Жетон упорства]|h|r",
@@ -13745,7 +13735,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797603601,
+            last_update = 1797716828,
             items = {
             },
         },
