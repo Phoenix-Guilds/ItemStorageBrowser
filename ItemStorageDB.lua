@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797679030
+ItemStorageDB_LastUpdate = 1797679153
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -8482,8 +8482,8 @@ ItemStorageDB = {
     },
     {
         name = "Колбасная",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 14:01:00",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-19 13:19:13",
         money = 0,
         empty = 178,
         location = "Оргриммар",
@@ -8606,7 +8606,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:5477:0:0:0:0:0:0:0:10|h[Похлебка из долгонога]|h|r",
                 name = "Похлебка из долгонога",
-                count = 43,
+                count = 21,
             },
             {
                 link = "|cffffffff|Hitem:5479:0:0:0:0:0:0:0:10|h[Хрустящий хвост ящерицы]|h|r",
@@ -8640,7 +8640,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797591655,
+            last_update = 1797679100,
             items = {
                 {
                     link = "|cffffffff|Hitem:12210:0:0:0:0:0:0:0:10|h[Жареный ящер]|h|r",
@@ -8758,11 +8758,6 @@ ItemStorageDB = {
                     count = 8,
                 },
                 {
-                    link = "|cffffffff|Hitem:5477:0:0:0:0:0:0:0:10|h[Похлебка из долгонога]|h|r",
-                    name = "Похлебка из долгонога",
-                    count = 43,
-                },
-                {
                     link = "|cffffffff|Hitem:5479:0:0:0:0:0:0:0:10|h[Хрустящий хвост ящерицы]|h|r",
                     name = "Хрустящий хвост ящерицы",
                     count = 125,
@@ -8795,8 +8790,13 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797591656,
+            last_update = 1797679138,
             items = {
+                {
+                    link = "|cffffffff|Hitem:5477:0:0:0:0:0:0:0:10|h[Похлебка из долгонога]|h|r",
+                    name = "Похлебка из долгонога",
+                    count = 21,
+                },
             },
         },
     },
