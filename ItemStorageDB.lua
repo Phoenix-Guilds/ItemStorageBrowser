@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797715567
+ItemStorageDB_LastUpdate = 1797715638
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6688,9 +6688,9 @@ ItemStorageDB = {
     {
         name = "Каменюшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 22:59:48",
+        updated_at = "2026-12-19 23:27:18",
         money = 1405311,
-        empty = 47,
+        empty = 46,
         location = "Оргриммар",
         items = {
             {
@@ -6756,7 +6756,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:11754:0:0:0:0:0:0:0:10|h[Черный алмаз]|h|r",
                 name = "Черный алмаз",
-                count = 29,
+                count = 66,
             },
             {
                 link = "|cff1eff00|Hitem:1206:0:0:0:0:0:0:0:10|h[Моховой агат]|h|r",
@@ -6836,7 +6836,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:36917:0:0:0:0:0:0:0:10|h[Кровавый камень]|h|r",
                 name = "Кровавый камень",
-                count = 25,
+                count = 26,
             },
             {
                 link = "|cff1eff00|Hitem:36920:0:0:0:0:0:0:0:10|h[Солнечный хрусталь]|h|r",
@@ -7025,7 +7025,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797713979,
+            last_update = 1797715605,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18335:0:0:0:0:0:0:0:10|h[Нетронутый черный алмаз]|h|r",
@@ -7085,7 +7085,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:11754:0:0:0:0:0:0:0:10|h[Черный алмаз]|h|r",
                     name = "Черный алмаз",
-                    count = 29,
+                    count = 50,
                 },
                 {
                     link = "|cff1eff00|Hitem:1206:0:0:0:0:0:0:0:10|h[Моховой агат]|h|r",
@@ -7165,7 +7165,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:36917:0:0:0:0:0:0:0:10|h[Кровавый камень]|h|r",
                     name = "Кровавый камень",
-                    count = 25,
+                    count = 26,
                 },
                 {
                     link = "|cff1eff00|Hitem:36920:0:0:0:0:0:0:0:10|h[Солнечный хрусталь]|h|r",
@@ -7270,12 +7270,17 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797713981,
+            last_update = 1797715631,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41611:0:0:0:0:0:0:0:10|h[Извечная поясная пряжка]|h|r",
                     name = "Извечная поясная пряжка",
                     count = 14,
+                },
+                {
+                    link = "|cff1eff00|Hitem:11754:0:0:0:0:0:0:0:10|h[Черный алмаз]|h|r",
+                    name = "Черный алмаз",
+                    count = 16,
                 },
                 {
                     link = "|cff1eff00|Hitem:41976:0:0:0:0:0:0:0:10|h[Титановая цепь для оружия]|h|r",
