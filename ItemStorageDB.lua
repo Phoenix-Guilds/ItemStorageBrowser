@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797718747
+ItemStorageDB_LastUpdate = 1797718793
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9303,7 +9303,7 @@ ItemStorageDB = {
     {
         name = "Медяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 23:26:07",
+        updated_at = "2026-12-20 00:19:53",
         money = 41967,
         empty = 98,
         location = "Оргриммар",
@@ -9461,12 +9461,12 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:36909:0:0:0:0:0:0:0:10|h[Кобальтовая руда]|h|r",
                 name = "Кобальтовая руда",
-                count = 128,
+                count = 191,
             },
             {
                 link = "|cffffffff|Hitem:36912:0:0:0:0:0:0:0:10|h[Саронитовая руда]|h|r",
                 name = "Саронитовая руда",
-                count = 4,
+                count = 6,
             },
             {
                 link = "|cffffffff|Hitem:36913:0:0:0:0:0:0:0:10|h[Слиток саронита]|h|r",
@@ -9495,7 +9495,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797715561,
+            last_update = 1797718785,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9650,12 +9650,12 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:36909:0:0:0:0:0:0:0:10|h[Кобальтовая руда]|h|r",
                     name = "Кобальтовая руда",
-                    count = 128,
+                    count = 191,
                 },
                 {
                     link = "|cffffffff|Hitem:36912:0:0:0:0:0:0:0:10|h[Саронитовая руда]|h|r",
                     name = "Саронитовая руда",
-                    count = 4,
+                    count = 6,
                 },
                 {
                     link = "|cffffffff|Hitem:36913:0:0:0:0:0:0:0:10|h[Слиток саронита]|h|r",
@@ -9685,7 +9685,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797715563,
+            last_update = 1797718789,
             items = {
             },
         },
