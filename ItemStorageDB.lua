@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797715792
+ItemStorageDB_LastUpdate = 1797715863
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -24828,9 +24828,9 @@ ItemStorageDB = {
     {
         name = "Ювелирная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 20:39:37",
+        updated_at = "2026-12-19 23:31:03",
         money = 194111,
-        empty = 73,
+        empty = 71,
         location = "Оргриммар",
         items = {
             {
@@ -25219,9 +25219,19 @@ ItemStorageDB = {
                 count = 1,
             },
             {
+                link = "|cffa335ee|Hitem:14557:0:0:0:0:0:0:0:10|h[Львиный Рог Штормграда]|h|r",
+                name = "Львиный Рог Штормграда",
+                count = 1,
+            },
+            {
                 link = "|cffa335ee|Hitem:1980:0:0:0:0:0:0:0:10|h[Кольцо нижнего мира]|h|r",
                 name = "Кольцо нижнего мира",
                 count = 2,
+            },
+            {
+                link = "|cffa335ee|Hitem:2246:0:0:0:0:0:0:0:10|h[Перстень клеврета]|h|r",
+                name = "Перстень клеврета",
+                count = 1,
             },
             {
                 link = "|cffa335ee|Hitem:833:0:0:0:0:0:0:0:10|h[Жизнекамень]|h|r",
@@ -25235,7 +25245,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797705526,
+            last_update = 1797715841,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -25503,6 +25513,11 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
+                    link = "|cffa335ee|Hitem:2246:0:0:0:0:0:0:0:10|h[Перстень клеврета]|h|r",
+                    name = "Перстень клеврета",
+                    count = 1,
+                },
+                {
                     link = "|cffa335ee|Hitem:942:0:0:0:0:0:0:0:10|h[Кольцо заморозки]|h|r",
                     name = "Кольцо заморозки",
                     count = 2,
@@ -25510,7 +25525,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797705566,
+            last_update = 1797715844,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
@@ -25635,6 +25650,11 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:1443:0:0:0:0:0:0:0:10|h[Изукрашенный амулет Кайнвин]|h|r",
                     name = "Изукрашенный амулет Кайнвин",
+                    count = 1,
+                },
+                {
+                    link = "|cffa335ee|Hitem:14557:0:0:0:0:0:0:0:10|h[Львиный Рог Штормграда]|h|r",
+                    name = "Львиный Рог Штормграда",
                     count = 1,
                 },
                 {
