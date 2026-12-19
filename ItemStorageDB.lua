@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797635935
+ItemStorageDB_LastUpdate = 1797638421
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9233,9 +9233,9 @@ ItemStorageDB = {
     {
         name = "Медяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 22:52:49",
+        updated_at = "2026-12-19 02:00:21",
         money = 41967,
-        empty = 94,
+        empty = 99,
         location = "Оргриммар",
         items = {
             {
@@ -9406,7 +9406,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3858:0:0:0:0:0:0:0:10|h[Мифриловая руда]|h|r",
                 name = "Мифриловая руда",
-                count = 556,
+                count = 256,
             },
             {
                 link = "|cffffffff|Hitem:3859:0:0:0:0:0:0:0:10|h[Стальной слиток]|h|r",
@@ -9420,7 +9420,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797627162,
+            last_update = 1797638377,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9590,7 +9590,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3858:0:0:0:0:0:0:0:10|h[Мифриловая руда]|h|r",
                     name = "Мифриловая руда",
-                    count = 556,
+                    count = 254,
                 },
                 {
                     link = "|cffffffff|Hitem:3859:0:0:0:0:0:0:0:10|h[Стальной слиток]|h|r",
@@ -9605,8 +9605,13 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797627163,
+            last_update = 1797638386,
             items = {
+                {
+                    link = "|cffffffff|Hitem:3858:0:0:0:0:0:0:0:10|h[Мифриловая руда]|h|r",
+                    name = "Мифриловая руда",
+                    count = 2,
+                },
             },
         },
     },
