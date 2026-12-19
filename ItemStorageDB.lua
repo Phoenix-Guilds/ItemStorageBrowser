@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797716131
+ItemStorageDB_LastUpdate = 1797716150
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13743,9 +13743,9 @@ ItemStorageDB = {
     {
         name = "Пуляша",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 21:57:40",
+        updated_at = "2026-12-19 23:35:50",
         money = 13104,
-        empty = 59,
+        empty = 58,
         location = "Оргриммар",
         items = {
             {
@@ -13906,7 +13906,7 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:2825:0:0:0:0:0:0:0:10|h[Лук Жгучих Стрел]|h|r",
                 name = "Лук Жгучих Стрел",
-                count = 3,
+                count = 4,
             },
             {
                 link = "|cffffffff|Hitem:4405:0:0:0:0:0:0:0:10|h[Кустарный прицел]|h|r",
@@ -14050,7 +14050,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797710252,
+            last_update = 1797715898,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11630:0:0:0:0:0:0:0:10|h[Каменноосколочная беспатронная пуля]|h|r",
@@ -14086,6 +14086,11 @@ ItemStorageDB = {
                     link = "|cff1eff00|Hitem:23772:0:0:0:0:0:0:0:10|h[Патроны из оскверненного железа]|h|r",
                     name = "Патроны из оскверненного железа",
                     count = 16495,
+                },
+                {
+                    link = "|cffa335ee|Hitem:2825:0:0:0:0:0:0:0:10|h[Лук Жгучих Стрел]|h|r",
+                    name = "Лук Жгучих Стрел",
+                    count = 1,
                 },
                 {
                     link = "|cffffffff|Hitem:4405:0:0:0:0:0:0:0:10|h[Кустарный прицел]|h|r",
