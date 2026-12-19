@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797713229
+ItemStorageDB_LastUpdate = 1797713459
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20123,9 +20123,9 @@ ItemStorageDB = {
     {
         name = "Тканюшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 21:58:49",
+        updated_at = "2026-12-19 22:50:59",
         money = 312642,
-        empty = 152,
+        empty = 156,
         location = "Оргриммар",
         items = {
             {
@@ -20181,7 +20181,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2592:0:0:0:0:0:0:0:10|h[Шерсть]|h|r",
                 name = "Шерсть",
-                count = 99,
+                count = 39,
             },
             {
                 link = "|cffffffff|Hitem:2996:0:0:0:0:0:0:0:10|h[Рулон льняной ткани]|h|r",
@@ -20191,7 +20191,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2997:0:0:0:0:0:0:0:10|h[Рулон шерсти]|h|r",
                 name = "Рулон шерсти",
-                count = 784,
+                count = 634,
             },
             {
                 link = "|cffffffff|Hitem:3182:0:0:0:0:0:0:0:10|h[Паутина]|h|r",
@@ -20250,7 +20250,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797710297,
+            last_update = 1797713387,
             items = {
                 {
                     link = "|cff1eff00|Hitem:21842:0:0:0:0:0:0:0:10|h[Рулон прочной ткани Пустоты]|h|r",
@@ -20295,7 +20295,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2592:0:0:0:0:0:0:0:10|h[Шерсть]|h|r",
                     name = "Шерсть",
-                    count = 99,
+                    count = 39,
                 },
                 {
                     link = "|cffffffff|Hitem:2996:0:0:0:0:0:0:0:10|h[Рулон льняной ткани]|h|r",
@@ -20305,7 +20305,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2997:0:0:0:0:0:0:0:10|h[Рулон шерсти]|h|r",
                     name = "Рулон шерсти",
-                    count = 784,
+                    count = 634,
                 },
                 {
                     link = "|cffffffff|Hitem:3182:0:0:0:0:0:0:0:10|h[Паутина]|h|r",
@@ -20365,7 +20365,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797710325,
+            last_update = 1797713450,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41601:0:0:0:0:0:0:0:10|h[Сияющая чародейская нить]|h|r",
