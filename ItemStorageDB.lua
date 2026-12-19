@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797679153
+ItemStorageDB_LastUpdate = 1797680527
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6602,8 +6602,8 @@ ItemStorageDB = {
     },
     {
         name = "Каменюшка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 14:45:26",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-19 13:42:07",
         money = 761001,
         empty = 0,
         location = "Оргриммар",
@@ -6866,7 +6866,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2863:0:0:0:0:0:0:0:10|h[Зернистое точило]|h|r",
                 name = "Зернистое точило",
-                count = 36,
+                count = 21,
             },
             {
                 link = "|cffffffff|Hitem:2871:0:0:0:0:0:0:0:10|h[Тяжелое точило]|h|r",
@@ -6940,7 +6940,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797594317,
+            last_update = 1797680434,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23436:0:0:0:0:0:0:0:10|h[Животворный рубин]|h|r",
@@ -7180,7 +7180,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797594321,
+            last_update = 1797680510,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18335:0:0:0:0:0:0:0:10|h[Нетронутый черный алмаз]|h|r",
@@ -7310,7 +7310,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2863:0:0:0:0:0:0:0:10|h[Зернистое точило]|h|r",
                     name = "Зернистое точило",
-                    count = 36,
+                    count = 21,
                 },
                 {
                     link = "|cffffffff|Hitem:2871:0:0:0:0:0:0:0:10|h[Тяжелое точило]|h|r",
