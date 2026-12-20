@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797773265
+ItemStorageDB_LastUpdate = 1797773512
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6718,9 +6718,9 @@ ItemStorageDB = {
     {
         name = "Каменюшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 00:20:22",
+        updated_at = "2026-12-20 15:31:52",
         money = 1405311,
-        empty = 46,
+        empty = 47,
         location = "Оргриммар",
         items = {
             {
@@ -6866,32 +6866,27 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:36917:0:0:0:0:0:0:0:10|h[Кровавый камень]|h|r",
                 name = "Кровавый камень",
-                count = 26,
+                count = 14,
             },
             {
                 link = "|cff1eff00|Hitem:36920:0:0:0:0:0:0:0:10|h[Солнечный хрусталь]|h|r",
                 name = "Солнечный хрусталь",
-                count = 25,
-            },
-            {
-                link = "|cff1eff00|Hitem:36923:0:0:0:0:0:0:0:10|h[Кальцедоний]|h|r",
-                name = "Кальцедоний",
-                count = 12,
+                count = 13,
             },
             {
                 link = "|cff1eff00|Hitem:36926:0:0:0:0:0:0:0:10|h[Сумрачный кристалл]|h|r",
                 name = "Сумрачный кристалл",
-                count = 35,
+                count = 23,
             },
             {
                 link = "|cff1eff00|Hitem:36929:0:0:0:0:0:0:0:10|h[Огромный цитрин]|h|r",
                 name = "Огромный цитрин",
-                count = 22,
+                count = 10,
             },
             {
                 link = "|cff1eff00|Hitem:36932:0:0:0:0:0:0:0:10|h[Темный нефрит]|h|r",
                 name = "Темный нефрит",
-                count = 16,
+                count = 4,
             },
             {
                 link = "|cff1eff00|Hitem:3864:0:0:0:0:0:0:0:10|h[Цитрин]|h|r",
@@ -7055,7 +7050,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797718816,
+            last_update = 1797773359,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18335:0:0:0:0:0:0:0:10|h[Нетронутый черный алмаз]|h|r",
@@ -7195,32 +7190,27 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:36917:0:0:0:0:0:0:0:10|h[Кровавый камень]|h|r",
                     name = "Кровавый камень",
-                    count = 26,
+                    count = 14,
                 },
                 {
                     link = "|cff1eff00|Hitem:36920:0:0:0:0:0:0:0:10|h[Солнечный хрусталь]|h|r",
                     name = "Солнечный хрусталь",
-                    count = 25,
-                },
-                {
-                    link = "|cff1eff00|Hitem:36923:0:0:0:0:0:0:0:10|h[Кальцедоний]|h|r",
-                    name = "Кальцедоний",
-                    count = 12,
+                    count = 13,
                 },
                 {
                     link = "|cff1eff00|Hitem:36926:0:0:0:0:0:0:0:10|h[Сумрачный кристалл]|h|r",
                     name = "Сумрачный кристалл",
-                    count = 35,
+                    count = 23,
                 },
                 {
                     link = "|cff1eff00|Hitem:36929:0:0:0:0:0:0:0:10|h[Огромный цитрин]|h|r",
                     name = "Огромный цитрин",
-                    count = 22,
+                    count = 10,
                 },
                 {
                     link = "|cff1eff00|Hitem:36932:0:0:0:0:0:0:0:10|h[Темный нефрит]|h|r",
                     name = "Темный нефрит",
-                    count = 16,
+                    count = 4,
                 },
                 {
                     link = "|cff1eff00|Hitem:3864:0:0:0:0:0:0:0:10|h[Цитрин]|h|r",
@@ -7300,7 +7290,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797718818,
+            last_update = 1797773401,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41611:0:0:0:0:0:0:0:10|h[Извечная поясная пряжка]|h|r",
