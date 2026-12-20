@@ -1,11 +1,11 @@
-ItemStorageDB_LastUpdate = 1797774388
+ItemStorageDB_LastUpdate = 1797774456
 ItemStorageDB = {
     {
         name = "Бумажная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 15:27:45",
+        updated_at = "2026-12-20 15:47:36",
         money = 339404,
-        empty = 89,
+        empty = 88,
         location = "Оргриммар",
         items = {
             {
@@ -774,6 +774,11 @@ ItemStorageDB = {
                 count = 5,
             },
             {
+                link = "|cffffffff|Hitem:43364:0:0:0:0:0:0:0:10|h[Символ замедленного падения]|h|r",
+                name = "Символ замедленного падения",
+                count = 10,
+            },
+            {
                 link = "|cffffffff|Hitem:43365:0:0:0:0:0:0:0:10|h[Символ благословения королей]|h|r",
                 name = "Символ благословения королей",
                 count = 6,
@@ -1265,7 +1270,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797773245,
+            last_update = 1797774445,
             items = {
                 {
                     link = "|cffffffff|Hitem:40896:0:0:0:0:0:0:0:10|h[Символ неистового восстановления]|h|r",
@@ -2028,6 +2033,11 @@ ItemStorageDB = {
                     count = 5,
                 },
                 {
+                    link = "|cffffffff|Hitem:43364:0:0:0:0:0:0:0:10|h[Символ замедленного падения]|h|r",
+                    name = "Символ замедленного падения",
+                    count = 10,
+                },
+                {
                     link = "|cffffffff|Hitem:43365:0:0:0:0:0:0:0:10|h[Символ благословения королей]|h|r",
                     name = "Символ благословения королей",
                     count = 6,
@@ -2520,7 +2530,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797773254,
+            last_update = 1797774448,
             items = {
                 {
                     link = "|cff1eff00|Hitem:45912:0:0:0:0:0:0:0:10|h[Книга познания символов]|h|r",
