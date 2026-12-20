@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797782620
+ItemStorageDB_LastUpdate = 1797783204
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20108,9 +20108,9 @@ ItemStorageDB = {
     {
         name = "Травяная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 00:16:59",
+        updated_at = "2026-12-20 18:13:24",
         money = 475064,
-        empty = 106,
+        empty = 107,
         location = "Оргриммар",
         items = {
             {
@@ -20161,7 +20161,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:22785:0:0:0:0:0:0:0:10|h[Сквернопля]|h|r",
                 name = "Сквернопля",
-                count = 144,
+                count = 124,
             },
             {
                 link = "|cffffffff|Hitem:22786:0:0:0:0:0:0:0:10|h[Сияние грез]|h|r",
@@ -20171,7 +20171,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:22787:0:0:0:0:0:0:0:10|h[Кисейница]|h|r",
                 name = "Кисейница",
-                count = 64,
+                count = 24,
             },
             {
                 link = "|cffffffff|Hitem:22789:0:0:0:0:0:0:0:10|h[Терошишка]|h|r",
@@ -20380,7 +20380,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797718611,
+            last_update = 1797782795,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -20425,7 +20425,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:22785:0:0:0:0:0:0:0:10|h[Сквернопля]|h|r",
                     name = "Сквернопля",
-                    count = 144,
+                    count = 124,
                 },
                 {
                     link = "|cffffffff|Hitem:22786:0:0:0:0:0:0:0:10|h[Сияние грез]|h|r",
@@ -20435,7 +20435,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:22787:0:0:0:0:0:0:0:10|h[Кисейница]|h|r",
                     name = "Кисейница",
-                    count = 64,
+                    count = 24,
                 },
                 {
                     link = "|cffffffff|Hitem:22789:0:0:0:0:0:0:0:10|h[Терошишка]|h|r",
@@ -20620,7 +20620,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797718614,
+            last_update = 1797782805,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
