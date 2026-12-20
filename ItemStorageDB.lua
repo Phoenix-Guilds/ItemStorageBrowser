@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797787364
+ItemStorageDB_LastUpdate = 1797787413
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 15:37:31",
+        updated_at = "2026-12-20 19:23:33",
         money = 72710,
-        empty = 61,
+        empty = 62,
         location = "Оргриммар",
         items = {
             {
@@ -2866,7 +2866,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:2256:0:0:0:0:0:0:0:10|h[Скелетная дубина]|h|r",
                 name = "Скелетная дубина",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:2299:0:0:0:0:0:0:0:10|h[Горящая секира]|h|r",
@@ -3165,7 +3165,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797773782,
+            last_update = 1797787392,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3420,7 +3420,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:2256:0:0:0:0:0:0:0:10|h[Скелетная дубина]|h|r",
                     name = "Скелетная дубина",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:2299:0:0:0:0:0:0:0:10|h[Горящая секира]|h|r",
@@ -3665,7 +3665,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797773843,
+            last_update = 1797787402,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
