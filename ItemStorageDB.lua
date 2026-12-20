@@ -1,9 +1,9 @@
-ItemStorageDB_LastUpdate = 1797787413
+ItemStorageDB_LastUpdate = 1797787577
 ItemStorageDB = {
     {
         name = "Бумажная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 18:28:22",
+        updated_at = "2026-12-20 19:26:17",
         money = 339404,
         empty = 88,
         location = "Оргриммар",
@@ -46,7 +46,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:40903:0:0:0:0:0:0:0:10|h[Символ глубокой раны]|h|r",
                 name = "Символ глубокой раны",
-                count = 4,
+                count = 3,
             },
             {
                 link = "|cffffffff|Hitem:40906:0:0:0:0:0:0:0:10|h[Символ быстрого восстановления]|h|r",
@@ -1091,7 +1091,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:45733:0:0:0:0:0:0:0:10|h[Символ взрывной ловушки]|h|r",
                 name = "Символ взрывной ловушки",
-                count = 3,
+                count = 2,
             },
             {
                 link = "|cffffffff|Hitem:45734:0:0:0:0:0:0:0:10|h[Символ дезориентирующего выстрела]|h|r",
@@ -1270,7 +1270,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797784071,
+            last_update = 1797787528,
             items = {
                 {
                     link = "|cffffffff|Hitem:40896:0:0:0:0:0:0:0:10|h[Символ неистового восстановления]|h|r",
@@ -1305,7 +1305,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:40903:0:0:0:0:0:0:0:10|h[Символ глубокой раны]|h|r",
                     name = "Символ глубокой раны",
-                    count = 4,
+                    count = 3,
                 },
                 {
                     link = "|cffffffff|Hitem:40906:0:0:0:0:0:0:0:10|h[Символ быстрого восстановления]|h|r",
@@ -2350,7 +2350,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:45733:0:0:0:0:0:0:0:10|h[Символ взрывной ловушки]|h|r",
                     name = "Символ взрывной ловушки",
-                    count = 3,
+                    count = 2,
                 },
                 {
                     link = "|cffffffff|Hitem:45734:0:0:0:0:0:0:0:10|h[Символ дезориентирующего выстрела]|h|r",
@@ -2530,7 +2530,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797784092,
+            last_update = 1797787554,
             items = {
                 {
                     link = "|cff1eff00|Hitem:45912:0:0:0:0:0:0:0:10|h[Книга познания символов]|h|r",
