@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797787192
+ItemStorageDB_LastUpdate = 1797787250
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17933,9 +17933,9 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 23:08:48",
+        updated_at = "2026-12-20 19:20:50",
         money = 28852,
-        empty = 90,
+        empty = 91,
         location = "Оргриммар",
         items = {
             {
@@ -18302,11 +18302,6 @@ ItemStorageDB = {
                 link = "|cff1eff00|Hitem:3313:1892:0:0:0:0:0:0:10|h[Парадная кожаная портупея]|h|r",
                 name = "Парадная кожаная портупея",
                 count = 2,
-            },
-            {
-                link = "|cff1eff00|Hitem:3645:0:0:0:0:0:0:0:10|h[Манжеты Провидца]|h|r",
-                name = "Манжеты Провидца",
-                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:3652:0:0:0:0:0:0:0:10|h[Охотничий кулачный щит]|h|r",
@@ -18700,7 +18695,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797714510,
+            last_update = 1797787233,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10401:927:0:0:0:0:0:0:10|h[Черненые перчатки Братства Справедливости]|h|r",
@@ -19145,7 +19140,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797714521,
+            last_update = 1797787244,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
@@ -19280,11 +19275,6 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:3199:20319:0:0:0:0:851:0:10|h[Грозный Убийца со знаком орла]|h|r",
                     name = "Грозный Убийца со знаком орла",
-                    count = 1,
-                },
-                {
-                    link = "|cff1eff00|Hitem:3645:0:0:0:0:0:0:0:10|h[Манжеты Провидца]|h|r",
-                    name = "Манжеты Провидца",
                     count = 1,
                 },
                 {
