@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797773851
+ItemStorageDB_LastUpdate = 1797773983
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22783,10 +22783,10 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 00:22:10",
+        updated_at = "2026-12-20 15:39:43",
         money = 173936,
-        empty = 42,
-        location = "",
+        empty = 43,
+        location = "Оргриммар",
         items = {
             {
                 link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
@@ -23072,11 +23072,6 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:13130:0:0:0:0:0:0:0:10|h[Набедренники Ветрокрылых]|h|r",
                 name = "Набедренники Ветрокрылых",
                 count = 2,
-            },
-            {
-                link = "|cff0070dd|Hitem:13131:0:0:0:0:0:0:0:10|h[Искрящееся оплечье]|h|r",
-                name = "Искрящееся оплечье",
-                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13132:0:0:0:0:0:0:0:10|h[Скелетные наплечники]|h|r",
@@ -23465,7 +23460,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797718848,
+            last_update = 1797773885,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -24000,7 +23995,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797718865,
+            last_update = 1797773895,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
@@ -24071,11 +24066,6 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:13129:0:0:0:0:0:0:0:10|h[Поножи Огненной Гривы]|h|r",
                     name = "Поножи Огненной Гривы",
                     count = 2,
-                },
-                {
-                    link = "|cff0070dd|Hitem:13131:0:0:0:0:0:0:0:10|h[Искрящееся оплечье]|h|r",
-                    name = "Искрящееся оплечье",
-                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13135:0:0:0:0:0:0:0:10|h[Властные боевые наручи]|h|r",
