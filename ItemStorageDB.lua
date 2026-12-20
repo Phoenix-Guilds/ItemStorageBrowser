@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797785923
+ItemStorageDB_LastUpdate = 1797786007
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -5698,9 +5698,9 @@ ItemStorageDB = {
     {
         name = "Извечка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 18:53:45",
+        updated_at = "2026-12-20 19:00:07",
         money = 899680,
-        empty = 68,
+        empty = 69,
         location = "Оргриммар",
         items = {
             {
@@ -5821,7 +5821,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:5500:0:0:0:0:0:0:0:10|h[Радужная жемчужина]|h|r",
                 name = "Радужная жемчужина",
-                count = 52,
+                count = 50,
             },
             {
                 link = "|cff1eff00|Hitem:7076:0:0:0:0:0:0:0:10|h[Субстанция Земли]|h|r",
@@ -6225,7 +6225,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797785617,
+            last_update = 1797785967,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
@@ -6260,7 +6260,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:5500:0:0:0:0:0:0:0:10|h[Радужная жемчужина]|h|r",
                     name = "Радужная жемчужина",
-                    count = 52,
+                    count = 50,
                 },
                 {
                     link = "|cff1eff00|Hitem:7971:0:0:0:0:0:0:0:10|h[Черная жемчужина]|h|r",
