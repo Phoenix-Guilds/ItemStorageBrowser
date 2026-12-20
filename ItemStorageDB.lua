@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797774190
+ItemStorageDB_LastUpdate = 1797774320
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6718,9 +6718,9 @@ ItemStorageDB = {
     {
         name = "Каменюшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 15:31:52",
+        updated_at = "2026-12-20 15:45:20",
         money = 1405311,
-        empty = 47,
+        empty = 41,
         location = "Оргриммар",
         items = {
             {
@@ -6866,27 +6866,32 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:36917:0:0:0:0:0:0:0:10|h[Кровавый камень]|h|r",
                 name = "Кровавый камень",
-                count = 14,
+                count = 22,
             },
             {
                 link = "|cff1eff00|Hitem:36920:0:0:0:0:0:0:0:10|h[Солнечный хрусталь]|h|r",
                 name = "Солнечный хрусталь",
-                count = 13,
+                count = 21,
+            },
+            {
+                link = "|cff1eff00|Hitem:36923:0:0:0:0:0:0:0:10|h[Кальцедоний]|h|r",
+                name = "Кальцедоний",
+                count = 8,
             },
             {
                 link = "|cff1eff00|Hitem:36926:0:0:0:0:0:0:0:10|h[Сумрачный кристалл]|h|r",
                 name = "Сумрачный кристалл",
-                count = 23,
+                count = 32,
             },
             {
                 link = "|cff1eff00|Hitem:36929:0:0:0:0:0:0:0:10|h[Огромный цитрин]|h|r",
                 name = "Огромный цитрин",
-                count = 10,
+                count = 18,
             },
             {
                 link = "|cff1eff00|Hitem:36932:0:0:0:0:0:0:0:10|h[Темный нефрит]|h|r",
                 name = "Темный нефрит",
-                count = 4,
+                count = 12,
             },
             {
                 link = "|cff1eff00|Hitem:3864:0:0:0:0:0:0:0:10|h[Цитрин]|h|r",
@@ -6956,17 +6961,17 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2835:0:0:0:0:0:0:0:10|h[Грубый камень]|h|r",
                 name = "Грубый камень",
-                count = 250,
+                count = 334,
             },
             {
                 link = "|cffffffff|Hitem:2836:0:0:0:0:0:0:0:10|h[Необработанный камень]|h|r",
                 name = "Необработанный камень",
-                count = 150,
+                count = 224,
             },
             {
                 link = "|cffffffff|Hitem:2838:0:0:0:0:0:0:0:10|h[Тяжелый камень]|h|r",
                 name = "Тяжелый камень",
-                count = 350,
+                count = 355,
             },
             {
                 link = "|cffffffff|Hitem:2862:0:0:0:0:0:0:0:10|h[Грубое точило]|h|r",
@@ -7001,7 +7006,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3470:0:0:0:0:0:0:0:10|h[Грубый шлифовальный камень]|h|r",
                 name = "Грубый шлифовальный камень",
-                count = 129,
+                count = 149,
             },
             {
                 link = "|cffffffff|Hitem:3478:0:0:0:0:0:0:0:10|h[Зернистый шлифовальный камень]|h|r",
@@ -7050,7 +7055,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797773359,
+            last_update = 1797774310,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18335:0:0:0:0:0:0:0:10|h[Нетронутый черный алмаз]|h|r",
@@ -7110,7 +7115,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:11754:0:0:0:0:0:0:0:10|h[Черный алмаз]|h|r",
                     name = "Черный алмаз",
-                    count = 50,
+                    count = 66,
                 },
                 {
                     link = "|cff1eff00|Hitem:1206:0:0:0:0:0:0:0:10|h[Моховой агат]|h|r",
@@ -7190,27 +7195,32 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:36917:0:0:0:0:0:0:0:10|h[Кровавый камень]|h|r",
                     name = "Кровавый камень",
-                    count = 14,
+                    count = 22,
                 },
                 {
                     link = "|cff1eff00|Hitem:36920:0:0:0:0:0:0:0:10|h[Солнечный хрусталь]|h|r",
                     name = "Солнечный хрусталь",
-                    count = 13,
+                    count = 21,
+                },
+                {
+                    link = "|cff1eff00|Hitem:36923:0:0:0:0:0:0:0:10|h[Кальцедоний]|h|r",
+                    name = "Кальцедоний",
+                    count = 8,
                 },
                 {
                     link = "|cff1eff00|Hitem:36926:0:0:0:0:0:0:0:10|h[Сумрачный кристалл]|h|r",
                     name = "Сумрачный кристалл",
-                    count = 23,
+                    count = 32,
                 },
                 {
                     link = "|cff1eff00|Hitem:36929:0:0:0:0:0:0:0:10|h[Огромный цитрин]|h|r",
                     name = "Огромный цитрин",
-                    count = 10,
+                    count = 18,
                 },
                 {
                     link = "|cff1eff00|Hitem:36932:0:0:0:0:0:0:0:10|h[Темный нефрит]|h|r",
                     name = "Темный нефрит",
-                    count = 4,
+                    count = 12,
                 },
                 {
                     link = "|cff1eff00|Hitem:3864:0:0:0:0:0:0:0:10|h[Цитрин]|h|r",
@@ -7250,7 +7260,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2835:0:0:0:0:0:0:0:10|h[Грубый камень]|h|r",
                     name = "Грубый камень",
-                    count = 250,
+                    count = 200,
                 },
                 {
                     link = "|cffffffff|Hitem:2836:0:0:0:0:0:0:0:10|h[Необработанный камень]|h|r",
@@ -7265,7 +7275,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3470:0:0:0:0:0:0:0:10|h[Грубый шлифовальный камень]|h|r",
                     name = "Грубый шлифовальный камень",
-                    count = 129,
+                    count = 149,
                 },
                 {
                     link = "|cffffffff|Hitem:3478:0:0:0:0:0:0:0:10|h[Зернистый шлифовальный камень]|h|r",
@@ -7290,17 +7300,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797773401,
+            last_update = 1797774313,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41611:0:0:0:0:0:0:0:10|h[Извечная поясная пряжка]|h|r",
                     name = "Извечная поясная пряжка",
                     count = 14,
-                },
-                {
-                    link = "|cff1eff00|Hitem:11754:0:0:0:0:0:0:0:10|h[Черный алмаз]|h|r",
-                    name = "Черный алмаз",
-                    count = 16,
                 },
                 {
                     link = "|cff1eff00|Hitem:41976:0:0:0:0:0:0:0:10|h[Титановая цепь для оружия]|h|r",
@@ -7331,6 +7336,21 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:12643:0:0:0:0:0:0:0:10|h[Массивное грузило]|h|r",
                     name = "Массивное грузило",
                     count = 9,
+                },
+                {
+                    link = "|cffffffff|Hitem:2835:0:0:0:0:0:0:0:10|h[Грубый камень]|h|r",
+                    name = "Грубый камень",
+                    count = 134,
+                },
+                {
+                    link = "|cffffffff|Hitem:2836:0:0:0:0:0:0:0:10|h[Необработанный камень]|h|r",
+                    name = "Необработанный камень",
+                    count = 74,
+                },
+                {
+                    link = "|cffffffff|Hitem:2838:0:0:0:0:0:0:0:10|h[Тяжелый камень]|h|r",
+                    name = "Тяжелый камень",
+                    count = 5,
                 },
                 {
                     link = "|cffffffff|Hitem:2862:0:0:0:0:0:0:0:10|h[Грубое точило]|h|r",
