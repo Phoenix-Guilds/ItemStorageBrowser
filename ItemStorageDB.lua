@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797782417
+ItemStorageDB_LastUpdate = 1797782620
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9713,9 +9713,9 @@ ItemStorageDB = {
     {
         name = "Мензурочка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 00:14:04",
+        updated_at = "2026-12-20 18:03:40",
         money = 168636,
-        empty = 57,
+        empty = 56,
         location = "Оргриммар",
         items = {
             {
@@ -9771,7 +9771,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:13453:0:0:0:0:0:0:0:10|h[Эликсир грубой силы]|h|r",
                 name = "Эликсир грубой силы",
-                count = 82,
+                count = 67,
             },
             {
                 link = "|cffffffff|Hitem:13454:0:0:0:0:0:0:0:10|h[Сильный чародейский эликсир]|h|r",
@@ -9791,7 +9791,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:1710:0:0:0:0:0:0:0:10|h[Средний флакон с лечебным зельем]|h|r",
                 name = "Средний флакон с лечебным зельем",
-                count = 122,
+                count = 139,
             },
             {
                 link = "|cffffffff|Hitem:18294:0:0:0:0:0:0:0:10|h[Сильный эликсир подводного дыхания]|h|r",
@@ -10079,6 +10079,11 @@ ItemStorageDB = {
                 count = 22,
             },
             {
+                link = "|cffffffff|Hitem:8949:0:0:0:0:0:0:0:10|h[Эликсир ловкости]|h|r",
+                name = "Эликсир ловкости",
+                count = 6,
+            },
+            {
                 link = "|cffffffff|Hitem:9030:0:0:0:0:0:0:0:10|h[Приводящее в сознание зелье]|h|r",
                 name = "Приводящее в сознание зелье",
                 count = 2,
@@ -10130,7 +10135,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797718057,
+            last_update = 1797782614,
             items = {
                 {
                     link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -10160,7 +10165,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:13453:0:0:0:0:0:0:0:10|h[Эликсир грубой силы]|h|r",
                     name = "Эликсир грубой силы",
-                    count = 82,
+                    count = 67,
                 },
                 {
                     link = "|cffffffff|Hitem:13454:0:0:0:0:0:0:0:10|h[Сильный чародейский эликсир]|h|r",
@@ -10383,6 +10388,11 @@ ItemStorageDB = {
                     count = 22,
                 },
                 {
+                    link = "|cffffffff|Hitem:8949:0:0:0:0:0:0:0:10|h[Эликсир ловкости]|h|r",
+                    name = "Эликсир ловкости",
+                    count = 6,
+                },
+                {
                     link = "|cffffffff|Hitem:9030:0:0:0:0:0:0:0:10|h[Приводящее в сознание зелье]|h|r",
                     name = "Приводящее в сознание зелье",
                     count = 2,
@@ -10430,7 +10440,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797718439,
+            last_update = 1797782616,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
@@ -10460,7 +10470,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:1710:0:0:0:0:0:0:0:10|h[Средний флакон с лечебным зельем]|h|r",
                     name = "Средний флакон с лечебным зельем",
-                    count = 122,
+                    count = 139,
                 },
                 {
                     link = "|cffffffff|Hitem:22829:0:0:0:0:0:0:0:10|h[Гигантский флакон с лечебным зельем]|h|r",
