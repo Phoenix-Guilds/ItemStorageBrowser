@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797785587
+ItemStorageDB_LastUpdate = 1797785625
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -5698,7 +5698,7 @@ ItemStorageDB = {
     {
         name = "Извечка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 17:44:12",
+        updated_at = "2026-12-20 18:53:45",
         money = 899680,
         empty = 68,
         location = "Оргриммар",
@@ -5981,11 +5981,11 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:9262:0:0:0:0:0:0:0:10|h[Черный купорос]|h|r",
                 name = "Черный купорос",
-                count = 114,
+                count = 115,
             },
         },
         bank = {
-            last_update = 1797781428,
+            last_update = 1797785615,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31079:0:0:0:0:0:0:0:10|h[Переменчивый адамантит]|h|r",
@@ -6225,7 +6225,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797781435,
+            last_update = 1797785617,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
@@ -6270,7 +6270,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:9262:0:0:0:0:0:0:0:10|h[Черный купорос]|h|r",
                     name = "Черный купорос",
-                    count = 114,
+                    count = 115,
                 },
             },
         },
