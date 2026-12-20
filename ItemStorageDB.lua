@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797797230
+ItemStorageDB_LastUpdate = 1797799298
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -7433,9 +7433,9 @@ ItemStorageDB = {
     {
         name = "Карточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 23:35:12",
+        updated_at = "2026-12-20 22:41:38",
         money = 374282,
-        empty = 149,
+        empty = 150,
         location = "Оргриммар",
         items = {
             {
@@ -7571,7 +7571,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:37164:0:0:0:0:0:0:0:10|h[Колода Мечей]|h|r",
                 name = "Колода Мечей",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:44148:0:0:0:0:0:0:0:10|h[Колода Магов]|h|r",
@@ -7780,12 +7780,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797629500,
+            last_update = 1797799272,
             items = {
                 {
                     link = "|cff0070dd|Hitem:37164:0:0:0:0:0:0:0:10|h[Колода Мечей]|h|r",
                     name = "Колода Мечей",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:44148:0:0:0:0:0:0:0:10|h[Колода Магов]|h|r",
