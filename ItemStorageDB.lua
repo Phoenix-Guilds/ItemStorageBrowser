@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797787250
+ItemStorageDB_LastUpdate = 1797787364
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17933,9 +17933,9 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 19:20:50",
+        updated_at = "2026-12-20 19:22:44",
         money = 28852,
-        empty = 91,
+        empty = 92,
         location = "Оргриммар",
         items = {
             {
@@ -18454,11 +18454,6 @@ ItemStorageDB = {
                 count = 1,
             },
             {
-                link = "|cff1eff00|Hitem:4821:929:0:0:0:0:0:0:10|h[Медвежий кулачный щит]|h|r",
-                name = "Медвежий кулачный щит",
-                count = 1,
-            },
-            {
                 link = "|cff1eff00|Hitem:5069:0:0:0:0:0:0:0:10|h[Огненный жезл]|h|r",
                 name = "Огненный жезл",
                 count = 2,
@@ -18695,7 +18690,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797787233,
+            last_update = 1797787351,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10401:927:0:0:0:0:0:0:10|h[Черненые перчатки Братства Справедливости]|h|r",
@@ -18973,11 +18968,6 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cff1eff00|Hitem:4821:929:0:0:0:0:0:0:10|h[Медвежий кулачный щит]|h|r",
-                    name = "Медвежий кулачный щит",
-                    count = 1,
-                },
-                {
                     link = "|cff1eff00|Hitem:5069:0:0:0:0:0:0:0:10|h[Огненный жезл]|h|r",
                     name = "Огненный жезл",
                     count = 1,
@@ -19140,7 +19130,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797787244,
+            last_update = 1797787358,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
