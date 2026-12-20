@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797781452
+ItemStorageDB_LastUpdate = 1797782417
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -11038,7 +11038,7 @@ ItemStorageDB = {
     {
         name = "Мясушко",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 00:15:15",
+        updated_at = "2026-12-20 18:00:17",
         money = 193874,
         empty = 24,
         location = "Оргриммар",
@@ -11341,7 +11341,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:6889:0:0:0:0:0:0:0:10|h[Небольшое яйцо]|h|r",
                 name = "Небольшое яйцо",
-                count = 65,
+                count = 60,
             },
             {
                 link = "|cffffffff|Hitem:729:0:0:0:0:0:0:0:10|h[Жилистое мясо стервятника]|h|r",
@@ -11360,7 +11360,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797718499,
+            last_update = 1797782402,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11650,7 +11650,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797718501,
+            last_update = 1797782410,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
@@ -11780,7 +11780,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:6889:0:0:0:0:0:0:0:10|h[Небольшое яйцо]|h|r",
                     name = "Небольшое яйцо",
-                    count = 15,
+                    count = 10,
                 },
                 {
                     link = "|cffffffff|Hitem:7974:0:0:0:0:0:0:0:10|h[Острое мясо моллюска]|h|r",
