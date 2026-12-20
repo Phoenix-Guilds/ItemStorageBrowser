@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797788991
+ItemStorageDB_LastUpdate = 1797793837
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2577,10 +2577,10 @@ ItemStorageDB = {
     },
     {
         name = "Дробяшка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 19:23:33",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-20 22:10:37",
         money = 72710,
-        empty = 62,
+        empty = 63,
         location = "Оргриммар",
         items = {
             {
@@ -2991,7 +2991,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:935:0:0:0:0:0:0:0:10|h[Короткий меч Ночного Дозора]|h|r",
                 name = "Короткий меч Ночного Дозора",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:936:0:0:0:0:0:0:0:10|h[Полночная палица]|h|r",
@@ -3165,7 +3165,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797787392,
+            last_update = 1797793803,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12528:0:0:0:0:0:0:0:10|h[Чекан судьи]|h|r",
@@ -3535,7 +3535,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:935:0:0:0:0:0:0:0:10|h[Короткий меч Ночного Дозора]|h|r",
                     name = "Короткий меч Ночного Дозора",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:936:0:0:0:0:0:0:0:10|h[Полночная палица]|h|r",
@@ -3665,7 +3665,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797787402,
+            last_update = 1797793811,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
