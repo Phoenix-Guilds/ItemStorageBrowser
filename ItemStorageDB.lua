@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797878786
+ItemStorageDB_LastUpdate = 1797878916
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13792,8 +13792,8 @@ ItemStorageDB = {
     },
     {
         name = "Пуляша",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 23:35:50",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-21 21:48:36",
         money = 13104,
         empty = 58,
         location = "Оргриммар",
@@ -13961,7 +13961,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:4405:0:0:0:0:0:0:0:10|h[Кустарный прицел]|h|r",
                 name = "Кустарный прицел",
-                count = 15,
+                count = 14,
             },
             {
                 link = "|cffffffff|Hitem:44739:0:0:0:0:0:0:0:10|h[Рефракторный прицел с бриллиантовой огранкой]|h|r",
@@ -13970,7 +13970,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797710239,
+            last_update = 1797878843,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12984:0:0:0:0:0:0:0:10|h[Зов небес]|h|r",
@@ -14100,7 +14100,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797715898,
+            last_update = 1797878857,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11630:0:0:0:0:0:0:0:10|h[Каменноосколочная беспатронная пуля]|h|r",
@@ -14145,7 +14145,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:4405:0:0:0:0:0:0:0:10|h[Кустарный прицел]|h|r",
                     name = "Кустарный прицел",
-                    count = 15,
+                    count = 14,
                 },
                 {
                     link = "|cffffffff|Hitem:44739:0:0:0:0:0:0:0:10|h[Рефракторный прицел с бриллиантовой огранкой]|h|r",
