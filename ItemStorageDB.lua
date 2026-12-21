@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797884669
+ItemStorageDB_LastUpdate = 1797884806
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20442,16 +20442,16 @@ ItemStorageDB = {
     },
     {
         name = "Царапучка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-09 00:36:23",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-21 22:26:46",
         money = 14656,
-        empty = 101,
+        empty = 100,
         location = "Оргриммар",
         items = {
             {
                 link = "|cffffffff|Hitem:1288:0:0:0:0:0:0:0:10|h[Большая ядовитая железа]|h|r",
                 name = "Большая ядовитая железа",
-                count = 30,
+                count = 33,
             },
             {
                 link = "|cffffffff|Hitem:1475:0:0:0:0:0:0:0:10|h[Малая ядовитая железа]|h|r",
@@ -20471,21 +20471,21 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:5635:0:0:0:0:0:0:0:10|h[Острый коготь]|h|r",
                 name = "Острый коготь",
-                count = 154,
+                count = 152,
             },
             {
                 link = "|cffffffff|Hitem:5637:0:0:0:0:0:0:0:10|h[Большой клык]|h|r",
                 name = "Большой клык",
-                count = 144,
+                count = 149,
             },
         },
         bank = {
-            last_update = 1796765725,
+            last_update = 1797884795,
             items = {
                 {
                     link = "|cffffffff|Hitem:1288:0:0:0:0:0:0:0:10|h[Большая ядовитая железа]|h|r",
                     name = "Большая ядовитая железа",
-                    count = 30,
+                    count = 33,
                 },
                 {
                     link = "|cffffffff|Hitem:1475:0:0:0:0:0:0:0:10|h[Малая ядовитая железа]|h|r",
@@ -20510,18 +20510,13 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:5637:0:0:0:0:0:0:0:10|h[Большой клык]|h|r",
                     name = "Большой клык",
-                    count = 144,
+                    count = 149,
                 },
             },
         },
         bags = {
-            last_update = 1796765725,
+            last_update = 1797884802,
             items = {
-                {
-                    link = "|cffffffff|Hitem:5635:0:0:0:0:0:0:0:10|h[Острый коготь]|h|r",
-                    name = "Острый коготь",
-                    count = 2,
-                },
             },
         },
     },
