@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797885050
+ItemStorageDB_LastUpdate = 1797885085
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9508,7 +9508,7 @@ ItemStorageDB = {
     {
         name = "Мензурочка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-21 22:23:53",
+        updated_at = "2026-12-21 22:31:25",
         money = 168636,
         empty = 50,
         location = "Оргриммар",
@@ -9696,7 +9696,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3385:0:0:0:0:0:0:0:10|h[Маленький флакон с зельем маны]|h|r",
                 name = "Маленький флакон с зельем маны",
-                count = 52,
+                count = 58,
             },
             {
                 link = "|cffffffff|Hitem:3386:0:0:0:0:0:0:0:10|h[Эликсир излечения]|h|r",
@@ -9941,11 +9941,11 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:929:0:0:0:0:0:0:0:10|h[Лечебное зелье]|h|r",
                 name = "Лечебное зелье",
-                count = 85,
+                count = 100,
             },
         },
         bank = {
-            last_update = 1797884625,
+            last_update = 1797885078,
             items = {
                 {
                     link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -10260,7 +10260,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797884628,
+            last_update = 1797885080,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
@@ -10335,7 +10335,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3385:0:0:0:0:0:0:0:10|h[Маленький флакон с зельем маны]|h|r",
                     name = "Маленький флакон с зельем маны",
-                    count = 52,
+                    count = 58,
                 },
                 {
                     link = "|cffffffff|Hitem:34440:0:0:0:0:0:0:0:10|h[Зелье безумного алхимика]|h|r",
@@ -10385,7 +10385,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:929:0:0:0:0:0:0:0:10|h[Лечебное зелье]|h|r",
                     name = "Лечебное зелье",
-                    count = 85,
+                    count = 100,
                 },
             },
         },
