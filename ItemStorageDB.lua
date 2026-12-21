@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797874296
+ItemStorageDB_LastUpdate = 1797875001
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -8482,8 +8482,8 @@ ItemStorageDB = {
     },
     {
         name = "Колбасная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 00:03:31",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-21 19:43:21",
         money = 0,
         empty = 175,
         location = "Оргриммар",
@@ -8655,7 +8655,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797717803,
+            last_update = 1797874933,
             items = {
                 {
                     link = "|cffffffff|Hitem:12210:0:0:0:0:0:0:0:10|h[Жареный ящер]|h|r",
@@ -8803,11 +8803,6 @@ ItemStorageDB = {
                     count = 26,
                 },
                 {
-                    link = "|cffffffff|Hitem:5527:0:0:0:0:0:0:0:10|h[Мидии по-гоблински]|h|r",
-                    name = "Мидии по-гоблински",
-                    count = 13,
-                },
-                {
                     link = "|cffffffff|Hitem:6038:0:0:0:0:0:0:0:10|h[Гигантский жареный моллюск]|h|r",
                     name = "Гигантский жареный моллюск",
                     count = 50,
@@ -8825,8 +8820,13 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797717806,
+            last_update = 1797874933,
             items = {
+                {
+                    link = "|cffffffff|Hitem:5527:0:0:0:0:0:0:0:10|h[Мидии по-гоблински]|h|r",
+                    name = "Мидии по-гоблински",
+                    count = 13,
+                },
             },
         },
     },
