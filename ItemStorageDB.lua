@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797862666
+ItemStorageDB_LastUpdate = 1797869336
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9652,10 +9652,10 @@ ItemStorageDB = {
     },
     {
         name = "Мензурочка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 21:57:48",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-21 19:08:56",
         money = 168636,
-        empty = 54,
+        empty = 55,
         location = "Оргриммар",
         items = {
             {
@@ -9731,7 +9731,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:1710:0:0:0:0:0:0:0:10|h[Средний флакон с лечебным зельем]|h|r",
                 name = "Средний флакон с лечебным зельем",
-                count = 143,
+                count = 100,
             },
             {
                 link = "|cffffffff|Hitem:18294:0:0:0:0:0:0:0:10|h[Сильный эликсир подводного дыхания]|h|r",
@@ -10080,7 +10080,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797796652,
+            last_update = 1797869313,
             items = {
                 {
                     link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
@@ -10390,7 +10390,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797796659,
+            last_update = 1797869321,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
@@ -10420,7 +10420,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:1710:0:0:0:0:0:0:0:10|h[Средний флакон с лечебным зельем]|h|r",
                     name = "Средний флакон с лечебным зельем",
-                    count = 143,
+                    count = 100,
                 },
                 {
                     link = "|cffffffff|Hitem:22829:0:0:0:0:0:0:0:10|h[Гигантский флакон с лечебным зельем]|h|r",
