@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797883662
+ItemStorageDB_LastUpdate = 1797883709
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13792,10 +13792,10 @@ ItemStorageDB = {
     },
     {
         name = "Пуляша",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-21 21:48:36",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-21 22:08:29",
         money = 13104,
-        empty = 58,
+        empty = 59,
         location = "Оргриммар",
         items = {
             {
@@ -13946,7 +13946,7 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:2100:0:0:0:0:0:0:0:10|h[Пристрелянный огнестрел]|h|r",
                 name = "Пристрелянный огнестрел",
-                count = 6,
+                count = 5,
             },
             {
                 link = "|cffa335ee|Hitem:2824:0:0:0:0:0:0:0:10|h[Гроза]|h|r",
@@ -13970,7 +13970,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797878843,
+            last_update = 1797883689,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12984:0:0:0:0:0:0:0:10|h[Зов небес]|h|r",
@@ -14085,7 +14085,7 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:2100:0:0:0:0:0:0:0:10|h[Пристрелянный огнестрел]|h|r",
                     name = "Пристрелянный огнестрел",
-                    count = 6,
+                    count = 5,
                 },
                 {
                     link = "|cffa335ee|Hitem:2824:0:0:0:0:0:0:0:10|h[Гроза]|h|r",
@@ -14095,12 +14095,12 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:2825:0:0:0:0:0:0:0:10|h[Лук Жгучих Стрел]|h|r",
                     name = "Лук Жгучих Стрел",
-                    count = 3,
+                    count = 4,
                 },
             },
         },
         bags = {
-            last_update = 1797878857,
+            last_update = 1797883701,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11630:0:0:0:0:0:0:0:10|h[Каменноосколочная беспатронная пуля]|h|r",
@@ -14136,11 +14136,6 @@ ItemStorageDB = {
                     link = "|cff1eff00|Hitem:23772:0:0:0:0:0:0:0:10|h[Патроны из оскверненного железа]|h|r",
                     name = "Патроны из оскверненного железа",
                     count = 16495,
-                },
-                {
-                    link = "|cffa335ee|Hitem:2825:0:0:0:0:0:0:0:10|h[Лук Жгучих Стрел]|h|r",
-                    name = "Лук Жгучих Стрел",
-                    count = 1,
                 },
                 {
                     link = "|cffffffff|Hitem:4405:0:0:0:0:0:0:0:10|h[Кустарный прицел]|h|r",
