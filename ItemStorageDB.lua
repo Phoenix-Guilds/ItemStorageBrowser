@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797885149
+ItemStorageDB_LastUpdate = 1797885185
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -16948,9 +16948,9 @@ ItemStorageDB = {
     {
         name = "Рыбная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 00:02:17",
+        updated_at = "2026-12-21 22:33:05",
         money = 4042,
-        empty = 153,
+        empty = 152,
         location = "Оргриммар",
         items = {
             {
@@ -17096,16 +17096,21 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:6361:0:0:0:0:0:0:0:10|h[Сырой радужный тунец]|h|r",
                 name = "Сырой радужный тунец",
-                count = 119,
+                count = 122,
             },
             {
                 link = "|cffffffff|Hitem:6362:0:0:0:0:0:0:0:10|h[Сырая каменношкурая треска]|h|r",
                 name = "Сырая каменношкурая треска",
-                count = 301,
+                count = 309,
+            },
+            {
+                link = "|cffffffff|Hitem:8364:0:0:0:0:0:0:0:10|h[Мифрилоголовая форель]|h|r",
+                name = "Мифрилоголовая форель",
+                count = 25,
             },
         },
         bank = {
-            last_update = 1797717729,
+            last_update = 1797885179,
             items = {
                 {
                     link = "|cffffffff|Hitem:13754:0:0:0:0:0:0:0:10|h[Сырая блестящая мощь-рыба]|h|r",
@@ -17250,17 +17255,22 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:6361:0:0:0:0:0:0:0:10|h[Сырой радужный тунец]|h|r",
                     name = "Сырой радужный тунец",
-                    count = 119,
+                    count = 122,
                 },
                 {
                     link = "|cffffffff|Hitem:6362:0:0:0:0:0:0:0:10|h[Сырая каменношкурая треска]|h|r",
                     name = "Сырая каменношкурая треска",
-                    count = 301,
+                    count = 309,
+                },
+                {
+                    link = "|cffffffff|Hitem:8364:0:0:0:0:0:0:0:10|h[Мифрилоголовая форель]|h|r",
+                    name = "Мифрилоголовая форель",
+                    count = 25,
                 },
             },
         },
         bags = {
-            last_update = 1797717731,
+            last_update = 1797885181,
             items = {
             },
         },
