@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797976960
+ItemStorageDB_LastUpdate = 1797977019
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 23:46:38",
+        updated_at = "2026-12-23 00:03:39",
         money = 72710,
-        empty = 64,
+        empty = 65,
         location = "Оргриммар",
         items = {
             {
@@ -2862,11 +2862,6 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:2011:0:0:0:0:0:0:0:10|h[Крученая сабля]|h|r",
                 name = "Крученая сабля",
                 count = 2,
-            },
-            {
-                link = "|cff0070dd|Hitem:2256:0:0:0:0:0:0:0:10|h[Скелетная дубина]|h|r",
-                name = "Скелетная дубина",
-                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:2299:0:0:0:0:0:0:0:10|h[Горящая секира]|h|r",
@@ -3165,7 +3160,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797975699,
+            last_update = 1797977010,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3216,6 +3211,11 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:13000:0:0:0:0:0:0:0:10|h[Посох сильного магического огня]|h|r",
                     name = "Посох сильного магического огня",
                     count = 2,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13003:0:0:0:0:0:0:0:10|h[Боевой топор лорда Александра]|h|r",
+                    name = "Боевой топор лорда Александра",
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13014:0:0:0:0:0:0:0:10|h[Секира Рин'джи]|h|r",
@@ -3421,11 +3421,6 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:2011:0:0:0:0:0:0:0:10|h[Крученая сабля]|h|r",
                     name = "Крученая сабля",
                     count = 2,
-                },
-                {
-                    link = "|cff0070dd|Hitem:2256:0:0:0:0:0:0:0:10|h[Скелетная дубина]|h|r",
-                    name = "Скелетная дубина",
-                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:2299:0:0:0:0:0:0:0:10|h[Горящая секира]|h|r",
@@ -3670,12 +3665,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797975992,
+            last_update = 1797977012,
             items = {
                 {
                     link = "|cff0070dd|Hitem:13003:0:0:0:0:0:0:0:10|h[Боевой топор лорда Александра]|h|r",
                     name = "Боевой топор лорда Александра",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13016:0:0:0:0:0:0:0:10|h[Убойная алебарда]|h|r",
