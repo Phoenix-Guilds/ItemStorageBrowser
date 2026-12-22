@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797900341
+ItemStorageDB_LastUpdate = 1797900443
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -7748,9 +7748,9 @@ ItemStorageDB = {
     {
         name = "Кожистая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 03:18:18",
+        updated_at = "2026-12-22 03:47:23",
         money = 324084,
-        empty = 199,
+        empty = 201,
         location = "Оргриммар",
         items = {
             {
@@ -7846,7 +7846,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2319:0:0:0:0:0:0:0:10|h[Жесткая кожа]|h|r",
                 name = "Жесткая кожа",
-                count = 319,
+                count = 269,
             },
             {
                 link = "|cffffffff|Hitem:2320:0:0:0:0:0:0:0:10|h[Грубая нить]|h|r",
@@ -7951,7 +7951,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:4232:0:0:0:0:0:0:0:10|h[Средняя шкура]|h|r",
                 name = "Средняя шкура",
-                count = 122,
+                count = 100,
             },
             {
                 link = "|cffffffff|Hitem:4233:0:0:0:0:0:0:0:10|h[Обработанная средняя шкура]|h|r",
@@ -8065,7 +8065,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797898653,
+            last_update = 1797900388,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12607:0:0:0:0:0:0:0:10|h[Сверкающая многоцветная чешуя]|h|r",
@@ -8125,7 +8125,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2319:0:0:0:0:0:0:0:10|h[Жесткая кожа]|h|r",
                     name = "Жесткая кожа",
-                    count = 319,
+                    count = 269,
                 },
                 {
                     link = "|cffffffff|Hitem:25649:0:0:0:0:0:0:0:10|h[Обрывки узловатой кожи]|h|r",
@@ -8210,7 +8210,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:4232:0:0:0:0:0:0:0:10|h[Средняя шкура]|h|r",
                     name = "Средняя шкура",
-                    count = 122,
+                    count = 100,
                 },
                 {
                     link = "|cffffffff|Hitem:4233:0:0:0:0:0:0:0:10|h[Обработанная средняя шкура]|h|r",
@@ -8305,7 +8305,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797898667,
+            last_update = 1797900403,
             items = {
                 {
                     link = "|cff1eff00|Hitem:34207:0:0:0:0:0:0:0:10|h[Упрочнения для перчаток]|h|r",
