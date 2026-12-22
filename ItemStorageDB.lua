@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797898867
+ItemStorageDB_LastUpdate = 1797899594
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22577,8 +22577,8 @@ ItemStorageDB = {
     },
     {
         name = "Шмоточка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-21 22:07:42",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-22 03:33:14",
         money = 173936,
         empty = 47,
         location = "Оргриммар",
@@ -23260,7 +23260,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797883597,
+            last_update = 1797898887,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10403:0:0:0:0:0:0:0:10|h[Черненый пояс Братства Справедливости]|h|r",
@@ -23810,7 +23810,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797883653,
+            last_update = 1797898913,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
