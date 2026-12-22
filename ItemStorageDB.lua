@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797977655
+ItemStorageDB_LastUpdate = 1797977880
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -14087,8 +14087,8 @@ ItemStorageDB = {
     },
     {
         name = "Пыляшка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 21:40:45",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 00:18:00",
         money = 2157478,
         empty = 81,
         location = "Оргриммар",
@@ -14186,12 +14186,12 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:11174:0:0:0:0:0:0:0:10|h[Простая субстанция Пустоты]|h|r",
                 name = "Простая субстанция Пустоты",
-                count = 33,
+                count = 20,
             },
             {
                 link = "|cff1eff00|Hitem:11175:0:0:0:0:0:0:0:10|h[Великая субстанция Пустоты]|h|r",
                 name = "Великая субстанция Пустоты",
-                count = 15,
+                count = 10,
             },
             {
                 link = "|cff1eff00|Hitem:12811:0:0:0:0:0:0:0:10|h[Сфера Праведности]|h|r",
@@ -14345,7 +14345,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797964831,
+            last_update = 1797977686,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10978:0:0:0:0:0:0:0:10|h[Малый мерцающий осколок]|h|r",
@@ -14440,12 +14440,12 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:11174:0:0:0:0:0:0:0:10|h[Простая субстанция Пустоты]|h|r",
                     name = "Простая субстанция Пустоты",
-                    count = 33,
+                    count = 20,
                 },
                 {
                     link = "|cff1eff00|Hitem:11175:0:0:0:0:0:0:0:10|h[Великая субстанция Пустоты]|h|r",
                     name = "Великая субстанция Пустоты",
-                    count = 15,
+                    count = 10,
                 },
                 {
                     link = "|cff1eff00|Hitem:12811:0:0:0:0:0:0:0:10|h[Сфера Праведности]|h|r",
@@ -14560,7 +14560,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797964832,
+            last_update = 1797977695,
             items = {
                 {
                     link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
