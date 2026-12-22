@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797948026
+ItemStorageDB_LastUpdate = 1797948964
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -14033,9 +14033,9 @@ ItemStorageDB = {
     {
         name = "Пыляшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 17:00:26",
+        updated_at = "2026-12-22 17:16:04",
         money = 2157478,
-        empty = 73,
+        empty = 81,
         location = "Оргриммар",
         items = {
             {
@@ -14046,7 +14046,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:11084:0:0:0:0:0:0:0:10|h[Большой мерцающий осколок]|h|r",
                 name = "Большой мерцающий осколок",
-                count = 155,
+                count = 105,
             },
             {
                 link = "|cff0070dd|Hitem:11138:0:0:0:0:0:0:0:10|h[Малый светящийся осколок]|h|r",
@@ -14111,7 +14111,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:11082:0:0:0:0:0:0:0:10|h[Великая астральная субстанция]|h|r",
                 name = "Великая астральная субстанция",
-                count = 80,
+                count = 30,
             },
             {
                 link = "|cff1eff00|Hitem:11134:0:0:0:0:0:0:0:10|h[Простая таинственная субстанция]|h|r",
@@ -14181,7 +14181,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:11083:0:0:0:0:0:0:0:10|h[Пыль духа]|h|r",
                 name = "Пыль духа",
-                count = 518,
+                count = 218,
             },
             {
                 link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
@@ -14285,7 +14285,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797948011,
+            last_update = 1797948927,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10978:0:0:0:0:0:0:0:10|h[Малый мерцающий осколок]|h|r",
@@ -14295,7 +14295,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:11084:0:0:0:0:0:0:0:10|h[Большой мерцающий осколок]|h|r",
                     name = "Большой мерцающий осколок",
-                    count = 155,
+                    count = 105,
                 },
                 {
                     link = "|cff0070dd|Hitem:11138:0:0:0:0:0:0:0:10|h[Малый светящийся осколок]|h|r",
@@ -14360,7 +14360,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:11082:0:0:0:0:0:0:0:10|h[Великая астральная субстанция]|h|r",
                     name = "Великая астральная субстанция",
-                    count = 80,
+                    count = 30,
                 },
                 {
                     link = "|cff1eff00|Hitem:11134:0:0:0:0:0:0:0:10|h[Простая таинственная субстанция]|h|r",
@@ -14430,7 +14430,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:11083:0:0:0:0:0:0:0:10|h[Пыль духа]|h|r",
                     name = "Пыль духа",
-                    count = 518,
+                    count = 218,
                 },
                 {
                     link = "|cffffffff|Hitem:11137:0:0:0:0:0:0:0:10|h[Пыль провидения]|h|r",
@@ -14495,7 +14495,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797948020,
+            last_update = 1797948954,
             items = {
                 {
                     link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
