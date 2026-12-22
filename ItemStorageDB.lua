@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797948964
+ItemStorageDB_LastUpdate = 1797949249
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -5697,10 +5697,10 @@ ItemStorageDB = {
     },
     {
         name = "Извечка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-21 22:33:40",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-22 17:20:49",
         money = 899680,
-        empty = 105,
+        empty = 106,
         location = "Оргриммар",
         items = {
             {
@@ -5792,11 +5792,6 @@ ItemStorageDB = {
                 link = "|cff1eff00|Hitem:5498:0:0:0:0:0:0:0:10|h[Маленькая блестящая жемчужина]|h|r",
                 name = "Маленькая блестящая жемчужина",
                 count = 57,
-            },
-            {
-                link = "|cff1eff00|Hitem:5500:0:0:0:0:0:0:0:10|h[Радужная жемчужина]|h|r",
-                name = "Радужная жемчужина",
-                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:7076:0:0:0:0:0:0:0:10|h[Субстанция Земли]|h|r",
@@ -5960,7 +5955,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797885209,
+            last_update = 1797949226,
             items = {
                 {
                     link = "|cff0070dd|Hitem:9719:0:0:0:0:0:0:0:10|h[Сломанный клинок героев]|h|r",
@@ -6180,7 +6175,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797885216,
+            last_update = 1797949237,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
@@ -6206,11 +6201,6 @@ ItemStorageDB = {
                     link = "|cff1eff00|Hitem:5498:0:0:0:0:0:0:0:10|h[Маленькая блестящая жемчужина]|h|r",
                     name = "Маленькая блестящая жемчужина",
                     count = 57,
-                },
-                {
-                    link = "|cff1eff00|Hitem:5500:0:0:0:0:0:0:0:10|h[Радужная жемчужина]|h|r",
-                    name = "Радужная жемчужина",
-                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:7971:0:0:0:0:0:0:0:10|h[Черная жемчужина]|h|r",
