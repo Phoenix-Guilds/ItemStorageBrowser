@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797885310
+ItemStorageDB_LastUpdate = 1797898698
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -7747,10 +7747,10 @@ ItemStorageDB = {
     },
     {
         name = "Кожистая",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-21 22:19:55",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-22 03:18:18",
         money = 324084,
-        empty = 195,
+        empty = 199,
         location = "Оргриммар",
         items = {
             {
@@ -7841,7 +7841,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2318:0:0:0:0:0:0:0:10|h[Тонкая кожа]|h|r",
                 name = "Тонкая кожа",
-                count = 104,
+                count = 50,
             },
             {
                 link = "|cffffffff|Hitem:2319:0:0:0:0:0:0:0:10|h[Жесткая кожа]|h|r",
@@ -7887,11 +7887,6 @@ ItemStorageDB = {
                 link = "|cffffffff|Hitem:25708:0:0:0:0:0:0:0:10|h[Плотная кожа копытня]|h|r",
                 name = "Плотная кожа копытня",
                 count = 83,
-            },
-            {
-                link = "|cffffffff|Hitem:2934:0:0:0:0:0:0:0:10|h[Обрывки кожи]|h|r",
-                name = "Обрывки кожи",
-                count = 54,
             },
             {
                 link = "|cffffffff|Hitem:29539:0:0:0:0:0:0:0:10|h[Чешуя кобры]|h|r",
@@ -8070,7 +8065,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797884389,
+            last_update = 1797898653,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12607:0:0:0:0:0:0:0:10|h[Сверкающая многоцветная чешуя]|h|r",
@@ -8125,7 +8120,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2318:0:0:0:0:0:0:0:10|h[Тонкая кожа]|h|r",
                     name = "Тонкая кожа",
-                    count = 104,
+                    count = 50,
                 },
                 {
                     link = "|cffffffff|Hitem:2319:0:0:0:0:0:0:0:10|h[Жесткая кожа]|h|r",
@@ -8156,11 +8151,6 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:25708:0:0:0:0:0:0:0:10|h[Плотная кожа копытня]|h|r",
                     name = "Плотная кожа копытня",
                     count = 83,
-                },
-                {
-                    link = "|cffffffff|Hitem:2934:0:0:0:0:0:0:0:10|h[Обрывки кожи]|h|r",
-                    name = "Обрывки кожи",
-                    count = 54,
                 },
                 {
                     link = "|cffffffff|Hitem:29539:0:0:0:0:0:0:0:10|h[Чешуя кобры]|h|r",
@@ -8315,7 +8305,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797884391,
+            last_update = 1797898667,
             items = {
                 {
                     link = "|cff1eff00|Hitem:34207:0:0:0:0:0:0:0:10|h[Упрочнения для перчаток]|h|r",
