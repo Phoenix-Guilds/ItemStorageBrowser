@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797967563
+ItemStorageDB_LastUpdate = 1797968039
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -19948,9 +19948,9 @@ ItemStorageDB = {
     {
         name = "Травяная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 21:44:41",
+        updated_at = "2026-12-22 22:33:59",
         money = 475064,
-        empty = 166,
+        empty = 168,
         location = "Оргриммар",
         items = {
             {
@@ -20016,7 +20016,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2452:0:0:0:0:0:0:0:10|h[Скорополох]|h|r",
                 name = "Скорополох",
-                count = 167,
+                count = 117,
             },
             {
                 link = "|cffffffff|Hitem:2453:0:0:0:0:0:0:0:10|h[Синячник]|h|r",
@@ -20126,7 +20126,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:765:0:0:0:0:0:0:0:10|h[Сребролист]|h|r",
                 name = "Сребролист",
-                count = 416,
+                count = 366,
             },
             {
                 link = "|cffffffff|Hitem:785:0:0:0:0:0:0:0:10|h[Магороза]|h|r",
@@ -20155,7 +20155,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797965041,
+            last_update = 1797967991,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -20215,7 +20215,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2452:0:0:0:0:0:0:0:10|h[Скорополох]|h|r",
                     name = "Скорополох",
-                    count = 167,
+                    count = 117,
                 },
                 {
                     link = "|cffffffff|Hitem:2453:0:0:0:0:0:0:0:10|h[Синячник]|h|r",
@@ -20290,7 +20290,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:765:0:0:0:0:0:0:0:10|h[Сребролист]|h|r",
                     name = "Сребролист",
-                    count = 416,
+                    count = 366,
                 },
                 {
                     link = "|cffffffff|Hitem:785:0:0:0:0:0:0:0:10|h[Магороза]|h|r",
@@ -20320,7 +20320,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797965071,
+            last_update = 1797968008,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
