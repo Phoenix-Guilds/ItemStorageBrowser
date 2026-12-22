@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797951545
+ItemStorageDB_LastUpdate = 1797951561
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22683,9 +22683,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 15:24:46",
+        updated_at = "2026-12-22 16:59:21",
         money = 173936,
-        empty = 53,
+        empty = 54,
         location = "Оргриммар",
         items = {
             {
@@ -23281,7 +23281,7 @@ ItemStorageDB = {
             {
                 link = "|cffa335ee|Hitem:14552:0:0:0:0:0:0:0:10|h[Тюремное наплечье]|h|r",
                 name = "Тюремное наплечье",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cffa335ee|Hitem:14553:0:0:0:0:0:0:0:10|h[Кушак милосердия]|h|r",
@@ -23340,7 +23340,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797942226,
+            last_update = 1797951483,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -23865,7 +23865,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797942259,
+            last_update = 1797951538,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
@@ -24045,7 +24045,7 @@ ItemStorageDB = {
                 {
                     link = "|cffa335ee|Hitem:14552:0:0:0:0:0:0:0:10|h[Тюремное наплечье]|h|r",
                     name = "Тюремное наплечье",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cffa335ee|Hitem:14554:0:0:0:0:0:0:0:10|h[Ножные латы Тучехранителя]|h|r",
