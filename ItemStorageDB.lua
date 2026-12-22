@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797965081
+ItemStorageDB_LastUpdate = 1797966704
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -7738,7 +7738,7 @@ ItemStorageDB = {
     {
         name = "Кожистая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 03:47:23",
+        updated_at = "2026-12-22 22:11:44",
         money = 324084,
         empty = 201,
         location = "Оргриммар",
@@ -8055,7 +8055,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797900388,
+            last_update = 1797966637,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12607:0:0:0:0:0:0:0:10|h[Сверкающая многоцветная чешуя]|h|r",
@@ -8295,7 +8295,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797900403,
+            last_update = 1797966697,
             items = {
                 {
                     link = "|cff1eff00|Hitem:34207:0:0:0:0:0:0:0:10|h[Упрочнения для перчаток]|h|r",
