@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797966704
+ItemStorageDB_LastUpdate = 1797966824
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -19863,7 +19863,7 @@ ItemStorageDB = {
     {
         name = "Тканюшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 03:45:41",
+        updated_at = "2026-12-22 22:13:44",
         money = 312642,
         empty = 184,
         location = "Оргриммар",
@@ -19990,7 +19990,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797900308,
+            last_update = 1797966801,
             items = {
                 {
                     link = "|cff1eff00|Hitem:21842:0:0:0:0:0:0:0:10|h[Рулон прочной ткани Пустоты]|h|r",
@@ -20105,7 +20105,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797900313,
+            last_update = 1797966815,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41601:0:0:0:0:0:0:0:10|h[Сияющая чародейская нить]|h|r",
