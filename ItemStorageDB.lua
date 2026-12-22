@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797942286
+ItemStorageDB_LastUpdate = 1797948026
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -14032,10 +14032,10 @@ ItemStorageDB = {
     },
     {
         name = "Пыляшка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-21 00:44:15",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-22 17:00:26",
         money = 2157478,
-        empty = 68,
+        empty = 73,
         location = "Оргриммар",
         items = {
             {
@@ -14109,11 +14109,6 @@ ItemStorageDB = {
                 count = 37,
             },
             {
-                link = "|cff1eff00|Hitem:10998:0:0:0:0:0:0:0:10|h[Простая Астральная субстанция]|h|r",
-                name = "Простая Астральная субстанция",
-                count = 45,
-            },
-            {
                 link = "|cff1eff00|Hitem:11082:0:0:0:0:0:0:0:10|h[Великая астральная субстанция]|h|r",
                 name = "Великая астральная субстанция",
                 count = 80,
@@ -14181,7 +14176,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:10940:0:0:0:0:0:0:0:10|h[Странная пыль]|h|r",
                 name = "Странная пыль",
-                count = 417,
+                count = 317,
             },
             {
                 link = "|cffffffff|Hitem:11083:0:0:0:0:0:0:0:10|h[Пыль духа]|h|r",
@@ -14191,7 +14186,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
                 name = "Золотой жезл",
-                count = 12,
+                count = 11,
             },
             {
                 link = "|cffffffff|Hitem:11137:0:0:0:0:0:0:0:10|h[Пыль провидения]|h|r",
@@ -14281,7 +14276,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:6338:0:0:0:0:0:0:0:10|h[Серебряный жезл]|h|r",
                 name = "Серебряный жезл",
-                count = 4,
+                count = 3,
             },
             {
                 link = "|cffffffff|Hitem:6339:0:0:0:0:0:0:0:10|h[Рунический серебряный жезл]|h|r",
@@ -14290,7 +14285,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797774098,
+            last_update = 1797948011,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10978:0:0:0:0:0:0:0:10|h[Малый мерцающий осколок]|h|r",
@@ -14363,11 +14358,6 @@ ItemStorageDB = {
                     count = 37,
                 },
                 {
-                    link = "|cff1eff00|Hitem:10998:0:0:0:0:0:0:0:10|h[Простая Астральная субстанция]|h|r",
-                    name = "Простая Астральная субстанция",
-                    count = 45,
-                },
-                {
                     link = "|cff1eff00|Hitem:11082:0:0:0:0:0:0:0:10|h[Великая астральная субстанция]|h|r",
                     name = "Великая астральная субстанция",
                     count = 80,
@@ -14435,7 +14425,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:10940:0:0:0:0:0:0:0:10|h[Странная пыль]|h|r",
                     name = "Странная пыль",
-                    count = 417,
+                    count = 317,
                 },
                 {
                     link = "|cffffffff|Hitem:11083:0:0:0:0:0:0:0:10|h[Пыль духа]|h|r",
@@ -14505,12 +14495,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797806650,
+            last_update = 1797948020,
             items = {
                 {
                     link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
                     name = "Золотой жезл",
-                    count = 12,
+                    count = 11,
                 },
                 {
                     link = "|cffffffff|Hitem:11144:0:0:0:0:0:0:0:10|h[Жезл из истинного серебра]|h|r",
@@ -14545,7 +14535,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:6338:0:0:0:0:0:0:0:10|h[Серебряный жезл]|h|r",
                     name = "Серебряный жезл",
-                    count = 4,
+                    count = 3,
                 },
             },
         },
