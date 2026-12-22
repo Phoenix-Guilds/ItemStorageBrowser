@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1797924950
+ItemStorageDB_LastUpdate = 1797928384
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -19987,10 +19987,10 @@ ItemStorageDB = {
     },
     {
         name = "Травяная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-21 22:20:50",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-22 11:33:04",
         money = 475064,
-        empty = 161,
+        empty = 163,
         location = "Оргриммар",
         items = {
             {
@@ -20051,7 +20051,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2449:0:0:0:0:0:0:0:10|h[Земляной корень]|h|r",
                 name = "Земляной корень",
-                count = 68,
+                count = 50,
             },
             {
                 link = "|cffffffff|Hitem:2452:0:0:0:0:0:0:0:10|h[Скорополох]|h|r",
@@ -20071,7 +20071,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3356:0:0:0:0:0:0:0:10|h[Королевская кровь]|h|r",
                 name = "Королевская кровь",
-                count = 62,
+                count = 50,
             },
             {
                 link = "|cffffffff|Hitem:3357:0:0:0:0:0:0:0:10|h[Корень жизни]|h|r",
@@ -20205,7 +20205,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797884442,
+            last_update = 1797928377,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -20260,7 +20260,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2449:0:0:0:0:0:0:0:10|h[Земляной корень]|h|r",
                     name = "Земляной корень",
-                    count = 68,
+                    count = 50,
                 },
                 {
                     link = "|cffffffff|Hitem:2452:0:0:0:0:0:0:0:10|h[Скорополох]|h|r",
@@ -20280,7 +20280,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3356:0:0:0:0:0:0:0:10|h[Королевская кровь]|h|r",
                     name = "Королевская кровь",
-                    count = 62,
+                    count = 50,
                 },
                 {
                     link = "|cffffffff|Hitem:3357:0:0:0:0:0:0:0:10|h[Корень жизни]|h|r",
@@ -20380,7 +20380,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797884445,
+            last_update = 1797928379,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
