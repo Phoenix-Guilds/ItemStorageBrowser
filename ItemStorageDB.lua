@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798040184
+ItemStorageDB_LastUpdate = 1798040207
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20147,8 +20147,8 @@ ItemStorageDB = {
     },
     {
         name = "Царапучка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 22:46:49",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 17:36:47",
         money = 14656,
         empty = 100,
         location = "Оргриммар",
@@ -20185,7 +20185,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797968765,
+            last_update = 1798040198,
             items = {
                 {
                     link = "|cffffffff|Hitem:1288:0:0:0:0:0:0:0:10|h[Большая ядовитая железа]|h|r",
@@ -20220,7 +20220,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797968767,
+            last_update = 1798040201,
             items = {
             },
         },
