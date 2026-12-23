@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798039338
+ItemStorageDB_LastUpdate = 1798039415
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -4228,7 +4228,7 @@ ItemStorageDB = {
     {
         name = "Запределька",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 22:39:37",
+        updated_at = "2026-12-23 17:23:35",
         money = 13629,
         empty = 64,
         location = "Оргриммар",
@@ -4955,7 +4955,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797712768,
+            last_update = 1798039344,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10270:0:0:0:0:0:793:0:10|h[Сапоги искусной работы со знаком совы]|h|r",
@@ -5390,7 +5390,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797712771,
+            last_update = 1798039346,
             items = {
                 {
                     link = "|cff1eff00|Hitem:25100:0:0:0:0:0:-14:15:10|h[Ленный клинок со знаком тигра]|h|r",
@@ -11418,7 +11418,7 @@ ItemStorageDB = {
     {
         name = "Нордочка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 23:59:20",
+        updated_at = "2026-12-23 17:23:35",
         money = 3778,
         empty = 81,
         location = "Оргриммар",
@@ -12115,7 +12115,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797976742,
+            last_update = 1798039380,
             items = {
                 {
                     link = "|cff1eff00|Hitem:24886:0:0:0:0:0:-40:39:10|h[Пояс Скеттис с меткой преступника]|h|r",
@@ -12690,7 +12690,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797976754,
+            last_update = 1798039382,
             items = {
                 {
                     link = "|cff1eff00|Hitem:36516:0:0:0:0:0:-40:30:10|h[Племенной клинок с меткой преступника]|h|r",
@@ -24603,7 +24603,7 @@ ItemStorageDB = {
     {
         name = "Сокетная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 15:46:28",
+        updated_at = "2026-12-23 17:23:35",
         money = 13534,
         empty = 184,
         location = "Оргриммар",
@@ -24710,7 +24710,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797774371,
+            last_update = 1798039402,
             items = {
                 {
                     link = "|cff0070dd|Hitem:40012:0:0:0:0:0:0:0:10|h[Сверкающее сияние осени]|h|r",
@@ -24815,7 +24815,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797774376,
+            last_update = 1798039405,
             items = {
             },
         },
