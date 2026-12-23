@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798059349
+ItemStorageDB_LastUpdate = 1798059387
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9243,7 +9243,7 @@ ItemStorageDB = {
     {
         name = "Медяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 22:52:04",
+        updated_at = "2026-12-23 22:56:27",
         money = 41967,
         empty = 149,
         location = "Оргриммар",
@@ -9326,7 +9326,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:23424:0:0:0:0:0:0:0:10|h[Руда оскверненного железа]|h|r",
                 name = "Руда оскверненного железа",
-                count = 209,
+                count = 249,
             },
             {
                 link = "|cffffffff|Hitem:23425:0:0:0:0:0:0:0:10|h[Адамантитовая руда]|h|r",
@@ -9401,7 +9401,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3858:0:0:0:0:0:0:0:10|h[Мифриловая руда]|h|r",
                 name = "Мифриловая руда",
-                count = 256,
+                count = 263,
             },
             {
                 link = "|cffffffff|Hitem:3860:0:0:0:0:0:0:0:10|h[Мифриловый слиток]|h|r",
@@ -9410,7 +9410,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798059110,
+            last_update = 1798059379,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9490,7 +9490,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:23424:0:0:0:0:0:0:0:10|h[Руда оскверненного железа]|h|r",
                     name = "Руда оскверненного железа",
-                    count = 209,
+                    count = 249,
                 },
                 {
                     link = "|cffffffff|Hitem:23425:0:0:0:0:0:0:0:10|h[Адамантитовая руда]|h|r",
@@ -9565,7 +9565,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3858:0:0:0:0:0:0:0:10|h[Мифриловая руда]|h|r",
                     name = "Мифриловая руда",
-                    count = 256,
+                    count = 263,
                 },
                 {
                     link = "|cffffffff|Hitem:3860:0:0:0:0:0:0:0:10|h[Мифриловый слиток]|h|r",
@@ -9575,7 +9575,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798059118,
+            last_update = 1798059383,
             items = {
             },
         },
