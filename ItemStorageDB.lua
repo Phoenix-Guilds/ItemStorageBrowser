@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798038626
+ItemStorageDB_LastUpdate = 1798038658
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,7 +2578,7 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:04:29",
+        updated_at = "2026-12-23 17:10:58",
         money = 72710,
         empty = 66,
         location = "Оргриммар",
@@ -3160,7 +3160,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798038259,
+            last_update = 1798038651,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3445,7 +3445,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:2912:0:0:0:0:0:0:0:10|h[Коготь Тенеманта]|h|r",
                     name = "Коготь Тенеманта",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:3203:0:0:0:0:0:0:0:10|h[Массивная треугольная палица]|h|r",
@@ -3665,7 +3665,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798038262,
+            last_update = 1798038652,
             items = {
                 {
                     link = "|cff0070dd|Hitem:13003:0:0:0:0:0:0:0:10|h[Боевой топор лорда Александра]|h|r",
@@ -3730,11 +3730,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:2877:0:0:0:0:0:0:0:10|h[Клеймор бойца]|h|r",
                     name = "Клеймор бойца",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:2912:0:0:0:0:0:0:0:10|h[Коготь Тенеманта]|h|r",
-                    name = "Коготь Тенеманта",
                     count = 1,
                 },
                 {
