@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798039967
+ItemStorageDB_LastUpdate = 1798039992
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10638,7 +10638,7 @@ ItemStorageDB = {
     {
         name = "Мясушко",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 23:51:11",
+        updated_at = "2026-12-23 17:33:12",
         money = 421424,
         empty = 49,
         location = "Оргриммар",
@@ -10965,7 +10965,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797976260,
+            last_update = 1798039981,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11255,7 +11255,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797976264,
+            last_update = 1798039986,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
