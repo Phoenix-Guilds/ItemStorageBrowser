@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798043154
+ItemStorageDB_LastUpdate = 1798052735
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -19053,9 +19053,9 @@ ItemStorageDB = {
     {
         name = "Сумчатая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-21 22:12:11",
+        updated_at = "2026-12-23 21:05:35",
         money = 45,
-        empty = 100,
+        empty = 34,
         location = "Оргриммар",
         items = {
             {
@@ -19076,7 +19076,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:21841:0:0:0:0:0:0:0:10|h[Сумка из ткани Пустоты]|h|r",
                 name = "Сумка из ткани Пустоты",
-                count = 53,
+                count = 119,
             },
             {
                 link = "|cff1eff00|Hitem:30745:0:0:0:0:0:0:0:10|h[Тяжелый ящик с инструментами]|h|r",
@@ -19115,7 +19115,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797883887,
+            last_update = 1798052727,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23775:0:0:0:0:0:0:0:10|h[Титановый ящик с инструментами]|h|r",
@@ -19135,7 +19135,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:21841:0:0:0:0:0:0:0:10|h[Сумка из ткани Пустоты]|h|r",
                     name = "Сумка из ткани Пустоты",
-                    count = 39,
+                    count = 63,
                 },
                 {
                     link = "|cff1eff00|Hitem:30745:0:0:0:0:0:0:0:10|h[Тяжелый ящик с инструментами]|h|r",
@@ -19175,12 +19175,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797883891,
+            last_update = 1798052729,
             items = {
                 {
                     link = "|cff1eff00|Hitem:21841:0:0:0:0:0:0:0:10|h[Сумка из ткани Пустоты]|h|r",
                     name = "Сумка из ткани Пустоты",
-                    count = 14,
+                    count = 56,
                 },
                 {
                     link = "|cff1eff00|Hitem:41599:0:0:0:0:0:0:0:10|h[Сумка из ледяной ткани]|h|r",
