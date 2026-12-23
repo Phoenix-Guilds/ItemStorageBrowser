@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798040079
+ItemStorageDB_LastUpdate = 1798040113
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -19263,8 +19263,8 @@ ItemStorageDB = {
     {
         name = "Тернистая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 23:30:33",
-        money = 368092,
+        updated_at = "2026-12-23 17:35:13",
+        money = 371092,
         empty = 44,
         location = "Оргриммар",
         items = {
@@ -19345,7 +19345,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797974978,
+            last_update = 1798040096,
             items = {
                 {
                     link = "|cffffffff|Hitem:2725:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 1]|h|r",
@@ -19375,7 +19375,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797975006,
+            last_update = 1798040108,
             items = {
                 {
                     link = "|cffffffff|Hitem:2725:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 1]|h|r",
