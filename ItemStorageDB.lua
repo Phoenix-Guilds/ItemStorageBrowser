@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798037965
+ItemStorageDB_LastUpdate = 1798038269
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2577,8 +2577,8 @@ ItemStorageDB = {
     },
     {
         name = "Дробяшка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 12:33:57",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 17:04:29",
         money = 72710,
         empty = 66,
         location = "Оргриммар",
@@ -3160,7 +3160,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798018301,
+            last_update = 1798038259,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3665,7 +3665,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798018339,
+            last_update = 1798038262,
             items = {
                 {
                     link = "|cff0070dd|Hitem:13003:0:0:0:0:0:0:0:10|h[Боевой топор лорда Александра]|h|r",
