@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798011766
+ItemStorageDB_LastUpdate = 1798012591
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -19973,9 +19973,9 @@ ItemStorageDB = {
     {
         name = "Травяная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 10:42:46",
+        updated_at = "2026-12-23 10:56:31",
         money = 475064,
-        empty = 171,
+        empty = 172,
         location = "Оргриммар",
         items = {
             {
@@ -20131,17 +20131,12 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:6358:0:0:0:0:0:0:0:10|h[Масляный черноротик]|h|r",
                 name = "Масляный черноротик",
-                count = 80,
+                count = 60,
             },
             {
                 link = "|cffffffff|Hitem:6359:0:0:0:0:0:0:0:10|h[Огнеперый луциан]|h|r",
                 name = "Огнеперый луциан",
                 count = 70,
-            },
-            {
-                link = "|cffffffff|Hitem:6370:0:0:0:0:0:0:0:10|h[Масло черноротика]|h|r",
-                name = "Масло черноротика",
-                count = 20,
             },
             {
                 link = "|cffffffff|Hitem:765:0:0:0:0:0:0:0:10|h[Сребролист]|h|r",
@@ -20335,7 +20330,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798011688,
+            last_update = 1798012558,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
@@ -20365,17 +20360,12 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:6358:0:0:0:0:0:0:0:10|h[Масляный черноротик]|h|r",
                     name = "Масляный черноротик",
-                    count = 80,
+                    count = 60,
                 },
                 {
                     link = "|cffffffff|Hitem:6359:0:0:0:0:0:0:0:10|h[Огнеперый луциан]|h|r",
                     name = "Огнеперый луциан",
                     count = 70,
-                },
-                {
-                    link = "|cffffffff|Hitem:6370:0:0:0:0:0:0:0:10|h[Масло черноротика]|h|r",
-                    name = "Масло черноротика",
-                    count = 20,
                 },
             },
         },
