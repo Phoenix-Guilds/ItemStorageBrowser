@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798013660
+ItemStorageDB_LastUpdate = 1798014171
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13482,10 +13482,10 @@ ItemStorageDB = {
     },
     {
         name = "Пуляша",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-21 22:08:29",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 11:22:51",
         money = 13104,
-        empty = 59,
+        empty = 60,
         location = "Оргриммар",
         items = {
             {
@@ -13596,7 +13596,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:2098:0:0:0:0:0:0:0:10|h[Двуствольный дробовик]|h|r",
                 name = "Двуствольный дробовик",
-                count = 5,
+                count = 4,
             },
             {
                 link = "|cff0070dd|Hitem:23773:0:0:0:0:0:0:0:10|h[Адамантитовые патроны]|h|r",
@@ -13660,7 +13660,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797883689,
+            last_update = 1798014140,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12984:0:0:0:0:0:0:0:10|h[Зов небес]|h|r",
@@ -13765,7 +13765,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:2098:0:0:0:0:0:0:0:10|h[Двуствольный дробовик]|h|r",
                     name = "Двуствольный дробовик",
-                    count = 5,
+                    count = 4,
                 },
                 {
                     link = "|cffa335ee|Hitem:2099:0:0:0:0:0:0:0:10|h[Дворфийская пищаль]|h|r",
@@ -13790,7 +13790,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797883701,
+            last_update = 1798014164,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11630:0:0:0:0:0:0:0:10|h[Каменноосколочная беспатронная пуля]|h|r",
