@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798012591
+ItemStorageDB_LastUpdate = 1798012649
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -14607,10 +14607,10 @@ ItemStorageDB = {
     },
     {
         name = "Рец",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 23:53:41",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 10:57:29",
         money = 64134,
-        empty = 13,
+        empty = 14,
         location = "Оргриммар",
         items = {
             {
@@ -15204,11 +15204,6 @@ ItemStorageDB = {
                 count = 1,
             },
             {
-                link = "|cff1eff00|Hitem:2553:0:0:0:0:0:0:0:10|h[Рецепт: слабый эликсир ловкости]|h|r",
-                name = "Рецепт: слабый эликсир ловкости",
-                count = 1,
-            },
-            {
                 link = "|cff1eff00|Hitem:2555:0:0:0:0:0:0:0:10|h[Рецепт: зелье скорости]|h|r",
                 name = "Рецепт: зелье скорости",
                 count = 2,
@@ -15795,7 +15790,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797976407,
+            last_update = 1798012607,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10605:0:0:0:0:0:0:0:10|h[Чертеж: экстремальные очки магической силы]|h|r",
@@ -16620,7 +16615,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797976415,
+            last_update = 1798012619,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10608:0:0:0:0:0:0:0:10|h[Схема: снайперский прицел]|h|r",
@@ -16870,11 +16865,6 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:22557:0:0:0:0:0:0:0:10|h[Формула: зачаровывание оружия - Военачальник]|h|r",
                     name = "Формула: зачаровывание оружия - Военачальник",
-                    count = 1,
-                },
-                {
-                    link = "|cff1eff00|Hitem:2553:0:0:0:0:0:0:0:10|h[Рецепт: слабый эликсир ловкости]|h|r",
-                    name = "Рецепт: слабый эликсир ловкости",
                     count = 1,
                 },
                 {
