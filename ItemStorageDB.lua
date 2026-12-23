@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798057801
+ItemStorageDB_LastUpdate = 1798057857
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -19688,9 +19688,9 @@ ItemStorageDB = {
     {
         name = "Травяная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 22:26:23",
+        updated_at = "2026-12-23 22:30:57",
         money = 475064,
-        empty = 168,
+        empty = 165,
         location = "Оргриммар",
         items = {
             {
@@ -19781,12 +19781,12 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3357:0:0:0:0:0:0:0:10|h[Корень жизни]|h|r",
                 name = "Корень жизни",
-                count = 8,
+                count = 10,
             },
             {
                 link = "|cffffffff|Hitem:3358:0:0:0:0:0:0:0:10|h[Кадгаров ус]|h|r",
                 name = "Кадгаров ус",
-                count = 50,
+                count = 54,
             },
             {
                 link = "|cffffffff|Hitem:3369:0:0:0:0:0:0:0:10|h[Могильный мох]|h|r",
@@ -19837,6 +19837,11 @@ ItemStorageDB = {
                 link = "|cffffffff|Hitem:3820:0:0:0:0:0:0:0:10|h[Удавник]|h|r",
                 name = "Удавник",
                 count = 44,
+            },
+            {
+                link = "|cffffffff|Hitem:3821:0:0:0:0:0:0:0:10|h[Златошип]|h|r",
+                name = "Златошип",
+                count = 1,
             },
             {
                 link = "|cffffffff|Hitem:39505:0:0:0:0:0:0:0:10|h[Набор виртуозного начертателя]|h|r",
@@ -19903,9 +19908,14 @@ ItemStorageDB = {
                 name = "Призрачная поганка",
                 count = 151,
             },
+            {
+                link = "|cffffffff|Hitem:8846:0:0:0:0:0:0:0:10|h[Кровь Грома]|h|r",
+                name = "Кровь Грома",
+                count = 3,
+            },
         },
         bank = {
-            last_update = 1798057577,
+            last_update = 1798057850,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -19990,12 +20000,12 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3357:0:0:0:0:0:0:0:10|h[Корень жизни]|h|r",
                     name = "Корень жизни",
-                    count = 8,
+                    count = 10,
                 },
                 {
                     link = "|cffffffff|Hitem:3358:0:0:0:0:0:0:0:10|h[Кадгаров ус]|h|r",
                     name = "Кадгаров ус",
-                    count = 50,
+                    count = 54,
                 },
                 {
                     link = "|cffffffff|Hitem:3369:0:0:0:0:0:0:0:10|h[Могильный мох]|h|r",
@@ -20043,6 +20053,11 @@ ItemStorageDB = {
                     count = 44,
                 },
                 {
+                    link = "|cffffffff|Hitem:3821:0:0:0:0:0:0:0:10|h[Златошип]|h|r",
+                    name = "Златошип",
+                    count = 1,
+                },
+                {
                     link = "|cffffffff|Hitem:39970:0:0:0:0:0:0:0:10|h[Огнелист]|h|r",
                     name = "Огнелист",
                     count = 287,
@@ -20082,10 +20097,15 @@ ItemStorageDB = {
                     name = "Призрачная поганка",
                     count = 151,
                 },
+                {
+                    link = "|cffffffff|Hitem:8846:0:0:0:0:0:0:0:10|h[Кровь Грома]|h|r",
+                    name = "Кровь Грома",
+                    count = 3,
+                },
             },
         },
         bags = {
-            last_update = 1798057578,
+            last_update = 1798057852,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
