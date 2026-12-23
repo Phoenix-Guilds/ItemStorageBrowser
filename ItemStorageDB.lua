@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798058918
+ItemStorageDB_LastUpdate = 1798058957
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10222,10 +10222,10 @@ ItemStorageDB = {
     },
     {
         name = "Мушкетон",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 12:37:31",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 22:49:17",
         money = 14062,
-        empty = 91,
+        empty = 90,
         location = "Оргриммар",
         items = {
             {
@@ -10246,12 +10246,12 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:43297:0:0:0:0:0:0:0:10|h[Поврежденное ожерелье]|h|r",
                 name = "Поврежденное ожерелье",
-                count = 14,
+                count = 16,
             },
             {
                 link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
                 name = "Смертоносный мушкетон",
-                count = 9,
+                count = 8,
             },
             {
                 link = "|cff1eff00|Hitem:5770:0:0:0:0:0:0:0:10|h[Одеяния Тайны]|h|r",
@@ -10266,7 +10266,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:10561:0:0:0:0:0:0:0:10|h[Мифриловая обшивка]|h|r",
                 name = "Мифриловая обшивка",
-                count = 15,
+                count = 14,
             },
             {
                 link = "|cffffffff|Hitem:10562:0:0:0:0:0:0:0:10|h[Фугасная бомба]|h|r",
@@ -10276,7 +10276,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:11018:0:0:0:0:0:0:0:10|h[Земля Ун'Горо]|h|r",
                 name = "Земля Ун'Горо",
-                count = 499,
+                count = 399,
             },
             {
                 link = "|cffffffff|Hitem:11407:0:0:0:0:0:0:0:10|h[Разорванная шкура медведя]|h|r",
@@ -10429,6 +10429,11 @@ ItemStorageDB = {
                 count = 11,
             },
             {
+                link = "|cffffffff|Hitem:49667:0:0:0:0:0:0:0:10|h[Промокший рецепт]|h|r",
+                name = "Промокший рецепт",
+                count = 1,
+            },
+            {
                 link = "|cffffffff|Hitem:5075:0:0:0:0:0:0:0:10|h[Кровавые осколки]|h|r",
                 name = "Кровавые осколки",
                 count = 22,
@@ -10455,7 +10460,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798018637,
+            last_update = 1798058951,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -10475,7 +10480,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:43297:0:0:0:0:0:0:0:10|h[Поврежденное ожерелье]|h|r",
                     name = "Поврежденное ожерелье",
-                    count = 14,
+                    count = 16,
                 },
                 {
                     link = "|cff1eff00|Hitem:5770:0:0:0:0:0:0:0:10|h[Одеяния Тайны]|h|r",
@@ -10495,7 +10500,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:11018:0:0:0:0:0:0:0:10|h[Земля Ун'Горо]|h|r",
                     name = "Земля Ун'Горо",
-                    count = 499,
+                    count = 399,
                 },
                 {
                     link = "|cffffffff|Hitem:11407:0:0:0:0:0:0:0:10|h[Разорванная шкура медведя]|h|r",
@@ -10648,6 +10653,11 @@ ItemStorageDB = {
                     count = 11,
                 },
                 {
+                    link = "|cffffffff|Hitem:49667:0:0:0:0:0:0:0:10|h[Промокший рецепт]|h|r",
+                    name = "Промокший рецепт",
+                    count = 1,
+                },
+                {
                     link = "|cffffffff|Hitem:5075:0:0:0:0:0:0:0:10|h[Кровавые осколки]|h|r",
                     name = "Кровавые осколки",
                     count = 22,
@@ -10675,17 +10685,17 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798018644,
+            last_update = 1798058952,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
                     name = "Смертоносный мушкетон",
-                    count = 9,
+                    count = 8,
                 },
                 {
                     link = "|cffffffff|Hitem:10561:0:0:0:0:0:0:0:10|h[Мифриловая обшивка]|h|r",
                     name = "Мифриловая обшивка",
-                    count = 15,
+                    count = 14,
                 },
             },
         },
