@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798058101
+ItemStorageDB_LastUpdate = 1798058179
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6253,7 +6253,7 @@ ItemStorageDB = {
     {
         name = "Инженерная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-20 00:06:36",
+        updated_at = "2026-12-23 22:36:19",
         money = 16160,
         empty = 128,
         location = "Оргриммар",
@@ -6321,7 +6321,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:21752:0:0:0:0:0:0:0:10|h[Ториевая оправа]|h|r",
                 name = "Ториевая оправа",
-                count = 15,
+                count = 22,
             },
             {
                 link = "|cffffffff|Hitem:23737:0:0:0:0:0:0:0:10|h[Адамантитовая граната]|h|r",
@@ -6475,7 +6475,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797717977,
+            last_update = 1798058158,
             items = {
                 {
                     link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
@@ -6540,7 +6540,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:21752:0:0:0:0:0:0:0:10|h[Ториевая оправа]|h|r",
                     name = "Ториевая оправа",
-                    count = 15,
+                    count = 22,
                 },
                 {
                     link = "|cffffffff|Hitem:23737:0:0:0:0:0:0:0:10|h[Адамантитовая граната]|h|r",
@@ -6695,7 +6695,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797717978,
+            last_update = 1798058173,
             items = {
             },
         },
