@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798056289
+ItemStorageDB_LastUpdate = 1798056328
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10623,9 +10623,9 @@ ItemStorageDB = {
     {
         name = "Мясушко",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 23:51:11",
+        updated_at = "2026-12-23 22:05:28",
         money = 421424,
-        empty = 49,
+        empty = 48,
         location = "Оргриммар",
         items = {
             {
@@ -10876,7 +10876,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:43013:0:0:0:0:0:0:0:10|h[Охлажденное мясо]|h|r",
                 name = "Охлажденное мясо",
-                count = 300,
+                count = 310,
             },
             {
                 link = "|cffffffff|Hitem:43501:0:0:0:0:0:0:0:10|h[Нордскольское яйцо]|h|r",
@@ -10950,7 +10950,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797976260,
+            last_update = 1798056313,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11240,7 +11240,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797976264,
+            last_update = 1798056321,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
@@ -11365,7 +11365,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:43013:0:0:0:0:0:0:0:10|h[Охлажденное мясо]|h|r",
                     name = "Охлажденное мясо",
-                    count = 300,
+                    count = 310,
                 },
                 {
                     link = "|cffffffff|Hitem:4655:0:0:0:0:0:0:0:10|h[Мясо гигантского моллюска]|h|r",
