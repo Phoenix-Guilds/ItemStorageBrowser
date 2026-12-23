@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798038658
+ItemStorageDB_LastUpdate = 1798038686
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23757,8 +23757,8 @@ ItemStorageDB = {
     },
     {
         name = "Ювелирная",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 15:40:37",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 17:11:26",
         money = 194111,
         empty = 74,
         location = "Оргриммар",
@@ -24170,7 +24170,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798029564,
+            last_update = 1798038679,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -24450,7 +24450,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798029571,
+            last_update = 1798038681,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
