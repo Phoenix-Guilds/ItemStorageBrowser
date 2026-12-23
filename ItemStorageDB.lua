@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798039920
+ItemStorageDB_LastUpdate = 1798039967
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -16772,10 +16772,10 @@ ItemStorageDB = {
     },
     {
         name = "Рыбная",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 03:55:11",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 17:32:47",
         money = 4042,
-        empty = 152,
+        empty = 154,
         location = "Оргриммар",
         items = {
             {
@@ -16926,7 +16926,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:6362:0:0:0:0:0:0:0:10|h[Сырая каменношкурая треска]|h|r",
                 name = "Сырая каменношкурая треска",
-                count = 309,
+                count = 209,
             },
             {
                 link = "|cffffffff|Hitem:8364:0:0:0:0:0:0:0:10|h[Мифрилоголовая форель]|h|r",
@@ -16935,7 +16935,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797900472,
+            last_update = 1798039960,
             items = {
                 {
                     link = "|cffffffff|Hitem:13754:0:0:0:0:0:0:0:10|h[Сырая блестящая мощь-рыба]|h|r",
@@ -17095,13 +17095,8 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797900475,
+            last_update = 1798039961,
             items = {
-                {
-                    link = "|cffffffff|Hitem:6362:0:0:0:0:0:0:0:10|h[Сырая каменношкурая треска]|h|r",
-                    name = "Сырая каменношкурая треска",
-                    count = 100,
-                },
             },
         },
     },
