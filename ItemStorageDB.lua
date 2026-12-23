@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798059267
+ItemStorageDB_LastUpdate = 1798059303
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13923,7 +13923,7 @@ ItemStorageDB = {
     {
         name = "Пыляшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 22:48:38",
+        updated_at = "2026-12-23 22:55:03",
         money = 2157478,
         empty = 77,
         location = "Оргриммар",
@@ -13931,7 +13931,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:10978:0:0:0:0:0:0:0:10|h[Малый мерцающий осколок]|h|r",
                 name = "Малый мерцающий осколок",
-                count = 143,
+                count = 144,
             },
             {
                 link = "|cff0070dd|Hitem:11084:0:0:0:0:0:0:0:10|h[Большой мерцающий осколок]|h|r",
@@ -13941,7 +13941,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:11138:0:0:0:0:0:0:0:10|h[Малый светящийся осколок]|h|r",
                 name = "Малый светящийся осколок",
-                count = 118,
+                count = 119,
             },
             {
                 link = "|cff0070dd|Hitem:11139:0:0:0:0:0:0:0:10|h[Большой светящийся осколок]|h|r",
@@ -14180,12 +14180,12 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798058908,
+            last_update = 1798059296,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10978:0:0:0:0:0:0:0:10|h[Малый мерцающий осколок]|h|r",
                     name = "Малый мерцающий осколок",
-                    count = 143,
+                    count = 144,
                 },
                 {
                     link = "|cff0070dd|Hitem:11084:0:0:0:0:0:0:0:10|h[Большой мерцающий осколок]|h|r",
@@ -14195,7 +14195,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:11138:0:0:0:0:0:0:0:10|h[Малый светящийся осколок]|h|r",
                     name = "Малый светящийся осколок",
-                    count = 118,
+                    count = 119,
                 },
                 {
                     link = "|cff0070dd|Hitem:11139:0:0:0:0:0:0:0:10|h[Большой светящийся осколок]|h|r",
@@ -14395,7 +14395,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798058913,
+            last_update = 1798059298,
             items = {
                 {
                     link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
