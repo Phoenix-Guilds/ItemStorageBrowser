@@ -1,9 +1,9 @@
-ItemStorageDB_LastUpdate = 1798040927
+ItemStorageDB_LastUpdate = 1798021381
 ItemStorageDB = {
     {
         name = "Бумажная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:34:19",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 13:23:01",
         money = 339404,
         empty = 88,
         location = "Оргриммар",
@@ -151,7 +151,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:41103:0:0:0:0:0:0:0:10|h[Символ экзорцизма]|h|r",
                 name = "Символ экзорцизма",
-                count = 4,
+                count = 5,
             },
             {
                 link = "|cffffffff|Hitem:41104:0:0:0:0:0:0:0:10|h[Символ очищения]|h|r",
@@ -1270,7 +1270,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798040050,
+            last_update = 1798020713,
             items = {
                 {
                     link = "|cffffffff|Hitem:40896:0:0:0:0:0:0:0:10|h[Символ неистового восстановления]|h|r",
@@ -1410,7 +1410,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:41103:0:0:0:0:0:0:0:10|h[Символ экзорцизма]|h|r",
                     name = "Символ экзорцизма",
-                    count = 4,
+                    count = 5,
                 },
                 {
                     link = "|cffffffff|Hitem:41104:0:0:0:0:0:0:0:10|h[Символ очищения]|h|r",
@@ -2530,7 +2530,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798040052,
+            last_update = 1798020720,
             items = {
                 {
                     link = "|cff1eff00|Hitem:45912:0:0:0:0:0:0:0:10|h[Книга познания символов]|h|r",
@@ -2577,8 +2577,8 @@ ItemStorageDB = {
     },
     {
         name = "Дробяшка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:10:58",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 12:33:57",
         money = 72710,
         empty = 66,
         location = "Оргриммар",
@@ -3160,7 +3160,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798038651,
+            last_update = 1798018301,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3445,7 +3445,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:2912:0:0:0:0:0:0:0:10|h[Коготь Тенеманта]|h|r",
                     name = "Коготь Тенеманта",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:3203:0:0:0:0:0:0:0:10|h[Массивная треугольная палица]|h|r",
@@ -3665,7 +3665,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798038652,
+            last_update = 1798018339,
             items = {
                 {
                     link = "|cff0070dd|Hitem:13003:0:0:0:0:0:0:0:10|h[Боевой топор лорда Александра]|h|r",
@@ -3730,6 +3730,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:2877:0:0:0:0:0:0:0:10|h[Клеймор бойца]|h|r",
                     name = "Клеймор бойца",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:2912:0:0:0:0:0:0:0:10|h[Коготь Тенеманта]|h|r",
+                    name = "Коготь Тенеманта",
                     count = 1,
                 },
                 {
@@ -3808,7 +3813,7 @@ ItemStorageDB = {
     {
         name = "Дробящая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:20:22",
+        updated_at = "2026-12-19 23:46:33",
         money = 158410,
         empty = 131,
         location = "Оргриммар",
@@ -4015,7 +4020,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798039214,
+            last_update = 1797716786,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23197:0:0:0:0:0:0:0:10|h[Идол Луны]|h|r",
@@ -4220,7 +4225,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798039216,
+            last_update = 1797716788,
             items = {
             },
         },
@@ -4228,7 +4233,7 @@ ItemStorageDB = {
     {
         name = "Запределька",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:23:35",
+        updated_at = "2026-12-19 22:39:37",
         money = 13629,
         empty = 64,
         location = "Оргриммар",
@@ -4955,7 +4960,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798039344,
+            last_update = 1797712768,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10270:0:0:0:0:0:793:0:10|h[Сапоги искусной работы со знаком совы]|h|r",
@@ -5390,7 +5395,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798039346,
+            last_update = 1797712771,
             items = {
                 {
                     link = "|cff1eff00|Hitem:25100:0:0:0:0:0:-14:15:10|h[Ленный клинок со знаком тигра]|h|r",
@@ -5688,7 +5693,7 @@ ItemStorageDB = {
     {
         name = "Извечка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:31:12",
+        updated_at = "2026-12-23 00:14:15",
         money = 899680,
         empty = 105,
         location = "Оргриммар",
@@ -5796,7 +5801,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:7078:0:0:0:0:0:0:0:10|h[Субстанция Огня]|h|r",
                 name = "Субстанция Огня",
-                count = 5,
+                count = 10,
             },
             {
                 link = "|cff1eff00|Hitem:7080:0:0:0:0:0:0:0:10|h[Субстанция Воды]|h|r",
@@ -5950,7 +5955,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798039865,
+            last_update = 1797977630,
             items = {
                 {
                     link = "|cff0070dd|Hitem:9719:0:0:0:0:0:0:0:10|h[Сломанный клинок героев]|h|r",
@@ -6025,7 +6030,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:7078:0:0:0:0:0:0:0:10|h[Субстанция Огня]|h|r",
                     name = "Субстанция Огня",
-                    count = 5,
+                    count = 10,
                 },
                 {
                     link = "|cff1eff00|Hitem:7080:0:0:0:0:0:0:0:10|h[Субстанция Воды]|h|r",
@@ -6170,7 +6175,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798039867,
+            last_update = 1797977639,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
@@ -6668,7 +6673,7 @@ ItemStorageDB = {
     {
         name = "Каменюшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 16:59:25",
+        updated_at = "2026-12-22 23:47:30",
         money = 1405311,
         empty = 78,
         location = "Оргриммар",
@@ -7005,7 +7010,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798037959,
+            last_update = 1797976041,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18335:0:0:0:0:0:0:0:10|h[Нетронутый черный алмаз]|h|r",
@@ -7260,7 +7265,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798037960,
+            last_update = 1797976044,
             items = {
                 {
                     link = "|cff1eff00|Hitem:41976:0:0:0:0:0:0:0:10|h[Титановая цепь для оружия]|h|r",
@@ -7347,8 +7352,8 @@ ItemStorageDB = {
     },
     {
         name = "Карточка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:36:02",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 10:38:34",
         money = 374282,
         empty = 154,
         location = "Оргриммар",
@@ -7555,7 +7560,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798040152,
+            last_update = 1797505086,
             items = {
                 {
                     link = "|cff0070dd|Hitem:19230:0:0:0:0:0:0:0:10|h[Двойка из колоды Зверей]|h|r",
@@ -7690,7 +7695,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798040157,
+            last_update = 1798011476,
             items = {
                 {
                     link = "|cff0070dd|Hitem:44148:0:0:0:0:0:0:0:10|h[Колода Магов]|h|r",
@@ -7768,7 +7773,7 @@ ItemStorageDB = {
     {
         name = "Кожистая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:24:50",
+        updated_at = "2026-12-22 23:36:20",
         money = 324084,
         empty = 200,
         location = "Оргриммар",
@@ -8085,7 +8090,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798039463,
+            last_update = 1797975373,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12607:0:0:0:0:0:0:0:10|h[Сверкающая многоцветная чешуя]|h|r",
@@ -8325,7 +8330,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798039484,
+            last_update = 1797975375,
             items = {
                 {
                     link = "|cff1eff00|Hitem:34207:0:0:0:0:0:0:0:10|h[Упрочнения для перчаток]|h|r",
@@ -8407,10 +8412,10 @@ ItemStorageDB = {
     },
     {
         name = "Колбасная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:32:00",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-21 19:43:21",
         money = 0,
-        empty = 176,
+        empty = 175,
         location = "Оргриммар",
         items = {
             {
@@ -8559,6 +8564,11 @@ ItemStorageDB = {
                 count = 26,
             },
             {
+                link = "|cffffffff|Hitem:5527:0:0:0:0:0:0:0:10|h[Мидии по-гоблински]|h|r",
+                name = "Мидии по-гоблински",
+                count = 13,
+            },
+            {
                 link = "|cffffffff|Hitem:6038:0:0:0:0:0:0:0:10|h[Гигантский жареный моллюск]|h|r",
                 name = "Гигантский жареный моллюск",
                 count = 50,
@@ -8575,7 +8585,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798039913,
+            last_update = 1797874933,
             items = {
                 {
                     link = "|cffffffff|Hitem:12210:0:0:0:0:0:0:0:10|h[Жареный ящер]|h|r",
@@ -8740,17 +8750,22 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798039915,
+            last_update = 1797874933,
             items = {
+                {
+                    link = "|cffffffff|Hitem:5527:0:0:0:0:0:0:0:10|h[Мидии по-гоблински]|h|r",
+                    name = "Мидии по-гоблински",
+                    count = 13,
+                },
             },
         },
     },
     {
         name = "Красочка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:35:38",
+        updated_at = "2026-12-18 23:38:54",
         money = 9413,
-        empty = 175,
+        empty = 174,
         location = "Оргриммар",
         items = {
             {
@@ -8784,6 +8799,11 @@ ItemStorageDB = {
                 count = 36,
             },
             {
+                link = "|cffffffff|Hitem:37101:0:0:0:0:0:0:0:10|h[Бежевые чернила]|h|r",
+                name = "Бежевые чернила",
+                count = 2,
+            },
+            {
                 link = "|cffffffff|Hitem:39469:0:0:0:0:0:0:0:10|h[Чернила лунного сияния]|h|r",
                 name = "Чернила лунного сияния",
                 count = 79,
@@ -8800,7 +8820,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798040128,
+            last_update = 1797629868,
             items = {
                 {
                     link = "|cff1eff00|Hitem:43115:0:0:0:0:0:0:0:10|h[Чернила охотника]|h|r",
@@ -8850,147 +8870,152 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798040133,
+            last_update = 1797629869,
             items = {
+                {
+                    link = "|cffffffff|Hitem:37101:0:0:0:0:0:0:0:10|h[Бежевые чернила]|h|r",
+                    name = "Бежевые чернила",
+                    count = 2,
+                },
             },
         },
     },
     {
         name = "Крошшерный",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:34:39",
+        updated_at = "2026-12-22 23:31:14",
         money = 3895,
-        empty = 178,
+        empty = 176,
         location = "Оргриммар",
         items = {
             {
                 link = "|cffffffff|Hitem:16645:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 1]|h|r",
                 name = "Руководство по использованию крошшера, стр. 1",
-                count = 9,
+                count = 10,
             },
             {
                 link = "|cffffffff|Hitem:16646:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 2]|h|r",
                 name = "Руководство по использованию крошшера, стр. 2",
-                count = 11,
+                count = 12,
             },
             {
                 link = "|cffffffff|Hitem:16647:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 3]|h|r",
                 name = "Руководство по использованию крошшера, стр. 3",
-                count = 21,
+                count = 22,
             },
             {
                 link = "|cffffffff|Hitem:16648:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 4]|h|r",
                 name = "Руководство по использованию крошшера, стр. 4",
-                count = 7,
+                count = 8,
             },
             {
                 link = "|cffffffff|Hitem:16649:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 5]|h|r",
                 name = "Руководство по использованию крошшера, стр. 5",
-                count = 30,
+                count = 31,
             },
             {
                 link = "|cffffffff|Hitem:16650:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 6]|h|r",
                 name = "Руководство по использованию крошшера, стр. 6",
-                count = 14,
+                count = 15,
             },
             {
                 link = "|cffffffff|Hitem:16651:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 7]|h|r",
                 name = "Руководство по использованию крошшера, стр. 7",
-                count = 5,
+                count = 6,
             },
             {
                 link = "|cffffffff|Hitem:16652:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 8]|h|r",
                 name = "Руководство по использованию крошшера, стр. 8",
-                count = 3,
+                count = 4,
             },
             {
                 link = "|cffffffff|Hitem:16653:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 9]|h|r",
                 name = "Руководство по использованию крошшера, стр. 9",
-                count = 14,
+                count = 15,
             },
             {
                 link = "|cffffffff|Hitem:16654:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 10]|h|r",
                 name = "Руководство по использованию крошшера, стр. 10",
-                count = 20,
+                count = 21,
             },
             {
                 link = "|cffffffff|Hitem:16655:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 11]|h|r",
                 name = "Руководство по использованию крошшера, стр. 11",
-                count = 8,
+                count = 9,
             },
             {
                 link = "|cffffffff|Hitem:16656:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 12]|h|r",
                 name = "Руководство по использованию крошшера, стр. 12",
-                count = 8,
+                count = 9,
             },
         },
         bank = {
-            last_update = 1798040072,
+            last_update = 1797975065,
             items = {
                 {
                     link = "|cffffffff|Hitem:16645:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 1]|h|r",
                     name = "Руководство по использованию крошшера, стр. 1",
-                    count = 9,
+                    count = 10,
                 },
                 {
                     link = "|cffffffff|Hitem:16646:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 2]|h|r",
                     name = "Руководство по использованию крошшера, стр. 2",
-                    count = 11,
+                    count = 12,
                 },
                 {
                     link = "|cffffffff|Hitem:16647:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 3]|h|r",
                     name = "Руководство по использованию крошшера, стр. 3",
-                    count = 21,
+                    count = 22,
                 },
                 {
                     link = "|cffffffff|Hitem:16648:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 4]|h|r",
                     name = "Руководство по использованию крошшера, стр. 4",
-                    count = 7,
+                    count = 8,
                 },
                 {
                     link = "|cffffffff|Hitem:16649:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 5]|h|r",
                     name = "Руководство по использованию крошшера, стр. 5",
-                    count = 30,
+                    count = 31,
                 },
                 {
                     link = "|cffffffff|Hitem:16650:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 6]|h|r",
                     name = "Руководство по использованию крошшера, стр. 6",
-                    count = 14,
+                    count = 15,
                 },
                 {
                     link = "|cffffffff|Hitem:16651:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 7]|h|r",
                     name = "Руководство по использованию крошшера, стр. 7",
-                    count = 5,
+                    count = 6,
                 },
                 {
                     link = "|cffffffff|Hitem:16652:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 8]|h|r",
                     name = "Руководство по использованию крошшера, стр. 8",
-                    count = 3,
+                    count = 4,
                 },
                 {
                     link = "|cffffffff|Hitem:16653:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 9]|h|r",
                     name = "Руководство по использованию крошшера, стр. 9",
-                    count = 14,
+                    count = 15,
                 },
                 {
                     link = "|cffffffff|Hitem:16654:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 10]|h|r",
                     name = "Руководство по использованию крошшера, стр. 10",
-                    count = 20,
+                    count = 21,
                 },
                 {
                     link = "|cffffffff|Hitem:16655:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 11]|h|r",
                     name = "Руководство по использованию крошшера, стр. 11",
-                    count = 8,
+                    count = 9,
                 },
                 {
                     link = "|cffffffff|Hitem:16656:0:0:0:0:0:0:0:10|h[Руководство по использованию крошшера, стр. 12]|h|r",
                     name = "Руководство по использованию крошшера, стр. 12",
-                    count = 8,
+                    count = 9,
                 },
             },
         },
         bags = {
-            last_update = 1798040074,
+            last_update = 1797975070,
             items = {
             },
         },
@@ -8998,7 +9023,7 @@ ItemStorageDB = {
     {
         name = "Ларец",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:37:21",
+        updated_at = "2026-12-18 22:16:00",
         money = 3254,
         empty = 94,
         location = "Оргриммар",
@@ -9080,7 +9105,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798040232,
+            last_update = 1797624951,
             items = {
                 {
                     link = "|cff1eff00|Hitem:31952:0:0:0:0:0:0:0:10|h[Кориевый сейф]|h|r",
@@ -9160,7 +9185,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798040237,
+            last_update = 1797624954,
             items = {
             },
         },
@@ -9168,7 +9193,7 @@ ItemStorageDB = {
     {
         name = "Медяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 16:58:53",
+        updated_at = "2026-12-22 23:48:12",
         money = 41967,
         empty = 167,
         location = "Оргриммар",
@@ -9325,7 +9350,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798037925,
+            last_update = 1797976082,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23447:0:0:0:0:0:0:0:10|h[Этерниевый слиток]|h|r",
@@ -9480,15 +9505,15 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798037927,
+            last_update = 1797976087,
             items = {
             },
         },
     },
     {
         name = "Мензурочка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:33:56",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 11:14:20",
         money = 343571,
         empty = 99,
         location = "Оргриммар",
@@ -9805,7 +9830,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798040030,
+            last_update = 1798013653,
             items = {
                 {
                     link = "|cffffffff|Hitem:12190:0:0:0:0:0:0:0:10|h[Зелье спокойного сна]|h|r",
@@ -10015,7 +10040,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798040031,
+            last_update = 1798013654,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
@@ -10128,9 +10153,9 @@ ItemStorageDB = {
     {
         name = "Мушкетон",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:36:57",
+        updated_at = "2026-12-23 12:37:31",
         money = 14062,
-        empty = 93,
+        empty = 91,
         location = "Оргриммар",
         items = {
             {
@@ -10156,7 +10181,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
                 name = "Смертоносный мушкетон",
-                count = 8,
+                count = 9,
             },
             {
                 link = "|cff1eff00|Hitem:5770:0:0:0:0:0:0:0:10|h[Одеяния Тайны]|h|r",
@@ -10171,7 +10196,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:10561:0:0:0:0:0:0:0:10|h[Мифриловая обшивка]|h|r",
                 name = "Мифриловая обшивка",
-                count = 14,
+                count = 15,
             },
             {
                 link = "|cffffffff|Hitem:10562:0:0:0:0:0:0:0:10|h[Фугасная бомба]|h|r",
@@ -10181,7 +10206,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:11018:0:0:0:0:0:0:0:10|h[Земля Ун'Горо]|h|r",
                 name = "Земля Ун'Горо",
-                count = 399,
+                count = 499,
             },
             {
                 link = "|cffffffff|Hitem:11407:0:0:0:0:0:0:0:10|h[Разорванная шкура медведя]|h|r",
@@ -10360,7 +10385,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798036601,
+            last_update = 1798018637,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -10400,7 +10425,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:11018:0:0:0:0:0:0:0:10|h[Земля Ун'Горо]|h|r",
                     name = "Земля Ун'Горо",
-                    count = 399,
+                    count = 499,
                 },
                 {
                     link = "|cffffffff|Hitem:11407:0:0:0:0:0:0:0:10|h[Разорванная шкура медведя]|h|r",
@@ -10580,17 +10605,17 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798036607,
+            last_update = 1798018644,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
                     name = "Смертоносный мушкетон",
-                    count = 8,
+                    count = 9,
                 },
                 {
                     link = "|cffffffff|Hitem:10561:0:0:0:0:0:0:0:10|h[Мифриловая обшивка]|h|r",
                     name = "Мифриловая обшивка",
-                    count = 14,
+                    count = 15,
                 },
             },
         },
@@ -10598,7 +10623,7 @@ ItemStorageDB = {
     {
         name = "Мясушко",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:33:12",
+        updated_at = "2026-12-22 23:51:11",
         money = 421424,
         empty = 49,
         location = "Оргриммар",
@@ -10925,7 +10950,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798039981,
+            last_update = 1797976260,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11215,7 +11240,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798039986,
+            last_update = 1797976264,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
@@ -11368,7 +11393,7 @@ ItemStorageDB = {
     {
         name = "Нордочка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:23:35",
+        updated_at = "2026-12-22 23:59:20",
         money = 3778,
         empty = 81,
         location = "Оргриммар",
@@ -12065,7 +12090,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798039380,
+            last_update = 1797976742,
             items = {
                 {
                     link = "|cff1eff00|Hitem:24886:0:0:0:0:0:-40:39:10|h[Пояс Скеттис с меткой преступника]|h|r",
@@ -12640,7 +12665,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798039382,
+            last_update = 1797976754,
             items = {
                 {
                     link = "|cff1eff00|Hitem:36516:0:0:0:0:0:-40:30:10|h[Племенной клинок с меткой преступника]|h|r",
@@ -12768,7 +12793,7 @@ ItemStorageDB = {
     {
         name = "Ожерельная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:22:09",
+        updated_at = "2026-12-19 23:53:04",
         money = 13785,
         empty = 95,
         location = "Оргриммар",
@@ -13105,7 +13130,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798039321,
+            last_update = 1797717166,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23199:0:0:0:0:0:0:0:10|h[Тотем бури]|h|r",
@@ -13440,15 +13465,15 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798039323,
+            last_update = 1797717179,
             items = {
             },
         },
     },
     {
         name = "Пуляша",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:11:51",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 11:22:51",
         money = 13104,
         empty = 60,
         location = "Оргриммар",
@@ -13625,7 +13650,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798038704,
+            last_update = 1798014140,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12984:0:0:0:0:0:0:0:10|h[Зов небес]|h|r",
@@ -13755,7 +13780,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798038706,
+            last_update = 1798014164,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11630:0:0:0:0:0:0:0:10|h[Каменноосколочная беспатронная пуля]|h|r",
@@ -13808,7 +13833,7 @@ ItemStorageDB = {
     {
         name = "Пыляшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:26:12",
+        updated_at = "2026-12-23 00:18:00",
         money = 2157478,
         empty = 81,
         location = "Оргриммар",
@@ -14065,7 +14090,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798039560,
+            last_update = 1797977686,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10978:0:0:0:0:0:0:0:10|h[Малый мерцающий осколок]|h|r",
@@ -14280,7 +14305,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798039566,
+            last_update = 1797977695,
             items = {
                 {
                     link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
@@ -14327,8 +14352,8 @@ ItemStorageDB = {
     },
     {
         name = "Рец",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:18:48",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 10:57:29",
         money = 64134,
         empty = 14,
         location = "Оргриммар",
@@ -15510,7 +15535,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798039118,
+            last_update = 1798012607,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10605:0:0:0:0:0:0:0:10|h[Чертеж: экстремальные очки магической силы]|h|r",
@@ -16335,7 +16360,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798039121,
+            last_update = 1798012619,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10608:0:0:0:0:0:0:0:10|h[Схема: снайперский прицел]|h|r",
@@ -16732,10 +16757,10 @@ ItemStorageDB = {
     },
     {
         name = "Рыбная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:32:47",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-22 03:55:11",
         money = 4042,
-        empty = 154,
+        empty = 152,
         location = "Оргриммар",
         items = {
             {
@@ -16886,7 +16911,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:6362:0:0:0:0:0:0:0:10|h[Сырая каменношкурая треска]|h|r",
                 name = "Сырая каменношкурая треска",
-                count = 209,
+                count = 309,
             },
             {
                 link = "|cffffffff|Hitem:8364:0:0:0:0:0:0:0:10|h[Мифрилоголовая форель]|h|r",
@@ -16895,7 +16920,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798039960,
+            last_update = 1797900472,
             items = {
                 {
                     link = "|cffffffff|Hitem:13754:0:0:0:0:0:0:0:10|h[Сырая блестящая мощь-рыба]|h|r",
@@ -17055,15 +17080,20 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798039961,
+            last_update = 1797900475,
             items = {
+                {
+                    link = "|cffffffff|Hitem:6362:0:0:0:0:0:0:0:10|h[Сырая каменношкурая треска]|h|r",
+                    name = "Сырая каменношкурая треска",
+                    count = 100,
+                },
             },
         },
     },
     {
         name = "Свитковый",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:36:24",
+        updated_at = "2026-12-22 23:52:42",
         money = 164291,
         empty = 190,
         location = "Оргриммар",
@@ -17295,7 +17325,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798040177,
+            last_update = 1797976352,
             items = {
                 {
                     link = "|cffffffff|Hitem:10308:0:0:0:0:0:0:0:10|h[Свиток интеллекта IV]|h|r",
@@ -17405,7 +17435,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798040179,
+            last_update = 1797976357,
             items = {
                 {
                     link = "|cff0070dd|Hitem:38871:0:0:0:0:0:0:0:10|h[Свиток чар для оружия - похищение жизни]|h|r",
@@ -17532,10 +17562,10 @@ ItemStorageDB = {
     },
     {
         name = "Стартовая",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:18:08",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 12:36:56",
         money = 28852,
-        empty = 87,
+        empty = 96,
         location = "Оргриммар",
         items = {
             {
@@ -17554,16 +17584,6 @@ ItemStorageDB = {
                 count = 1,
             },
             {
-                link = "|cff1eff00|Hitem:11993:0:0:0:0:0:927:0:10|h[Глиняное кольцо со знаком гориллы]|h|r",
-                name = "Глиняное кольцо со знаком гориллы",
-                count = 1,
-            },
-            {
-                link = "|cff1eff00|Hitem:12007:0:0:0:0:0:593:0:10|h[Кольцо прерий со знаком мартышки]|h|r",
-                name = "Кольцо прерий со знаком мартышки",
-                count = 1,
-            },
-            {
                 link = "|cff1eff00|Hitem:14090:0:0:0:0:0:1012:0:10|h[Бисерные брюки со знаком кита]|h|r",
                 name = "Бисерные брюки со знаком кита",
                 count = 1,
@@ -17576,11 +17596,6 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:14109:1892:0:0:0:0:842:0:10|h[Дикарское одеяние со знаком орла]|h|r",
                 name = "Дикарское одеяние со знаком орла",
-                count = 1,
-            },
-            {
-                link = "|cff1eff00|Hitem:14133:0:0:0:0:0:765:0:10|h[Ритуальный мундир со знаком совы]|h|r",
-                name = "Ритуальный мундир со знаком совы",
                 count = 1,
             },
             {
@@ -17644,11 +17659,6 @@ ItemStorageDB = {
                 count = 2,
             },
             {
-                link = "|cff1eff00|Hitem:14571:0:0:0:0:0:0:0:10|h[Накидка дыбогривов]|h|r",
-                name = "Накидка дыбогривов",
-                count = 1,
-            },
-            {
                 link = "|cff1eff00|Hitem:14724:884:0:0:0:0:0:0:10|h[Плащ боевой раскраски]|h|r",
                 name = "Плащ боевой раскраски",
                 count = 1,
@@ -17656,11 +17666,6 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:14725:0:0:0:0:0:0:0:10|h[Боевой пояс боевой раскраски]|h|r",
                 name = "Боевой пояс боевой раскраски",
-                count = 1,
-            },
-            {
-                link = "|cff1eff00|Hitem:14746:0:0:0:0:0:0:0:10|h[Громадный пояс]|h|r",
-                name = "Громадный пояс",
                 count = 1,
             },
             {
@@ -17897,11 +17902,6 @@ ItemStorageDB = {
                 link = "|cff1eff00|Hitem:3291:0:0:0:0:0:0:0:10|h[Короткие штаны предков]|h|r",
                 name = "Короткие штаны предков",
                 count = 2,
-            },
-            {
-                link = "|cff1eff00|Hitem:3313:0:0:0:0:0:0:0:10|h[Парадная кожаная портупея]|h|r",
-                name = "Парадная кожаная портупея",
-                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:3313:1892:0:0:0:0:0:0:10|h[Парадная кожаная портупея]|h|r",
@@ -18199,11 +18199,6 @@ ItemStorageDB = {
                 count = 1,
             },
             {
-                link = "|cff1eff00|Hitem:7108:0:0:0:0:0:1179:0:10|h[Щит пехотинца со знаком медведя]|h|r",
-                name = "Щит пехотинца со знаком медведя",
-                count = 1,
-            },
-            {
                 link = "|cff1eff00|Hitem:7108:929:0:0:0:0:1179:0:10|h[Щит пехотинца со знаком медведя]|h|r",
                 name = "Щит пехотинца со знаком медведя",
                 count = 1,
@@ -18269,11 +18264,6 @@ ItemStorageDB = {
                 count = 2,
             },
             {
-                link = "|cff1eff00|Hitem:9777:0:0:0:0:0:502:0:10|h[Бандитские наручи со знаком волка]|h|r",
-                name = "Бандитские наручи со знаком волка",
-                count = 1,
-            },
-            {
                 link = "|cff1eff00|Hitem:9778:929:0:0:0:0:587:0:10|h[Бандитский кулачный щит со знаком мартышки]|h|r",
                 name = "Бандитский кулачный щит со знаком мартышки",
                 count = 1,
@@ -18313,14 +18303,9 @@ ItemStorageDB = {
                 name = "Наилучшие сапоги с печатью выносливости",
                 count = 1,
             },
-            {
-                link = "|cff1eff00|Hitem:9818:0:0:0:0:0:1191:0:10|h[Укрепленная кольчуга со знаком медведя]|h|r",
-                name = "Укрепленная кольчуга со знаком медведя",
-                count = 1,
-            },
         },
         bank = {
-            last_update = 1798039071,
+            last_update = 1798018601,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10401:927:0:0:0:0:0:0:10|h[Черненые перчатки Братства Справедливости]|h|r",
@@ -18810,7 +18795,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798039082,
+            last_update = 1798018610,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
@@ -18820,31 +18805,6 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:11304:0:0:0:0:0:0:0:10|h[Тонкий длинный лук]|h|r",
                     name = "Тонкий длинный лук",
-                    count = 1,
-                },
-                {
-                    link = "|cff1eff00|Hitem:11993:0:0:0:0:0:927:0:10|h[Глиняное кольцо со знаком гориллы]|h|r",
-                    name = "Глиняное кольцо со знаком гориллы",
-                    count = 1,
-                },
-                {
-                    link = "|cff1eff00|Hitem:12007:0:0:0:0:0:593:0:10|h[Кольцо прерий со знаком мартышки]|h|r",
-                    name = "Кольцо прерий со знаком мартышки",
-                    count = 1,
-                },
-                {
-                    link = "|cff1eff00|Hitem:14133:0:0:0:0:0:765:0:10|h[Ритуальный мундир со знаком совы]|h|r",
-                    name = "Ритуальный мундир со знаком совы",
-                    count = 1,
-                },
-                {
-                    link = "|cff1eff00|Hitem:14571:0:0:0:0:0:0:0:10|h[Накидка дыбогривов]|h|r",
-                    name = "Накидка дыбогривов",
-                    count = 1,
-                },
-                {
-                    link = "|cff1eff00|Hitem:14746:0:0:0:0:0:0:0:10|h[Громадный пояс]|h|r",
-                    name = "Громадный пояс",
                     count = 1,
                 },
                 {
@@ -18920,11 +18880,6 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:3199:20319:0:0:0:0:851:0:10|h[Грозный Убийца со знаком орла]|h|r",
                     name = "Грозный Убийца со знаком орла",
-                    count = 1,
-                },
-                {
-                    link = "|cff1eff00|Hitem:3313:0:0:0:0:0:0:0:10|h[Парадная кожаная портупея]|h|r",
-                    name = "Парадная кожаная портупея",
                     count = 1,
                 },
                 {
@@ -19043,11 +18998,6 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
-                    link = "|cff1eff00|Hitem:7108:0:0:0:0:0:1179:0:10|h[Щит пехотинца со знаком медведя]|h|r",
-                    name = "Щит пехотинца со знаком медведя",
-                    count = 1,
-                },
-                {
                     link = "|cff1eff00|Hitem:789:20244:0:0:0:0:1182:0:10|h[Боевой молот упорства со знаком медведя]|h|r",
                     name = "Боевой молот упорства со знаком медведя",
                     count = 1,
@@ -19097,26 +19047,16 @@ ItemStorageDB = {
                     name = "Охотничий лук",
                     count = 3,
                 },
-                {
-                    link = "|cff1eff00|Hitem:9777:0:0:0:0:0:502:0:10|h[Бандитские наручи со знаком волка]|h|r",
-                    name = "Бандитские наручи со знаком волка",
-                    count = 1,
-                },
-                {
-                    link = "|cff1eff00|Hitem:9818:0:0:0:0:0:1191:0:10|h[Укрепленная кольчуга со знаком медведя]|h|r",
-                    name = "Укрепленная кольчуга со знаком медведя",
-                    count = 1,
-                },
             },
         },
     },
     {
         name = "Сумчатая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:48:47",
+        updated_at = "2026-12-21 22:12:11",
         money = 45,
-        empty = 104,
-        location = "",
+        empty = 100,
+        location = "Оргриммар",
         items = {
             {
                 link = "|cff0070dd|Hitem:23775:0:0:0:0:0:0:0:10|h[Титановый ящик с инструментами]|h|r",
@@ -19136,7 +19076,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:21841:0:0:0:0:0:0:0:10|h[Сумка из ткани Пустоты]|h|r",
                 name = "Сумка из ткани Пустоты",
-                count = 49,
+                count = 53,
             },
             {
                 link = "|cff1eff00|Hitem:30745:0:0:0:0:0:0:0:10|h[Тяжелый ящик с инструментами]|h|r",
@@ -19235,12 +19175,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798040685,
+            last_update = 1797883891,
             items = {
                 {
                     link = "|cff1eff00|Hitem:21841:0:0:0:0:0:0:0:10|h[Сумка из ткани Пустоты]|h|r",
                     name = "Сумка из ткани Пустоты",
-                    count = 10,
+                    count = 14,
                 },
                 {
                     link = "|cff1eff00|Hitem:41599:0:0:0:0:0:0:0:10|h[Сумка из ледяной ткани]|h|r",
@@ -19253,8 +19193,8 @@ ItemStorageDB = {
     {
         name = "Тернистая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:35:13",
-        money = 371092,
+        updated_at = "2026-12-22 23:30:33",
+        money = 368092,
         empty = 44,
         location = "Оргриммар",
         items = {
@@ -19335,7 +19275,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798040096,
+            last_update = 1797974978,
             items = {
                 {
                     link = "|cffffffff|Hitem:2725:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 1]|h|r",
@@ -19365,7 +19305,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798040108,
+            last_update = 1797975006,
             items = {
                 {
                     link = "|cffffffff|Hitem:2725:0:0:0:0:0:0:0:10|h[Зеленые холмы Тернистой долины: стр. 1]|h|r",
@@ -19448,7 +19388,7 @@ ItemStorageDB = {
     {
         name = "Тканюшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:24:06",
+        updated_at = "2026-12-22 23:48:52",
         money = 312642,
         empty = 168,
         location = "Оргриммар",
@@ -19575,7 +19515,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798039439,
+            last_update = 1797976116,
             items = {
                 {
                     link = "|cff1eff00|Hitem:21842:0:0:0:0:0:0:0:10|h[Рулон прочной ткани Пустоты]|h|r",
@@ -19690,7 +19630,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798039441,
+            last_update = 1797976118,
             items = {
                 {
                     link = "|cff0070dd|Hitem:41601:0:0:0:0:0:0:0:10|h[Сияющая чародейская нить]|h|r",
@@ -19707,8 +19647,8 @@ ItemStorageDB = {
     },
     {
         name = "Травяная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:25:35",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 11:08:33",
         money = 475064,
         empty = 169,
         location = "Оргриммар",
@@ -19925,7 +19865,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798039526,
+            last_update = 1798013283,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -20105,7 +20045,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798039530,
+            last_update = 1798013308,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
@@ -20147,8 +20087,8 @@ ItemStorageDB = {
     },
     {
         name = "Царапучка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:36:47",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-22 22:46:49",
         money = 14656,
         empty = 100,
         location = "Оргриммар",
@@ -20185,7 +20125,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798040198,
+            last_update = 1797968765,
             items = {
                 {
                     link = "|cffffffff|Hitem:1288:0:0:0:0:0:0:0:10|h[Большая ядовитая железа]|h|r",
@@ -20220,17 +20160,17 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798040201,
+            last_update = 1797968767,
             items = {
             },
         },
     },
     {
         name = "Шмотный",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:21:49",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 02:11:25",
         money = 336703,
-        empty = 59,
+        empty = 57,
         location = "Оргриммар",
         items = {
             {
@@ -20676,7 +20616,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:37743:0:0:0:0:0:0:0:10|h[Набедренники озверения]|h|r",
                 name = "Набедренники озверения",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:37744:0:0:0:0:0:0:0:10|h[Ботинки стылой крови]|h|r",
@@ -20841,7 +20781,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:37783:0:0:0:0:0:0:0:10|h[Закаленный кровью наплеч]|h|r",
                 name = "Закаленный кровью наплеч",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:37785:0:0:0:0:0:0:0:10|h[Ремень ревущего берсеркера]|h|r",
@@ -21250,7 +21190,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798039296,
+            last_update = 1797981079,
             items = {
                 {
                     link = "|cff0070dd|Hitem:28494:0:0:0:0:0:-52:41:10|h[Наголенники ворона-стража с символом похода]|h|r",
@@ -21913,11 +21853,6 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cff0070dd|Hitem:44670:0:0:0:0:0:-37:75:10|h[Пояс Печати душ с меткой целителя]|h|r",
-                    name = "Пояс Печати душ с меткой целителя",
-                    count = 1,
-                },
-                {
                     link = "|cff0070dd|Hitem:44670:0:0:0:0:0:-45:75:10|h[Пояс Печати душ с меткой победителя]|h|r",
                     name = "Пояс Печати душ с меткой победителя",
                     count = 1,
@@ -22003,11 +21938,6 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cff0070dd|Hitem:44676:0:0:0:0:0:-88:108:10|h[Поножи Сиреяна с меткой предсказателя]|h|r",
-                    name = "Поножи Сиреяна с меткой предсказателя",
-                    count = 1,
-                },
-                {
                     link = "|cff0070dd|Hitem:44676:0:0:0:0:0:-89:108:10|h[Поножи Сиреяна с меткой вора]|h|r",
                     name = "Поножи Сиреяна с меткой вора",
                     count = 1,
@@ -22030,11 +21960,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:44685:0:0:0:0:0:-93:87:10|h[Наплеч окаменелой паутины с печатью восстановления]|h|r",
                     name = "Наплеч окаменелой паутины с печатью восстановления",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:44686:0:0:0:0:0:-36:87:10|h[Повязки эфириального ужаса с меткой волшебника]|h|r",
-                    name = "Повязки эфириального ужаса с меткой волшебника",
                     count = 1,
                 },
                 {
@@ -22085,7 +22010,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798039299,
+            last_update = 1797981079,
             items = {
                 {
                     link = "|cff0070dd|Hitem:31145:0:0:0:0:0:0:0:10|h[Головной убор спящего]|h|r",
@@ -22148,6 +22073,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cff0070dd|Hitem:37743:0:0:0:0:0:0:0:10|h[Набедренники озверения]|h|r",
+                    name = "Набедренники озверения",
+                    count = 1,
+                },
+                {
                     link = "|cff0070dd|Hitem:37744:0:0:0:0:0:0:0:10|h[Ботинки стылой крови]|h|r",
                     name = "Ботинки стылой крови",
                     count = 1,
@@ -22190,7 +22120,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:37783:0:0:0:0:0:0:0:10|h[Закаленный кровью наплеч]|h|r",
                     name = "Закаленный кровью наплеч",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:37785:0:0:0:0:0:0:0:10|h[Ремень ревущего берсеркера]|h|r",
@@ -22223,6 +22153,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cff0070dd|Hitem:44670:0:0:0:0:0:-37:75:10|h[Пояс Печати душ с меткой целителя]|h|r",
+                    name = "Пояс Печати душ с меткой целителя",
+                    count = 1,
+                },
+                {
                     link = "|cff0070dd|Hitem:44671:0:0:0:0:0:-90:108:10|h[Стеганые набедренники Верховного лорда с меткой некроманта]|h|r",
                     name = "Стеганые набедренники Верховного лорда с меткой некроманта",
                     count = 1,
@@ -22238,6 +22173,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cff0070dd|Hitem:44676:0:0:0:0:0:-88:108:10|h[Поножи Сиреяна с меткой предсказателя]|h|r",
+                    name = "Поножи Сиреяна с меткой предсказателя",
+                    count = 1,
+                },
+                {
                     link = "|cff0070dd|Hitem:44676:0:0:0:0:0:-90:108:10|h[Поножи Сиреяна с меткой некроманта]|h|r",
                     name = "Поножи Сиреяна с меткой некроманта",
                     count = 1,
@@ -22245,6 +22185,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:44677:0:0:0:0:0:-88:116:10|h[Ножные латы вечного наблюдателя с меткой предсказателя]|h|r",
                     name = "Ножные латы вечного наблюдателя с меткой предсказателя",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:44686:0:0:0:0:0:-36:87:10|h[Повязки эфириального ужаса с меткой волшебника]|h|r",
+                    name = "Повязки эфириального ужаса с меткой волшебника",
                     count = 1,
                 },
                 {
@@ -22278,7 +22223,7 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 18:22:18",
+        updated_at = "2026-12-23 11:25:19",
         money = 173936,
         empty = 47,
         location = "Оргриммар",
@@ -23713,9 +23658,9 @@ ItemStorageDB = {
     {
         name = "Ювелирная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:11:26",
+        updated_at = "2026-12-23 00:04:18",
         money = 194111,
-        empty = 74,
+        empty = 72,
         location = "Оргриммар",
         items = {
             {
@@ -24049,6 +23994,11 @@ ItemStorageDB = {
                 count = 3,
             },
             {
+                link = "|cff1eff00|Hitem:21933:0:0:0:0:0:0:0:10|h[Толстое бронзовое ожерелье]|h|r",
+                name = "Толстое бронзовое ожерелье",
+                count = 1,
+            },
+            {
                 link = "|cff1eff00|Hitem:29159:0:0:0:0:0:0:0:10|h[Светящееся ториевое кольцо]|h|r",
                 name = "Светящееся ториевое кольцо",
                 count = 3,
@@ -24067,6 +24017,11 @@ ItemStorageDB = {
                 link = "|cff1eff00|Hitem:30422:0:0:0:0:0:0:0:10|h[Бриллиантовое кольцо концентрации]|h|r",
                 name = "Бриллиантовое кольцо концентрации",
                 count = 3,
+            },
+            {
+                link = "|cff1eff00|Hitem:4998:0:0:0:0:0:0:0:10|h[Кровавое кольцо]|h|r",
+                name = "Кровавое кольцо",
+                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:5009:0:0:0:0:0:0:0:10|h[Кольцо подчинения разума]|h|r",
@@ -24125,7 +24080,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798038679,
+            last_update = 1797977046,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -24373,6 +24328,11 @@ ItemStorageDB = {
                     count = 3,
                 },
                 {
+                    link = "|cff1eff00|Hitem:4998:0:0:0:0:0:0:0:10|h[Кровавое кольцо]|h|r",
+                    name = "Кровавое кольцо",
+                    count = 1,
+                },
+                {
                     link = "|cff1eff00|Hitem:5009:0:0:0:0:0:0:0:10|h[Кольцо подчинения разума]|h|r",
                     name = "Кольцо подчинения разума",
                     count = 1,
@@ -24405,7 +24365,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798038681,
+            last_update = 1797977048,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
@@ -24513,6 +24473,11 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
+                    link = "|cff1eff00|Hitem:21933:0:0:0:0:0:0:0:10|h[Толстое бронзовое ожерелье]|h|r",
+                    name = "Толстое бронзовое ожерелье",
+                    count = 1,
+                },
+                {
                     link = "|cff1eff00|Hitem:5079:0:0:0:0:0:0:0:10|h[Глаз ледяного василиска]|h|r",
                     name = "Глаз ледяного василиска",
                     count = 1,
@@ -24548,7 +24513,7 @@ ItemStorageDB = {
     {
         name = "Сокетная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 17:23:35",
+        updated_at = "2026-12-20 15:46:28",
         money = 13534,
         empty = 184,
         location = "Оргриммар",
@@ -24655,7 +24620,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798039402,
+            last_update = 1797774371,
             items = {
                 {
                     link = "|cff0070dd|Hitem:40012:0:0:0:0:0:0:0:10|h[Сверкающее сияние осени]|h|r",
@@ -24760,7 +24725,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798039405,
+            last_update = 1797774376,
             items = {
             },
         },
