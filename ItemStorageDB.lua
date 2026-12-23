@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798039044
+ItemStorageDB_LastUpdate = 1798039088
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17587,8 +17587,8 @@ ItemStorageDB = {
     },
     {
         name = "Стартовая",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 15:45:22",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 17:18:08",
         money = 28852,
         empty = 87,
         location = "Оргриммар",
@@ -18375,7 +18375,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798018601,
+            last_update = 1798039071,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10401:927:0:0:0:0:0:0:10|h[Черненые перчатки Братства Справедливости]|h|r",
@@ -18865,7 +18865,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798029912,
+            last_update = 1798039082,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
