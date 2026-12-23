@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798056328
+ItemStorageDB_LastUpdate = 1798056463
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20087,10 +20087,10 @@ ItemStorageDB = {
     },
     {
         name = "Царапучка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 22:46:49",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-23 22:07:43",
         money = 14656,
-        empty = 100,
+        empty = 99,
         location = "Оргриммар",
         items = {
             {
@@ -20101,7 +20101,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:1475:0:0:0:0:0:0:0:10|h[Малая ядовитая железа]|h|r",
                 name = "Малая ядовитая железа",
-                count = 87,
+                count = 94,
             },
             {
                 link = "|cffffffff|Hitem:19441:0:0:0:0:0:0:0:10|h[Огромная ядовитая железа]|h|r",
@@ -20125,7 +20125,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797968765,
+            last_update = 1798056455,
             items = {
                 {
                     link = "|cffffffff|Hitem:1288:0:0:0:0:0:0:0:10|h[Большая ядовитая железа]|h|r",
@@ -20135,7 +20135,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:1475:0:0:0:0:0:0:0:10|h[Малая ядовитая железа]|h|r",
                     name = "Малая ядовитая железа",
-                    count = 87,
+                    count = 94,
                 },
                 {
                     link = "|cffffffff|Hitem:19441:0:0:0:0:0:0:0:10|h[Огромная ядовитая железа]|h|r",
@@ -20160,7 +20160,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797968767,
+            last_update = 1798056457,
             items = {
             },
         },
