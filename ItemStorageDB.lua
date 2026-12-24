@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798070582
+ItemStorageDB_LastUpdate = 1798070695
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6282,10 +6282,10 @@ ItemStorageDB = {
     },
     {
         name = "Инженерная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 22:36:19",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-24 03:04:55",
         money = 16160,
-        empty = 128,
+        empty = 129,
         location = "Оргриммар",
         items = {
             {
@@ -6416,7 +6416,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:40893:0:0:0:0:0:0:0:10|h[Заостренная кирка]|h|r",
                 name = "Заостренная кирка",
-                count = 5,
+                count = 4,
             },
             {
                 link = "|cffffffff|Hitem:4357:0:0:0:0:0:0:0:10|h[Грубое взрывчатое вещество]|h|r",
@@ -6505,7 +6505,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798058158,
+            last_update = 1798070670,
             items = {
                 {
                     link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
@@ -6635,7 +6635,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:40893:0:0:0:0:0:0:0:10|h[Заостренная кирка]|h|r",
                     name = "Заостренная кирка",
-                    count = 5,
+                    count = 4,
                 },
                 {
                     link = "|cffffffff|Hitem:4357:0:0:0:0:0:0:0:10|h[Грубое взрывчатое вещество]|h|r",
@@ -6725,7 +6725,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798058173,
+            last_update = 1798070679,
             items = {
             },
         },
