@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798072597
+ItemStorageDB_LastUpdate = 1798072699
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -7823,7 +7823,7 @@ ItemStorageDB = {
     {
         name = "Кожистая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-24 02:52:03",
+        updated_at = "2026-12-24 03:38:19",
         money = 324084,
         empty = 196,
         location = "Оргриммар",
@@ -7916,7 +7916,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2318:0:0:0:0:0:0:0:10|h[Тонкая кожа]|h|r",
                 name = "Тонкая кожа",
-                count = 50,
+                count = 47,
             },
             {
                 link = "|cffffffff|Hitem:2319:0:0:0:0:0:0:0:10|h[Жесткая кожа]|h|r",
@@ -8140,7 +8140,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798069645,
+            last_update = 1798072642,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12607:0:0:0:0:0:0:0:10|h[Сверкающая многоцветная чешуя]|h|r",
@@ -8195,7 +8195,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2318:0:0:0:0:0:0:0:10|h[Тонкая кожа]|h|r",
                     name = "Тонкая кожа",
-                    count = 50,
+                    count = 47,
                 },
                 {
                     link = "|cffffffff|Hitem:2319:0:0:0:0:0:0:0:10|h[Жесткая кожа]|h|r",
@@ -8380,7 +8380,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798069653,
+            last_update = 1798072650,
             items = {
                 {
                     link = "|cff1eff00|Hitem:34207:0:0:0:0:0:0:0:10|h[Упрочнения для перчаток]|h|r",
