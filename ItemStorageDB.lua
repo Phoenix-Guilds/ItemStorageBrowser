@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798140437
+ItemStorageDB_LastUpdate = 1798140496
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22432,10 +22432,10 @@ ItemStorageDB = {
     },
     {
         name = "Шмоточка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-24 02:21:02",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-24 21:28:16",
         money = 153936,
-        empty = 55,
+        empty = 57,
         location = "Оргриммар",
         items = {
             {
@@ -22681,7 +22681,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13124:0:0:0:0:0:0:0:10|h[Сапоги из чешуи равазавра]|h|r",
                 name = "Сапоги из чешуи равазавра",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13125:0:0:0:0:0:0:0:10|h[Эльфийские плетеные сапоги]|h|r",
@@ -22981,7 +22981,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:9435:0:0:0:0:0:0:0:10|h[Решетчатые костяные рукавицы]|h|r",
                 name = "Решетчатые костяные рукавицы",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:10331:0:0:0:0:0:0:0:10|h[Алые рукавицы]|h|r",
@@ -23095,7 +23095,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798068023,
+            last_update = 1798140476,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -23330,7 +23330,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13124:0:0:0:0:0:0:0:10|h[Сапоги из чешуи равазавра]|h|r",
                     name = "Сапоги из чешуи равазавра",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13125:0:0:0:0:0:0:0:10|h[Эльфийские плетеные сапоги]|h|r",
@@ -23595,7 +23595,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:9435:0:0:0:0:0:0:0:10|h[Решетчатые костяные рукавицы]|h|r",
                     name = "Решетчатые костяные рукавицы",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cffa335ee|Hitem:14552:0:0:0:0:0:0:0:10|h[Тюремное наплечье]|h|r",
@@ -23625,7 +23625,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798068030,
+            last_update = 1798140488,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
