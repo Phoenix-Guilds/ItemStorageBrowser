@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798073181
+ItemStorageDB_LastUpdate = 1798073709
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6733,9 +6733,9 @@ ItemStorageDB = {
     {
         name = "Каменюшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-24 03:35:08",
+        updated_at = "2026-12-24 03:55:09",
         money = 1405311,
-        empty = 81,
+        empty = 82,
         location = "Оргриммар",
         items = {
             {
@@ -6811,7 +6811,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:1206:0:0:0:0:0:0:0:10|h[Моховой агат]|h|r",
                 name = "Моховой агат",
-                count = 108,
+                count = 88,
             },
             {
                 link = "|cff1eff00|Hitem:1210:0:0:0:0:0:0:0:10|h[Камень теней]|h|r",
@@ -7065,7 +7065,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798072466,
+            last_update = 1798073218,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18335:0:0:0:0:0:0:0:10|h[Нетронутый черный алмаз]|h|r",
@@ -7140,7 +7140,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:1206:0:0:0:0:0:0:0:10|h[Моховой агат]|h|r",
                     name = "Моховой агат",
-                    count = 108,
+                    count = 88,
                 },
                 {
                     link = "|cff1eff00|Hitem:1210:0:0:0:0:0:0:0:10|h[Камень теней]|h|r",
@@ -7315,7 +7315,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798072475,
+            last_update = 1798073228,
             items = {
                 {
                     link = "|cff1eff00|Hitem:41976:0:0:0:0:0:0:0:10|h[Титановая цепь для оружия]|h|r",
