@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798073925
+ItemStorageDB_LastUpdate = 1798074119
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6283,9 +6283,9 @@ ItemStorageDB = {
     {
         name = "Инженерная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-24 03:04:55",
+        updated_at = "2026-12-24 04:01:59",
         money = 16160,
-        empty = 129,
+        empty = 128,
         location = "Оргриммар",
         items = {
             {
@@ -6505,7 +6505,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798070670,
+            last_update = 1798074082,
             items = {
                 {
                     link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
@@ -6665,12 +6665,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:4371:0:0:0:0:0:0:0:10|h[Бронзовая трубка]|h|r",
                     name = "Бронзовая трубка",
-                    count = 41,
-                },
-                {
-                    link = "|cffffffff|Hitem:4375:0:0:0:0:0:0:0:10|h[Трещащий бронзовый механизм]|h|r",
-                    name = "Трещащий бронзовый механизм",
-                    count = 28,
+                    count = 13,
                 },
                 {
                     link = "|cffffffff|Hitem:4377:0:0:0:0:0:0:0:10|h[Тяжелое взрывчатое вещество]|h|r",
@@ -6725,8 +6720,18 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798070679,
+            last_update = 1798074086,
             items = {
+                {
+                    link = "|cffffffff|Hitem:4371:0:0:0:0:0:0:0:10|h[Бронзовая трубка]|h|r",
+                    name = "Бронзовая трубка",
+                    count = 28,
+                },
+                {
+                    link = "|cffffffff|Hitem:4375:0:0:0:0:0:0:0:10|h[Трещащий бронзовый механизм]|h|r",
+                    name = "Трещащий бронзовый механизм",
+                    count = 28,
+                },
             },
         },
     },
