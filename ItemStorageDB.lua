@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798142283
+ItemStorageDB_LastUpdate = 1798142334
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17612,10 +17612,10 @@ ItemStorageDB = {
     },
     {
         name = "Стартовая",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-24 21:50:38",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-24 22:58:54",
         money = 28852,
-        empty = 85,
+        empty = 86,
         location = "Оргриммар",
         items = {
             {
@@ -17856,11 +17856,6 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:15509:856:0:0:0:0:1182:0:10|h[Повязки рубаки со знаком медведя]|h|r",
                 name = "Повязки рубаки со знаком медведя",
-                count = 1,
-            },
-            {
-                link = "|cff1eff00|Hitem:15513:0:0:0:0:0:1018:0:10|h[Наплечье рубаки со знаком кита]|h|r",
-                name = "Наплечье рубаки со знаком кита",
                 count = 1,
             },
             {
@@ -18390,7 +18385,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798141828,
+            last_update = 1798142315,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10401:927:0:0:0:0:0:0:10|h[Черненые перчатки Братства Справедливости]|h|r",
@@ -18575,11 +18570,6 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:15509:856:0:0:0:0:1182:0:10|h[Повязки рубаки со знаком медведя]|h|r",
                     name = "Повязки рубаки со знаком медведя",
-                    count = 1,
-                },
-                {
-                    link = "|cff1eff00|Hitem:15513:0:0:0:0:0:1018:0:10|h[Наплечье рубаки со знаком кита]|h|r",
-                    name = "Наплечье рубаки со знаком кита",
                     count = 1,
                 },
                 {
@@ -18915,7 +18905,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798141828,
+            last_update = 1798142324,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
