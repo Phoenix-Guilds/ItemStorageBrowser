@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798073709
+ItemStorageDB_LastUpdate = 1798073925
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13543,9 +13543,9 @@ ItemStorageDB = {
     {
         name = "Пуляша",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-24 02:26:07",
+        updated_at = "2026-12-24 03:58:45",
         money = 13104,
-        empty = 60,
+        empty = 57,
         location = "Оргриммар",
         items = {
             {
@@ -13591,7 +13591,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13037:0:0:0:0:0:0:0:10|h[Оса Хрустальных сосен]|h|r",
                 name = "Оса Хрустальных сосен",
-                count = 5,
+                count = 4,
             },
             {
                 link = "|cff0070dd|Hitem:13038:0:0:0:0:0:0:0:10|h[Быстроветр]|h|r",
@@ -13714,13 +13714,18 @@ ItemStorageDB = {
                 count = 13,
             },
             {
+                link = "|cffffffff|Hitem:4406:0:0:0:0:0:0:0:10|h[Обычный прицел]|h|r",
+                name = "Обычный прицел",
+                count = 19,
+            },
+            {
                 link = "|cffffffff|Hitem:44739:0:0:0:0:0:0:0:10|h[Рефракторный прицел с бриллиантовой огранкой]|h|r",
                 name = "Рефракторный прицел с бриллиантовой огранкой",
                 count = 20,
             },
         },
         bank = {
-            last_update = 1798068288,
+            last_update = 1798073768,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12984:0:0:0:0:0:0:0:10|h[Зов небес]|h|r",
@@ -13760,7 +13765,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13037:0:0:0:0:0:0:0:10|h[Оса Хрустальных сосен]|h|r",
                     name = "Оса Хрустальных сосен",
-                    count = 5,
+                    count = 4,
                 },
                 {
                     link = "|cff0070dd|Hitem:13038:0:0:0:0:0:0:0:10|h[Быстроветр]|h|r",
@@ -13850,7 +13855,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798068333,
+            last_update = 1798073911,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11630:0:0:0:0:0:0:0:10|h[Каменноосколочная беспатронная пуля]|h|r",
@@ -13891,6 +13896,11 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:4405:0:0:0:0:0:0:0:10|h[Кустарный прицел]|h|r",
                     name = "Кустарный прицел",
                     count = 13,
+                },
+                {
+                    link = "|cffffffff|Hitem:4406:0:0:0:0:0:0:0:10|h[Обычный прицел]|h|r",
+                    name = "Обычный прицел",
+                    count = 19,
                 },
                 {
                     link = "|cffffffff|Hitem:44739:0:0:0:0:0:0:0:10|h[Рефракторный прицел с бриллиантовой огранкой]|h|r",
