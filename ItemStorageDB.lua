@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798112483
+ItemStorageDB_LastUpdate = 1798112557
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9193,9 +9193,9 @@ ItemStorageDB = {
     {
         name = "Медяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-24 04:13:25",
+        updated_at = "2026-12-24 14:42:37",
         money = 41967,
-        empty = 151,
+        empty = 152,
         location = "Оргриммар",
         items = {
             {
@@ -9226,7 +9226,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:2842:0:0:0:0:0:0:0:10|h[Серебряный слиток]|h|r",
                 name = "Серебряный слиток",
-                count = 600,
+                count = 586,
             },
             {
                 link = "|cff1eff00|Hitem:3577:0:0:0:0:0:0:0:10|h[Золотой слиток]|h|r",
@@ -9350,7 +9350,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798074149,
+            last_update = 1798112509,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9465,7 +9465,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3575:0:0:0:0:0:0:0:10|h[Железный слиток]|h|r",
                     name = "Железный слиток",
-                    count = 351,
+                    count = 251,
                 },
                 {
                     link = "|cffffffff|Hitem:3576:0:0:0:0:0:0:0:10|h[Оловянный слиток]|h|r",
@@ -9505,12 +9505,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798074150,
+            last_update = 1798112512,
             items = {
                 {
-                    link = "|cff1eff00|Hitem:2842:0:0:0:0:0:0:0:10|h[Серебряный слиток]|h|r",
-                    name = "Серебряный слиток",
-                    count = 14,
+                    link = "|cffffffff|Hitem:3575:0:0:0:0:0:0:0:10|h[Железный слиток]|h|r",
+                    name = "Железный слиток",
+                    count = 100,
                 },
             },
         },
