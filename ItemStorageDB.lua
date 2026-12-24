@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798074868
+ItemStorageDB_LastUpdate = 1798074966
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6283,9 +6283,9 @@ ItemStorageDB = {
     {
         name = "Инженерная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-24 04:01:59",
+        updated_at = "2026-12-24 04:16:06",
         money = 16160,
-        empty = 128,
+        empty = 130,
         location = "Оргриммар",
         items = {
             {
@@ -6446,12 +6446,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:4371:0:0:0:0:0:0:0:10|h[Бронзовая трубка]|h|r",
                 name = "Бронзовая трубка",
-                count = 41,
-            },
-            {
-                link = "|cffffffff|Hitem:4375:0:0:0:0:0:0:0:10|h[Трещащий бронзовый механизм]|h|r",
-                name = "Трещащий бронзовый механизм",
-                count = 28,
+                count = 13,
             },
             {
                 link = "|cffffffff|Hitem:4377:0:0:0:0:0:0:0:10|h[Тяжелое взрывчатое вещество]|h|r",
@@ -6505,7 +6500,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798074082,
+            last_update = 1798074932,
             items = {
                 {
                     link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
@@ -6720,18 +6715,8 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798074086,
+            last_update = 1798074957,
             items = {
-                {
-                    link = "|cffffffff|Hitem:4371:0:0:0:0:0:0:0:10|h[Бронзовая трубка]|h|r",
-                    name = "Бронзовая трубка",
-                    count = 28,
-                },
-                {
-                    link = "|cffffffff|Hitem:4375:0:0:0:0:0:0:0:10|h[Трещащий бронзовый механизм]|h|r",
-                    name = "Трещащий бронзовый механизм",
-                    count = 28,
-                },
             },
         },
     },
