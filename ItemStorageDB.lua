@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798141886
+ItemStorageDB_LastUpdate = 1798142065
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -16808,9 +16808,9 @@ ItemStorageDB = {
     {
         name = "Рыбная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 03:55:11",
+        updated_at = "2026-12-24 22:54:25",
         money = 4042,
-        empty = 152,
+        empty = 128,
         location = "Оргриммар",
         items = {
             {
@@ -16951,7 +16951,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:6308:0:0:0:0:0:0:0:10|h[Сырая ощетиненная зубатка]|h|r",
                 name = "Сырая ощетиненная зубатка",
-                count = 29,
+                count = 1329,
             },
             {
                 link = "|cffffffff|Hitem:6361:0:0:0:0:0:0:0:10|h[Сырой радужный тунец]|h|r",
@@ -16961,7 +16961,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:6362:0:0:0:0:0:0:0:10|h[Сырая каменношкурая треска]|h|r",
                 name = "Сырая каменношкурая треска",
-                count = 309,
+                count = 209,
             },
             {
                 link = "|cffffffff|Hitem:8364:0:0:0:0:0:0:0:10|h[Мифрилоголовая форель]|h|r",
@@ -17130,12 +17130,12 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797900475,
+            last_update = 1798142057,
             items = {
                 {
-                    link = "|cffffffff|Hitem:6362:0:0:0:0:0:0:0:10|h[Сырая каменношкурая треска]|h|r",
-                    name = "Сырая каменношкурая треска",
-                    count = 100,
+                    link = "|cffffffff|Hitem:6308:0:0:0:0:0:0:0:10|h[Сырая ощетиненная зубатка]|h|r",
+                    name = "Сырая ощетиненная зубатка",
+                    count = 1300,
                 },
             },
         },
