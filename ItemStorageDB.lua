@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798238856
+ItemStorageDB_LastUpdate = 1798238932
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22078,9 +22078,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 00:27:44",
+        updated_at = "2026-12-26 00:48:52",
         money = 153936,
-        empty = 58,
+        empty = 60,
         location = "Оргриммар",
         items = {
             {
@@ -22286,7 +22286,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13117:0:0:0:0:0:0:0:10|h[Кушак Огрона]|h|r",
                 name = "Кушак Огрона",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13118:0:0:0:0:0:0:0:10|h[Змеиный кушак]|h|r",
@@ -22491,7 +22491,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:1718:0:0:0:0:0:0:0:10|h[Штаны из шкуры василиска]|h|r",
                 name = "Штаны из шкуры василиска",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:2276:0:0:0:0:0:0:0:10|h[Сапоги тиноброда]|h|r",
@@ -22720,7 +22720,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798237641,
+            last_update = 1798238896,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -22910,7 +22910,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13117:0:0:0:0:0:0:0:10|h[Кушак Огрона]|h|r",
                     name = "Кушак Огрона",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13118:0:0:0:0:0:0:0:10|h[Змеиный кушак]|h|r",
@@ -23245,7 +23245,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798237652,
+            last_update = 1798238909,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
@@ -23305,11 +23305,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:16723:0:0:0:0:0:0:0:10|h[Пояс из светлостали]|h|r",
                     name = "Пояс из светлостали",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:1718:0:0:0:0:0:0:0:10|h[Штаны из шкуры василиска]|h|r",
-                    name = "Штаны из шкуры василиска",
                     count = 1,
                 },
                 {
