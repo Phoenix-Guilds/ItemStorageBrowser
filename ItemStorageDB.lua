@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798237096
+ItemStorageDB_LastUpdate = 1798237664
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22083,9 +22083,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 00:18:16",
+        updated_at = "2026-12-26 00:27:44",
         money = 153936,
-        empty = 57,
+        empty = 58,
         location = "Оргриммар",
         items = {
             {
@@ -22494,11 +22494,6 @@ ItemStorageDB = {
                 count = 2,
             },
             {
-                link = "|cff0070dd|Hitem:1717:0:0:0:0:0:0:0:10|h[Двойной мундир]|h|r",
-                name = "Двойной мундир",
-                count = 1,
-            },
-            {
                 link = "|cff0070dd|Hitem:1718:0:0:0:0:0:0:0:10|h[Штаны из шкуры василиска]|h|r",
                 name = "Штаны из шкуры василиска",
                 count = 2,
@@ -22730,7 +22725,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798237089,
+            last_update = 1798237641,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -23123,11 +23118,6 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
-                    link = "|cff0070dd|Hitem:1717:0:0:0:0:0:0:0:10|h[Двойной мундир]|h|r",
-                    name = "Двойной мундир",
-                    count = 1,
-                },
-                {
                     link = "|cff0070dd|Hitem:1718:0:0:0:0:0:0:0:10|h[Штаны из шкуры василиска]|h|r",
                     name = "Штаны из шкуры василиска",
                     count = 1,
@@ -23260,7 +23250,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798237090,
+            last_update = 1798237652,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
