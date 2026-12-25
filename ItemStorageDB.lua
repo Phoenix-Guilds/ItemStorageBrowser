@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798229878
+ItemStorageDB_LastUpdate = 1798229921
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17228,7 +17228,7 @@ ItemStorageDB = {
     {
         name = "Свитковый",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-22 23:52:42",
+        updated_at = "2026-12-25 22:18:41",
         money = 164291,
         empty = 190,
         location = "Оргриммар",
@@ -17266,7 +17266,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:1478:0:0:0:0:0:0:0:10|h[Охранный свиток II]|h|r",
                 name = "Охранный свиток II",
-                count = 4,
+                count = 5,
             },
             {
                 link = "|cffffffff|Hitem:1711:0:0:0:0:0:0:0:10|h[Свиток выносливости II]|h|r",
@@ -17411,17 +17411,17 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:4419:0:0:0:0:0:0:0:10|h[Свиток интеллекта III]|h|r",
                 name = "Свиток интеллекта III",
-                count = 28,
+                count = 29,
             },
             {
                 link = "|cffffffff|Hitem:4424:0:0:0:0:0:0:0:10|h[Свиток духа III]|h|r",
                 name = "Свиток духа III",
-                count = 2,
+                count = 4,
             },
             {
                 link = "|cffffffff|Hitem:4425:0:0:0:0:0:0:0:10|h[Свиток ловкости III]|h|r",
                 name = "Свиток ловкости III",
-                count = 81,
+                count = 82,
             },
             {
                 link = "|cffffffff|Hitem:4426:0:0:0:0:0:0:0:10|h[Свиток силы III]|h|r",
@@ -17460,7 +17460,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797976352,
+            last_update = 1798229914,
             items = {
                 {
                     link = "|cffffffff|Hitem:10308:0:0:0:0:0:0:0:10|h[Свиток интеллекта IV]|h|r",
@@ -17480,7 +17480,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:1478:0:0:0:0:0:0:0:10|h[Охранный свиток II]|h|r",
                     name = "Охранный свиток II",
-                    count = 4,
+                    count = 5,
                 },
                 {
                     link = "|cffffffff|Hitem:1711:0:0:0:0:0:0:0:10|h[Свиток выносливости II]|h|r",
@@ -17545,17 +17545,17 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:4419:0:0:0:0:0:0:0:10|h[Свиток интеллекта III]|h|r",
                     name = "Свиток интеллекта III",
-                    count = 28,
+                    count = 29,
                 },
                 {
                     link = "|cffffffff|Hitem:4424:0:0:0:0:0:0:0:10|h[Свиток духа III]|h|r",
                     name = "Свиток духа III",
-                    count = 2,
+                    count = 4,
                 },
                 {
                     link = "|cffffffff|Hitem:4425:0:0:0:0:0:0:0:10|h[Свиток ловкости III]|h|r",
                     name = "Свиток ловкости III",
-                    count = 81,
+                    count = 82,
                 },
                 {
                     link = "|cffffffff|Hitem:4426:0:0:0:0:0:0:0:10|h[Свиток силы III]|h|r",
@@ -17570,7 +17570,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797976357,
+            last_update = 1798229916,
             items = {
                 {
                     link = "|cff0070dd|Hitem:38871:0:0:0:0:0:0:0:10|h[Свиток чар для оружия - похищение жизни]|h|r",
