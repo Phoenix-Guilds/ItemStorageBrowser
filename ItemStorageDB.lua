@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798238932
+ItemStorageDB_LastUpdate = 1798239195
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 00:29:32",
+        updated_at = "2026-12-26 00:53:15",
         money = 72710,
-        empty = 64,
+        empty = 66,
         location = "Оргриммар",
         items = {
             {
@@ -2676,7 +2676,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13026:0:0:0:0:0:0:0:10|h[Небесный свет]|h|r",
                 name = "Небесный свет",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13027:0:0:0:0:0:0:0:10|h[Костегрыз]|h|r",
@@ -2981,7 +2981,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:9359:0:0:0:0:0:0:0:10|h[Третья нога Вирта]|h|r",
                 name = "Третья нога Вирта",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:935:0:0:0:0:0:0:0:10|h[Короткий меч Ночного Дозора]|h|r",
@@ -3160,7 +3160,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798237707,
+            last_update = 1798239171,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3245,7 +3245,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13025:0:0:0:0:0:0:0:10|h[Ручной молот Мертвого Леса]|h|r",
                     name = "Ручной молот Мертвого Леса",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:13026:0:0:0:0:0:0:0:10|h[Небесный свет]|h|r",
@@ -3535,7 +3535,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:9359:0:0:0:0:0:0:0:10|h[Третья нога Вирта]|h|r",
                     name = "Третья нога Вирта",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:935:0:0:0:0:0:0:0:10|h[Короткий меч Ночного Дозора]|h|r",
@@ -3670,7 +3670,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798237716,
+            last_update = 1798239189,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12975:0:0:0:0:0:0:0:10|h[Топор геолога]|h|r",
@@ -3690,16 +3690,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13016:0:0:0:0:0:0:0:10|h[Убойная алебарда]|h|r",
                     name = "Убойная алебарда",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:13025:0:0:0:0:0:0:0:10|h[Ручной молот Мертвого Леса]|h|r",
-                    name = "Ручной молот Мертвого Леса",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:13026:0:0:0:0:0:0:0:10|h[Небесный свет]|h|r",
-                    name = "Небесный свет",
                     count = 1,
                 },
                 {
