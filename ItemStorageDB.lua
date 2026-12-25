@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798237002
+ItemStorageDB_LastUpdate = 1798237054
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -8778,9 +8778,9 @@ ItemStorageDB = {
     {
         name = "Медяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-25 22:22:42",
+        updated_at = "2026-12-26 00:17:34",
         money = 41967,
-        empty = 149,
+        empty = 150,
         location = "Оргриммар",
         items = {
             {
@@ -8816,7 +8816,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:3577:0:0:0:0:0:0:0:10|h[Золотой слиток]|h|r",
                 name = "Золотой слиток",
-                count = 1171,
+                count = 1172,
             },
             {
                 link = "|cff1eff00|Hitem:36910:0:0:0:0:0:0:0:10|h[Титановая руда]|h|r",
@@ -8901,7 +8901,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3576:0:0:0:0:0:0:0:10|h[Оловянный слиток]|h|r",
                 name = "Оловянный слиток",
-                count = 108,
+                count = 104,
             },
             {
                 link = "|cffffffff|Hitem:36909:0:0:0:0:0:0:0:10|h[Кобальтовая руда]|h|r",
@@ -8935,7 +8935,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798230107,
+            last_update = 1798237048,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -8970,7 +8970,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:3577:0:0:0:0:0:0:0:10|h[Золотой слиток]|h|r",
                     name = "Золотой слиток",
-                    count = 1171,
+                    count = 1172,
                 },
                 {
                     link = "|cff1eff00|Hitem:36910:0:0:0:0:0:0:0:10|h[Титановая руда]|h|r",
@@ -9090,13 +9090,8 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798230110,
+            last_update = 1798237049,
             items = {
-                {
-                    link = "|cffffffff|Hitem:3576:0:0:0:0:0:0:0:10|h[Оловянный слиток]|h|r",
-                    name = "Оловянный слиток",
-                    count = 4,
-                },
             },
         },
     },
