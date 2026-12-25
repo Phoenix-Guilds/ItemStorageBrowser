@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798230479
+ItemStorageDB_LastUpdate = 1798230515
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -8452,16 +8452,16 @@ ItemStorageDB = {
     },
     {
         name = "Колбасная",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-21 19:43:21",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-25 22:28:35",
         money = 0,
-        empty = 175,
+        empty = 176,
         location = "Оргриммар",
         items = {
             {
                 link = "|cffffffff|Hitem:12210:0:0:0:0:0:0:0:10|h[Жареный ящер]|h|r",
                 name = "Жареный ящер",
-                count = 55,
+                count = 63,
             },
             {
                 link = "|cffffffff|Hitem:12212:0:0:0:0:0:0:0:10|h[Похлебка \"Джунгли\"]|h|r",
@@ -8604,11 +8604,6 @@ ItemStorageDB = {
                 count = 26,
             },
             {
-                link = "|cffffffff|Hitem:5527:0:0:0:0:0:0:0:10|h[Мидии по-гоблински]|h|r",
-                name = "Мидии по-гоблински",
-                count = 13,
-            },
-            {
                 link = "|cffffffff|Hitem:6038:0:0:0:0:0:0:0:10|h[Гигантский жареный моллюск]|h|r",
                 name = "Гигантский жареный моллюск",
                 count = 50,
@@ -8625,12 +8620,12 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797874933,
+            last_update = 1798230501,
             items = {
                 {
                     link = "|cffffffff|Hitem:12210:0:0:0:0:0:0:0:10|h[Жареный ящер]|h|r",
                     name = "Жареный ящер",
-                    count = 55,
+                    count = 63,
                 },
                 {
                     link = "|cffffffff|Hitem:12212:0:0:0:0:0:0:0:10|h[Похлебка \"Джунгли\"]|h|r",
@@ -8790,13 +8785,8 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797874933,
+            last_update = 1798230503,
             items = {
-                {
-                    link = "|cffffffff|Hitem:5527:0:0:0:0:0:0:0:10|h[Мидии по-гоблински]|h|r",
-                    name = "Мидии по-гоблински",
-                    count = 13,
-                },
             },
         },
     },
