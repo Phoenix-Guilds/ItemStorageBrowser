@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798229554
+ItemStorageDB_LastUpdate = 1798229878
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-25 22:02:24",
+        updated_at = "2026-12-25 22:17:58",
         money = 72710,
-        empty = 61,
+        empty = 63,
         location = "Оргриммар",
         items = {
             {
@@ -2749,11 +2749,6 @@ ItemStorageDB = {
                 count = 2,
             },
             {
-                link = "|cff0070dd|Hitem:13048:0:0:0:0:0:0:0:10|h[Маячащий чекан]|h|r",
-                name = "Маячащий чекан",
-                count = 1,
-            },
-            {
                 link = "|cff0070dd|Hitem:13049:0:0:0:0:0:0:0:10|h[Клеймор декана]|h|r",
                 name = "Клеймор декана",
                 count = 2,
@@ -2811,7 +2806,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13079:0:0:0:0:0:0:0:10|h[Щит Торсена]|h|r",
                 name = "Щит Торсена",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13081:0:0:0:0:0:0:0:10|h[Копейный щит Черепа]|h|r",
@@ -3165,7 +3160,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798228937,
+            last_update = 1798229870,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3380,7 +3375,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13079:0:0:0:0:0:0:0:10|h[Щит Торсена]|h|r",
                     name = "Щит Торсена",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13081:0:0:0:0:0:0:0:10|h[Копейный щит Черепа]|h|r",
@@ -3528,6 +3523,11 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
+                    link = "|cff0070dd|Hitem:8223:0:0:0:0:0:0:0:10|h[Клинок Василиска]|h|r",
+                    name = "Клинок Василиска",
+                    count = 1,
+                },
+                {
                     link = "|cff0070dd|Hitem:934:0:0:0:0:0:0:0:10|h[Жнец Сталвана]|h|r",
                     name = "Жнец Сталвана",
                     count = 2,
@@ -3670,7 +3670,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798228938,
+            last_update = 1798229871,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12975:0:0:0:0:0:0:0:10|h[Топор геолога]|h|r",
@@ -3713,11 +3713,6 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
-                    link = "|cff0070dd|Hitem:13048:0:0:0:0:0:0:0:10|h[Маячащий чекан]|h|r",
-                    name = "Маячащий чекан",
-                    count = 1,
-                },
-                {
                     link = "|cff0070dd|Hitem:13059:0:0:0:0:0:0:0:10|h[Каменный ворон]|h|r",
                     name = "Каменный ворон",
                     count = 1,
@@ -3755,11 +3750,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:3203:0:0:0:0:0:0:0:10|h[Массивная треугольная палица]|h|r",
                     name = "Массивная треугольная палица",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:8223:0:0:0:0:0:0:0:10|h[Клинок Василиска]|h|r",
-                    name = "Клинок Василиска",
                     count = 1,
                 },
                 {
