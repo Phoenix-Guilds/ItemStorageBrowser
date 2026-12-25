@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798230311
+ItemStorageDB_LastUpdate = 1798230345
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6283,7 +6283,7 @@ ItemStorageDB = {
     {
         name = "Инженерная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-24 22:46:30",
+        updated_at = "2026-12-25 22:25:45",
         money = 16160,
         empty = 130,
         location = "Оргриммар",
@@ -6496,11 +6496,11 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:814:0:0:0:0:0:0:0:10|h[Бурдюк с маслом]|h|r",
                 name = "Бурдюк с маслом",
-                count = 35,
+                count = 45,
             },
         },
         bank = {
-            last_update = 1798145173,
+            last_update = 1798230332,
             items = {
                 {
                     link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
@@ -6710,12 +6710,12 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:814:0:0:0:0:0:0:0:10|h[Бурдюк с маслом]|h|r",
                     name = "Бурдюк с маслом",
-                    count = 35,
+                    count = 45,
                 },
             },
         },
         bags = {
-            last_update = 1798145175,
+            last_update = 1798230340,
             items = {
             },
         },
