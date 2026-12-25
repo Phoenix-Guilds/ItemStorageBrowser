@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798233944
+ItemStorageDB_LastUpdate = 1798233971
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -8323,7 +8323,7 @@ ItemStorageDB = {
     {
         name = "Красочка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 23:38:54",
+        updated_at = "2026-12-25 23:26:11",
         money = 9413,
         empty = 174,
         location = "Оргриммар",
@@ -8361,7 +8361,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:37101:0:0:0:0:0:0:0:10|h[Бежевые чернила]|h|r",
                 name = "Бежевые чернила",
-                count = 2,
+                count = 33,
             },
             {
                 link = "|cffffffff|Hitem:39469:0:0:0:0:0:0:0:10|h[Чернила лунного сияния]|h|r",
@@ -8380,7 +8380,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797629868,
+            last_update = 1798233956,
             items = {
                 {
                     link = "|cff1eff00|Hitem:43115:0:0:0:0:0:0:0:10|h[Чернила охотника]|h|r",
@@ -8413,6 +8413,11 @@ ItemStorageDB = {
                     count = 36,
                 },
                 {
+                    link = "|cffffffff|Hitem:37101:0:0:0:0:0:0:0:10|h[Бежевые чернила]|h|r",
+                    name = "Бежевые чернила",
+                    count = 33,
+                },
+                {
                     link = "|cffffffff|Hitem:39469:0:0:0:0:0:0:0:10|h[Чернила лунного сияния]|h|r",
                     name = "Чернила лунного сияния",
                     count = 79,
@@ -8430,13 +8435,8 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797629869,
+            last_update = 1798233966,
             items = {
-                {
-                    link = "|cffffffff|Hitem:37101:0:0:0:0:0:0:0:10|h[Бежевые чернила]|h|r",
-                    name = "Бежевые чернила",
-                    count = 2,
-                },
             },
         },
     },
