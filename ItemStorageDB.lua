@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798220632
+ItemStorageDB_LastUpdate = 1798228944
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2577,10 +2577,10 @@ ItemStorageDB = {
     },
     {
         name = "Дробяшка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-25 14:15:26",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-25 22:02:24",
         money = 72710,
-        empty = 64,
+        empty = 61,
         location = "Оргриммар",
         items = {
             {
@@ -2616,7 +2616,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:12989:0:0:0:0:0:0:0:10|h[Укус горгульи]|h|r",
                 name = "Укус горгульи",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:12990:0:0:0:0:0:0:0:10|h[Лезвие бритвы]|h|r",
@@ -2839,6 +2839,11 @@ ItemStorageDB = {
                 count = 2,
             },
             {
+                link = "|cff0070dd|Hitem:17055:0:0:0:0:0:0:0:10|h[Чангук сокрушитель]|h|r",
+                name = "Чангук сокрушитель",
+                count = 1,
+            },
+            {
                 link = "|cff0070dd|Hitem:1720:0:0:0:0:0:0:0:10|h[Узловатый посох]|h|r",
                 name = "Узловатый посох",
                 count = 2,
@@ -2971,7 +2976,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:890:0:0:0:0:0:0:0:10|h[Крученый посох певчего]|h|r",
                 name = "Крученый посох певчего",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:934:0:0:0:0:0:0:0:10|h[Жнец Сталвана]|h|r",
@@ -3160,7 +3165,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798197312,
+            last_update = 1798228937,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3205,7 +3210,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:12992:0:0:0:0:0:0:0:10|h[Пламенеющий клинок]|h|r",
                     name = "Пламенеющий клинок",
-                    count = 2,
+                    count = 3,
                 },
                 {
                     link = "|cff0070dd|Hitem:13000:0:0:0:0:0:0:0:10|h[Посох сильного магического огня]|h|r",
@@ -3665,7 +3670,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798197319,
+            last_update = 1798228938,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12975:0:0:0:0:0:0:0:10|h[Топор геолога]|h|r",
@@ -3673,8 +3678,8 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cff0070dd|Hitem:12992:0:0:0:0:0:0:0:10|h[Пламенеющий клинок]|h|r",
-                    name = "Пламенеющий клинок",
+                    link = "|cff0070dd|Hitem:12989:0:0:0:0:0:0:0:10|h[Укус горгульи]|h|r",
+                    name = "Укус горгульи",
                     count = 1,
                 },
                 {
@@ -3728,6 +3733,11 @@ ItemStorageDB = {
                     count = 2,
                 },
                 {
+                    link = "|cff0070dd|Hitem:17055:0:0:0:0:0:0:0:10|h[Чангук сокрушитель]|h|r",
+                    name = "Чангук сокрушитель",
+                    count = 1,
+                },
+                {
                     link = "|cff0070dd|Hitem:1722:0:0:0:0:0:0:0:10|h[Острокаменная кувалда]|h|r",
                     name = "Острокаменная кувалда",
                     count = 1,
@@ -3755,7 +3765,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:890:0:0:0:0:0:0:0:10|h[Крученый посох певчего]|h|r",
                     name = "Крученый посох певчего",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:935:0:0:0:0:0:0:0:10|h[Короткий меч Ночного Дозора]|h|r",
