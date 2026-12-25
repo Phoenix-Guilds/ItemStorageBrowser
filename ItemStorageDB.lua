@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798198490
+ItemStorageDB_LastUpdate = 1798200939
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9582,8 +9582,8 @@ ItemStorageDB = {
     },
     {
         name = "Мензурочка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-24 21:30:26",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-25 15:15:39",
         money = 343571,
         empty = 95,
         location = "Оргриммар",
@@ -9905,7 +9905,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798140610,
+            last_update = 1798200910,
             items = {
                 {
                     link = "|cffffffff|Hitem:12190:0:0:0:0:0:0:0:10|h[Зелье спокойного сна]|h|r",
@@ -10120,7 +10120,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798140615,
+            last_update = 1798200930,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
