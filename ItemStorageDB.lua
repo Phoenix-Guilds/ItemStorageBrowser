@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798237054
+ItemStorageDB_LastUpdate = 1798237096
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22083,9 +22083,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 00:16:06",
+        updated_at = "2026-12-26 00:18:16",
         money = 153936,
-        empty = 58,
+        empty = 57,
         location = "Оргриммар",
         items = {
             {
@@ -22096,7 +22096,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
                 name = "Перчатки Волшебного кулака",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:12978:0:0:0:0:0:0:0:10|h[Пояс вестника шторма]|h|r",
@@ -22730,7 +22730,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798236957,
+            last_update = 1798237089,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -23260,11 +23260,16 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798236960,
+            last_update = 1798237090,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
                     name = "Алый нагрудник",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
+                    name = "Перчатки Волшебного кулака",
                     count = 1,
                 },
                 {
