@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798230515
+ItemStorageDB_LastUpdate = 1798230565
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -14463,9 +14463,9 @@ ItemStorageDB = {
     {
         name = "Рец",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 23:14:57",
+        updated_at = "2026-12-25 22:29:25",
         money = 64134,
-        empty = 12,
+        empty = 11,
         location = "Оргриммар",
         items = {
             {
@@ -15199,6 +15199,11 @@ ItemStorageDB = {
                 count = 1,
             },
             {
+                link = "|cff1eff00|Hitem:4347:0:0:0:0:0:0:0:10|h[Выкройка: усиленные шерстяные наплечники]|h|r",
+                name = "Выкройка: усиленные шерстяные наплечники",
+                count = 1,
+            },
+            {
                 link = "|cff1eff00|Hitem:4348:0:0:0:0:0:0:0:10|h[Выкройка: перчатки Феникса]|h|r",
                 name = "Выкройка: перчатки Феникса",
                 count = 1,
@@ -15655,7 +15660,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798060489,
+            last_update = 1798230555,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10605:0:0:0:0:0:0:0:10|h[Чертеж: экстремальные очки магической силы]|h|r",
@@ -16480,7 +16485,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798060490,
+            last_update = 1798230559,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10608:0:0:0:0:0:0:0:10|h[Схема: снайперский прицел]|h|r",
@@ -16760,6 +16765,11 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:4299:0:0:0:0:0:0:0:10|h[Выкройка: защитная броня стража]|h|r",
                     name = "Выкройка: защитная броня стража",
+                    count = 1,
+                },
+                {
+                    link = "|cff1eff00|Hitem:4347:0:0:0:0:0:0:0:10|h[Выкройка: усиленные шерстяные наплечники]|h|r",
+                    name = "Выкройка: усиленные шерстяные наплечники",
                     count = 1,
                 },
                 {
