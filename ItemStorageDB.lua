@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798197365
+ItemStorageDB_LastUpdate = 1798198490
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -5702,8 +5702,8 @@ ItemStorageDB = {
     },
     {
         name = "Извечка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-25 02:03:18",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-25 14:34:50",
         money = 899680,
         empty = 97,
         location = "Оргриммар",
@@ -5851,12 +5851,12 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:8153:0:0:0:0:0:0:0:10|h[Дикая лоза]|h|r",
                 name = "Дикая лоза",
-                count = 25,
+                count = 21,
             },
             {
                 link = "|cffffffff|Hitem:10286:0:0:0:0:0:0:0:10|h[Сердце дикой природы]|h|r",
                 name = "Сердце дикой природы",
-                count = 138,
+                count = 136,
             },
             {
                 link = "|cffffffff|Hitem:12804:0:0:0:0:0:0:0:10|h[Мощный амулет]|h|r",
@@ -5990,7 +5990,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798156926,
+            last_update = 1798198077,
             items = {
                 {
                     link = "|cff0070dd|Hitem:9719:0:0:0:0:0:0:0:10|h[Сломанный клинок героев]|h|r",
@@ -6095,12 +6095,12 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:8153:0:0:0:0:0:0:0:10|h[Дикая лоза]|h|r",
                     name = "Дикая лоза",
-                    count = 25,
+                    count = 21,
                 },
                 {
                     link = "|cffffffff|Hitem:10286:0:0:0:0:0:0:0:10|h[Сердце дикой природы]|h|r",
                     name = "Сердце дикой природы",
-                    count = 138,
+                    count = 136,
                 },
                 {
                     link = "|cffffffff|Hitem:12804:0:0:0:0:0:0:0:10|h[Мощный амулет]|h|r",
@@ -6230,7 +6230,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798156948,
+            last_update = 1798198083,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
