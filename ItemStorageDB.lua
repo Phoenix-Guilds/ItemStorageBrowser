@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798292148
+ItemStorageDB_LastUpdate = 1798292276
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6757,8 +6757,8 @@ ItemStorageDB = {
     },
     {
         name = "Каменюшка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 13:23:21",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-26 15:37:56",
         money = 1405311,
         empty = 81,
         location = "Оргриммар",
@@ -7016,7 +7016,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2863:0:0:0:0:0:0:0:10|h[Зернистое точило]|h|r",
                 name = "Зернистое точило",
-                count = 21,
+                count = 29,
             },
             {
                 link = "|cffffffff|Hitem:2871:0:0:0:0:0:0:0:10|h[Тяжелое точило]|h|r",
@@ -7076,12 +7076,12 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:7964:0:0:0:0:0:0:0:10|h[Твердое точило]|h|r",
                 name = "Твердое точило",
-                count = 30,
+                count = 20,
             },
             {
                 link = "|cffffffff|Hitem:7965:0:0:0:0:0:0:0:10|h[Твердое грузило]|h|r",
                 name = "Твердое грузило",
-                count = 45,
+                count = 35,
             },
             {
                 link = "|cffffffff|Hitem:7966:0:0:0:0:0:0:0:10|h[Твердый шлифовальный камень]|h|r",
@@ -7090,7 +7090,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798280595,
+            last_update = 1798292195,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18335:0:0:0:0:0:0:0:10|h[Нетронутый черный алмаз]|h|r",
@@ -7340,7 +7340,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798280595,
+            last_update = 1798292238,
             items = {
                 {
                     link = "|cff1eff00|Hitem:41976:0:0:0:0:0:0:0:10|h[Титановая цепь для оружия]|h|r",
@@ -7375,7 +7375,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2863:0:0:0:0:0:0:0:10|h[Зернистое точило]|h|r",
                     name = "Зернистое точило",
-                    count = 21,
+                    count = 29,
                 },
                 {
                     link = "|cffffffff|Hitem:2871:0:0:0:0:0:0:0:10|h[Тяжелое точило]|h|r",
@@ -7415,12 +7415,12 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:7964:0:0:0:0:0:0:0:10|h[Твердое точило]|h|r",
                     name = "Твердое точило",
-                    count = 30,
+                    count = 20,
                 },
                 {
                     link = "|cffffffff|Hitem:7965:0:0:0:0:0:0:0:10|h[Твердое грузило]|h|r",
                     name = "Твердое грузило",
-                    count = 45,
+                    count = 35,
                 },
             },
         },
