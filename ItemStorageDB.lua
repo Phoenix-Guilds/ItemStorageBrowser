@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798281391
+ItemStorageDB_LastUpdate = 1798281477
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -3842,10 +3842,10 @@ ItemStorageDB = {
     },
     {
         name = "Дробящая",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 23:46:33",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-26 13:37:57",
         money = 158410,
-        empty = 131,
+        empty = 130,
         location = "Оргриммар",
         items = {
             {
@@ -3871,7 +3871,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:31142:0:0:0:0:0:0:0:10|h[Клинок обретенного знания]|h|r",
                 name = "Клинок обретенного знания",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:31153:0:0:0:0:0:0:0:10|h[Топор Легиона]|h|r",
@@ -4050,7 +4050,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797716786,
+            last_update = 1798281463,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23197:0:0:0:0:0:0:0:10|h[Идол Луны]|h|r",
@@ -4075,7 +4075,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:31142:0:0:0:0:0:0:0:10|h[Клинок обретенного знания]|h|r",
                     name = "Клинок обретенного знания",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:31153:0:0:0:0:0:0:0:10|h[Топор Легиона]|h|r",
@@ -4255,7 +4255,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797716788,
+            last_update = 1798281472,
             items = {
             },
         },
