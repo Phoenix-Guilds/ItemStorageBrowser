@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798282464
+ItemStorageDB_LastUpdate = 1798282497
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10247,10 +10247,10 @@ ItemStorageDB = {
     },
     {
         name = "Мушкетон",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-25 23:20:07",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-26 13:54:57",
         money = 14062,
-        empty = 92,
+        empty = 93,
         location = "Оргриммар",
         items = {
             {
@@ -10266,7 +10266,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:4255:0:0:0:0:0:0:0:10|h[Зеленый кожаный доспех]|h|r",
                 name = "Зеленый кожаный доспех",
-                count = 3,
+                count = 2,
             },
             {
                 link = "|cff1eff00|Hitem:43297:0:0:0:0:0:0:0:10|h[Поврежденное ожерелье]|h|r",
@@ -10386,7 +10386,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:24401:0:0:0:0:0:0:0:10|h[Неопознанные части растений]|h|r",
                 name = "Неопознанные части растений",
-                count = 318,
+                count = 321,
             },
             {
                 link = "|cffffffff|Hitem:25719:0:0:0:0:0:0:0:10|h[Перо араккоа]|h|r",
@@ -10485,7 +10485,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798060516,
+            last_update = 1798282490,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -10500,7 +10500,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:4255:0:0:0:0:0:0:0:10|h[Зеленый кожаный доспех]|h|r",
                     name = "Зеленый кожаный доспех",
-                    count = 3,
+                    count = 2,
                 },
                 {
                     link = "|cff1eff00|Hitem:43297:0:0:0:0:0:0:0:10|h[Поврежденное ожерелье]|h|r",
@@ -10610,7 +10610,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:24401:0:0:0:0:0:0:0:10|h[Неопознанные части растений]|h|r",
                     name = "Неопознанные части растений",
-                    count = 318,
+                    count = 321,
                 },
                 {
                     link = "|cffffffff|Hitem:25719:0:0:0:0:0:0:0:10|h[Перо араккоа]|h|r",
@@ -10710,7 +10710,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798233580,
+            last_update = 1798282491,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
