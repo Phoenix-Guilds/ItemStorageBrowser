@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798281609
+ItemStorageDB_LastUpdate = 1798281626
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -19958,9 +19958,9 @@ ItemStorageDB = {
     {
         name = "Травяная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 13:20:50",
+        updated_at = "2026-12-26 13:40:26",
         money = 475064,
-        empty = 166,
+        empty = 165,
         location = "Оргриммар",
         items = {
             {
@@ -20046,7 +20046,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3356:0:0:0:0:0:0:0:10|h[Королевская кровь]|h|r",
                 name = "Королевская кровь",
-                count = 7,
+                count = 8,
             },
             {
                 link = "|cffffffff|Hitem:3357:0:0:0:0:0:0:0:10|h[Корень жизни]|h|r",
@@ -20156,7 +20156,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:785:0:0:0:0:0:0:0:10|h[Магороза]|h|r",
                 name = "Магороза",
-                count = 199,
+                count = 218,
             },
             {
                 link = "|cffffffff|Hitem:8831:0:0:0:0:0:0:0:10|h[Лиловый лотос]|h|r",
@@ -20190,7 +20190,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798280444,
+            last_update = 1798281620,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -20270,7 +20270,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3356:0:0:0:0:0:0:0:10|h[Королевская кровь]|h|r",
                     name = "Королевская кровь",
-                    count = 7,
+                    count = 8,
                 },
                 {
                     link = "|cffffffff|Hitem:3357:0:0:0:0:0:0:0:10|h[Корень жизни]|h|r",
@@ -20350,7 +20350,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:785:0:0:0:0:0:0:0:10|h[Магороза]|h|r",
                     name = "Магороза",
-                    count = 199,
+                    count = 218,
                 },
                 {
                     link = "|cffffffff|Hitem:8831:0:0:0:0:0:0:0:10|h[Лиловый лотос]|h|r",
@@ -20385,7 +20385,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798280445,
+            last_update = 1798281621,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
