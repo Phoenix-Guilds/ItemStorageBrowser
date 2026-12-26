@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798281626
+ItemStorageDB_LastUpdate = 1798281662
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10722,10 +10722,10 @@ ItemStorageDB = {
     },
     {
         name = "Мясушко",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-23 22:27:44",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-26 13:41:02",
         money = 421424,
-        empty = 48,
+        empty = 47,
         location = "Оргриммар",
         items = {
             {
@@ -10741,7 +10741,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:1081:0:0:0:0:0:0:0:10|h[Хрустящее паучье мясо]|h|r",
                 name = "Хрустящее паучье мясо",
-                count = 277,
+                count = 316,
             },
             {
                 link = "|cffffffff|Hitem:12037:0:0:0:0:0:0:0:10|h[Таинственное мясо]|h|r",
@@ -11050,7 +11050,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798057606,
+            last_update = 1798281656,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11340,12 +11340,17 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798057658,
+            last_update = 1798281656,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
                     name = "Постный волчий бок",
                     count = 45,
+                },
+                {
+                    link = "|cffffffff|Hitem:1081:0:0:0:0:0:0:0:10|h[Хрустящее паучье мясо]|h|r",
+                    name = "Хрустящее паучье мясо",
+                    count = 39,
                 },
                 {
                     link = "|cffffffff|Hitem:12037:0:0:0:0:0:0:0:10|h[Таинственное мясо]|h|r",
