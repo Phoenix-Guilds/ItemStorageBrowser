@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798280829
+ItemStorageDB_LastUpdate = 1798280862
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23913,9 +23913,9 @@ ItemStorageDB = {
     {
         name = "Ювелирная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 13:15:09",
+        updated_at = "2026-12-26 13:27:42",
         money = 194111,
-        empty = 67,
+        empty = 64,
         location = "Оргриммар",
         items = {
             {
@@ -23961,7 +23961,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13088:0:0:0:0:0:0:0:10|h[Оберег Газлова]|h|r",
                 name = "Оберег Газлова",
-                count = 3,
+                count = 4,
             },
             {
                 link = "|cff0070dd|Hitem:13089:0:0:0:0:0:0:0:10|h[Подвеска Скиби]|h|r",
@@ -23971,12 +23971,12 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13091:0:0:0:0:0:0:0:10|h[Медальон главнокомандующего Морриса]|h|r",
                 name = "Медальон главнокомандующего Морриса",
-                count = 4,
+                count = 5,
             },
             {
                 link = "|cff0070dd|Hitem:13093:0:0:0:0:0:0:0:10|h[Кольцо тлеющих углей]|h|r",
                 name = "Кольцо тлеющих углей",
-                count = 4,
+                count = 5,
             },
             {
                 link = "|cff0070dd|Hitem:13094:0:0:0:0:0:0:0:10|h[Самоцвет Королевы]|h|r",
@@ -24330,7 +24330,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798280102,
+            last_update = 1798280857,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -24350,7 +24350,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13093:0:0:0:0:0:0:0:10|h[Кольцо тлеющих углей]|h|r",
                     name = "Кольцо тлеющих углей",
-                    count = 4,
+                    count = 5,
                 },
                 {
                     link = "|cff0070dd|Hitem:13094:0:0:0:0:0:0:0:10|h[Самоцвет Королевы]|h|r",
@@ -24610,7 +24610,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798280103,
+            last_update = 1798280857,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
@@ -24640,7 +24640,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13088:0:0:0:0:0:0:0:10|h[Оберег Газлова]|h|r",
                     name = "Оберег Газлова",
-                    count = 3,
+                    count = 4,
                 },
                 {
                     link = "|cff0070dd|Hitem:13089:0:0:0:0:0:0:0:10|h[Подвеска Скиби]|h|r",
@@ -24650,7 +24650,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13091:0:0:0:0:0:0:0:10|h[Медальон главнокомандующего Морриса]|h|r",
                     name = "Медальон главнокомандующего Морриса",
-                    count = 4,
+                    count = 5,
                 },
                 {
                     link = "|cff0070dd|Hitem:1713:0:0:0:0:0:0:0:10|h[Крест Жизни]|h|r",
