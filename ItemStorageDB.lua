@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798287708
+ItemStorageDB_LastUpdate = 1798287736
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -5738,7 +5738,7 @@ ItemStorageDB = {
     {
         name = "Извечка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 13:53:12",
+        updated_at = "2026-12-26 15:22:16",
         money = 899680,
         empty = 97,
         location = "Оргриммар",
@@ -6025,7 +6025,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798282386,
+            last_update = 1798287722,
             items = {
                 {
                     link = "|cff0070dd|Hitem:9719:0:0:0:0:0:0:0:10|h[Сломанный клинок героев]|h|r",
@@ -6265,7 +6265,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798282386,
+            last_update = 1798287729,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
