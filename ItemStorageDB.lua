@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798314357
+ItemStorageDB_LastUpdate = 1798314576
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17723,9 +17723,9 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-25 22:34:21",
+        updated_at = "2026-12-26 21:49:36",
         money = 28852,
-        empty = 84,
+        empty = 86,
         location = "Оргриммар",
         items = {
             {
@@ -18016,7 +18016,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:2973:1892:0:0:0:0:0:0:10|h[Охотничий мундир]|h|r",
                 name = "Охотничий мундир",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:2983:929:0:0:0:0:0:0:10|h[Сапоги Провидца]|h|r",
@@ -18026,7 +18026,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:2986:0:0:0:0:0:0:0:10|h[Покрытые письменами кожаные штаны]|h|r",
                 name = "Покрытые письменами кожаные штаны",
-                count = 3,
+                count = 2,
             },
             {
                 link = "|cff1eff00|Hitem:2991:929:0:0:0:0:0:0:10|h[Вороненые сапоги]|h|r",
@@ -18505,7 +18505,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798230852,
+            last_update = 1798314552,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10401:927:0:0:0:0:0:0:10|h[Черненые перчатки Братства Справедливости]|h|r",
@@ -18740,7 +18740,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:2973:1892:0:0:0:0:0:0:10|h[Охотничий мундир]|h|r",
                     name = "Охотничий мундир",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:2983:929:0:0:0:0:0:0:10|h[Сапоги Провидца]|h|r",
@@ -18750,7 +18750,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:2986:0:0:0:0:0:0:0:10|h[Покрытые письменами кожаные штаны]|h|r",
                     name = "Покрытые письменами кожаные штаны",
-                    count = 3,
+                    count = 2,
                 },
                 {
                     link = "|cff1eff00|Hitem:2991:929:0:0:0:0:0:0:10|h[Вороненые сапоги]|h|r",
@@ -19025,7 +19025,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798230855,
+            last_update = 1798314562,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
