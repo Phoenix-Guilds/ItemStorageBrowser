@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798281961
+ItemStorageDB_LastUpdate = 1798282155
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20518,9 +20518,9 @@ ItemStorageDB = {
     {
         name = "Шмотный",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 13:46:01",
+        updated_at = "2026-12-26 13:49:15",
         money = 336703,
-        empty = 53,
+        empty = 52,
         location = "Оргриммар",
         items = {
             {
@@ -20551,6 +20551,11 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:31133:0:0:0:0:0:0:0:10|h[Поножи сгустка тьмы]|h|r",
                 name = "Поножи сгустка тьмы",
+                count = 1,
+            },
+            {
+                link = "|cff0070dd|Hitem:31136:0:0:0:0:0:0:0:10|h[Кираса отражения клинков]|h|r",
+                name = "Кираса отражения клинков",
                 count = 1,
             },
             {
@@ -21570,7 +21575,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798281953,
+            last_update = 1798282144,
             items = {
                 {
                     link = "|cff0070dd|Hitem:28494:0:0:0:0:0:-52:41:10|h[Наголенники ворона-стража с символом похода]|h|r",
@@ -22405,8 +22410,13 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798281953,
+            last_update = 1798282145,
             items = {
+                {
+                    link = "|cff0070dd|Hitem:31136:0:0:0:0:0:0:0:10|h[Кираса отражения клинков]|h|r",
+                    name = "Кираса отражения клинков",
+                    count = 1,
+                },
                 {
                     link = "|cff0070dd|Hitem:31145:0:0:0:0:0:0:0:10|h[Головной убор спящего]|h|r",
                     name = "Головной убор спящего",
