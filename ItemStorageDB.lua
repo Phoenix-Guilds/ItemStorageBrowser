@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798281899
+ItemStorageDB_LastUpdate = 1798281934
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -3848,9 +3848,9 @@ ItemStorageDB = {
     {
         name = "Дробящая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 13:37:57",
+        updated_at = "2026-12-26 13:45:34",
         money = 158410,
-        empty = 130,
+        empty = 129,
         location = "Оргриммар",
         items = {
             {
@@ -3951,7 +3951,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:37747:0:0:0:0:0:0:0:10|h[Благотворный оплот]|h|r",
                 name = "Благотворный оплот",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:37749:0:0:0:0:0:0:0:10|h[Ударные когти]|h|r",
@@ -4055,7 +4055,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798281463,
+            last_update = 1798281927,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23197:0:0:0:0:0:0:0:10|h[Идол Луны]|h|r",
@@ -4155,7 +4155,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:37747:0:0:0:0:0:0:0:10|h[Благотворный оплот]|h|r",
                     name = "Благотворный оплот",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:37749:0:0:0:0:0:0:0:10|h[Ударные когти]|h|r",
@@ -4260,7 +4260,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798281472,
+            last_update = 1798281928,
             items = {
             },
         },
