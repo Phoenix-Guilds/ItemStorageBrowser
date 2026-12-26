@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798280926
+ItemStorageDB_LastUpdate = 1798281093
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13553,9 +13553,9 @@ ItemStorageDB = {
     {
         name = "Пуляша",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 13:27:09",
+        updated_at = "2026-12-26 13:31:33",
         money = 13104,
-        empty = 52,
+        empty = 49,
         location = "Оргриммар",
         items = {
             {
@@ -13591,7 +13591,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13022:0:0:0:0:0:0:0:10|h[Длинный лук Грифоньего крыла]|h|r",
                 name = "Длинный лук Грифоньего крыла",
-                count = 4,
+                count = 5,
             },
             {
                 link = "|cff0070dd|Hitem:13023:0:0:0:0:0:0:0:10|h[Длинный лук Орлиного рога]|h|r",
@@ -13666,7 +13666,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:2098:0:0:0:0:0:0:0:10|h[Двуствольный дробовик]|h|r",
                 name = "Двуствольный дробовик",
-                count = 3,
+                count = 5,
             },
             {
                 link = "|cff0070dd|Hitem:23773:0:0:0:0:0:0:0:10|h[Адамантитовые патроны]|h|r",
@@ -13735,7 +13735,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798280822,
+            last_update = 1798281088,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12984:0:0:0:0:0:0:0:10|h[Зов небес]|h|r",
@@ -13765,7 +13765,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13022:0:0:0:0:0:0:0:10|h[Длинный лук Грифоньего крыла]|h|r",
                     name = "Длинный лук Грифоньего крыла",
-                    count = 4,
+                    count = 5,
                 },
                 {
                     link = "|cff0070dd|Hitem:13023:0:0:0:0:0:0:0:10|h[Длинный лук Орлиного рога]|h|r",
@@ -13840,7 +13840,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:2098:0:0:0:0:0:0:0:10|h[Двуствольный дробовик]|h|r",
                     name = "Двуствольный дробовик",
-                    count = 3,
+                    count = 5,
                 },
                 {
                     link = "|cffa335ee|Hitem:2099:0:0:0:0:0:0:0:10|h[Дворфийская пищаль]|h|r",
@@ -13865,7 +13865,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798280823,
+            last_update = 1798281088,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11630:0:0:0:0:0:0:0:10|h[Каменноосколочная беспатронная пуля]|h|r",
