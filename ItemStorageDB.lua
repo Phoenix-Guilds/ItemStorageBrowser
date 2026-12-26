@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798279751
+ItemStorageDB_LastUpdate = 1798279783
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -19467,8 +19467,8 @@ ItemStorageDB = {
     },
     {
         name = "Травяная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-25 23:24:33",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-26 13:09:43",
         money = 475064,
         empty = 167,
         location = "Оргриммар",
@@ -19536,7 +19536,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2450:0:0:0:0:0:0:0:10|h[Остротерн]|h|r",
                 name = "Остротерн",
-                count = 4,
+                count = 5,
             },
             {
                 link = "|cffffffff|Hitem:2452:0:0:0:0:0:0:0:10|h[Скорополох]|h|r",
@@ -19551,7 +19551,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3355:0:0:0:0:0:0:0:10|h[Дикий сталецвет]|h|r",
                 name = "Дикий сталецвет",
-                count = 47,
+                count = 48,
             },
             {
                 link = "|cffffffff|Hitem:3356:0:0:0:0:0:0:0:10|h[Королевская кровь]|h|r",
@@ -19700,7 +19700,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798233867,
+            last_update = 1798279777,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -19760,7 +19760,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2450:0:0:0:0:0:0:0:10|h[Остротерн]|h|r",
                     name = "Остротерн",
-                    count = 4,
+                    count = 5,
                 },
                 {
                     link = "|cffffffff|Hitem:2452:0:0:0:0:0:0:0:10|h[Скорополох]|h|r",
@@ -19775,7 +19775,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3355:0:0:0:0:0:0:0:10|h[Дикий сталецвет]|h|r",
                     name = "Дикий сталецвет",
-                    count = 47,
+                    count = 48,
                 },
                 {
                     link = "|cffffffff|Hitem:3356:0:0:0:0:0:0:0:10|h[Королевская кровь]|h|r",
@@ -19895,7 +19895,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798233869,
+            last_update = 1798279777,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
