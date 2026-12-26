@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798306250
+ItemStorageDB_LastUpdate = 1798306310
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10232,10 +10232,10 @@ ItemStorageDB = {
     },
     {
         name = "Мушкетон",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 13:54:57",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-26 19:31:50",
         money = 14062,
-        empty = 93,
+        empty = 92,
         location = "Оргриммар",
         items = {
             {
@@ -10327,6 +10327,11 @@ ItemStorageDB = {
                 link = "|cffffffff|Hitem:19933:0:0:0:0:0:0:0:10|h[Светящаяся кровь скорпида]|h|r",
                 name = "Светящаяся кровь скорпида",
                 count = 35,
+            },
+            {
+                link = "|cffffffff|Hitem:20404:0:0:0:0:0:0:0:10|h[Зашифрованный Сумеречный текст]|h|r",
+                name = "Зашифрованный Сумеречный текст",
+                count = 9,
             },
             {
                 link = "|cffffffff|Hitem:22525:0:0:0:0:0:0:0:10|h[Конечности и панцири некрорахнидов]|h|r",
@@ -10470,7 +10475,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798282490,
+            last_update = 1798306303,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -10551,6 +10556,11 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:19933:0:0:0:0:0:0:0:10|h[Светящаяся кровь скорпида]|h|r",
                     name = "Светящаяся кровь скорпида",
                     count = 35,
+                },
+                {
+                    link = "|cffffffff|Hitem:20404:0:0:0:0:0:0:0:10|h[Зашифрованный Сумеречный текст]|h|r",
+                    name = "Зашифрованный Сумеречный текст",
+                    count = 9,
                 },
                 {
                     link = "|cffffffff|Hitem:22525:0:0:0:0:0:0:0:10|h[Конечности и панцири некрорахнидов]|h|r",
@@ -10695,7 +10705,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798282491,
+            last_update = 1798306306,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
