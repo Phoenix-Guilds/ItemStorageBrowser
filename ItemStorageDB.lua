@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798280377
+ItemStorageDB_LastUpdate = 1798280405
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -7798,7 +7798,7 @@ ItemStorageDB = {
     {
         name = "Кожистая",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 13:07:38",
+        updated_at = "2026-12-26 13:20:05",
         money = 324084,
         empty = 165,
         location = "Оргриммар",
@@ -8031,7 +8031,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:4304:0:0:0:0:0:0:0:10|h[Плотная кожа]|h|r",
                 name = "Плотная кожа",
-                count = 674,
+                count = 690,
             },
             {
                 link = "|cffffffff|Hitem:4461:0:0:0:0:0:0:0:10|h[Шкура ящера]|h|r",
@@ -8115,7 +8115,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798279650,
+            last_update = 1798280398,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12607:0:0:0:0:0:0:0:10|h[Сверкающая многоцветная чешуя]|h|r",
@@ -8285,7 +8285,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:4304:0:0:0:0:0:0:0:10|h[Плотная кожа]|h|r",
                     name = "Плотная кожа",
-                    count = 674,
+                    count = 690,
                 },
                 {
                     link = "|cffffffff|Hitem:4461:0:0:0:0:0:0:0:10|h[Шкура ящера]|h|r",
@@ -8355,7 +8355,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798279652,
+            last_update = 1798280398,
             items = {
                 {
                     link = "|cff1eff00|Hitem:34207:0:0:0:0:0:0:0:10|h[Упрочнения для перчаток]|h|r",
