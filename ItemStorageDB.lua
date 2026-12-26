@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798281544
+ItemStorageDB_LastUpdate = 1798281569
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20427,10 +20427,10 @@ ItemStorageDB = {
     },
     {
         name = "Царапучка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-25 22:20:03",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-26 13:39:29",
         money = 14656,
-        empty = 98,
+        empty = 97,
         location = "Оргриммар",
         items = {
             {
@@ -20456,7 +20456,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:5635:0:0:0:0:0:0:0:10|h[Острый коготь]|h|r",
                 name = "Острый коготь",
-                count = 158,
+                count = 163,
             },
             {
                 link = "|cffffffff|Hitem:5637:0:0:0:0:0:0:0:10|h[Большой клык]|h|r",
@@ -20465,7 +20465,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798229997,
+            last_update = 1798281563,
             items = {
                 {
                     link = "|cffffffff|Hitem:1288:0:0:0:0:0:0:0:10|h[Большая ядовитая железа]|h|r",
@@ -20490,7 +20490,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:5635:0:0:0:0:0:0:0:10|h[Острый коготь]|h|r",
                     name = "Острый коготь",
-                    count = 158,
+                    count = 163,
                 },
                 {
                     link = "|cffffffff|Hitem:5637:0:0:0:0:0:0:0:10|h[Большой клык]|h|r",
@@ -20500,7 +20500,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798229998,
+            last_update = 1798281563,
             items = {
             },
         },
