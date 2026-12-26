@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798315805
+ItemStorageDB_LastUpdate = 1798316602
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17723,9 +17723,9 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 21:49:36",
+        updated_at = "2026-12-26 22:23:22",
         money = 28852,
-        empty = 86,
+        empty = 87,
         location = "Оргриммар",
         items = {
             {
@@ -18446,7 +18446,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:8180:0:0:0:0:0:0:0:10|h[Охотничий лук]|h|r",
                 name = "Охотничий лук",
-                count = 3,
+                count = 2,
             },
             {
                 link = "|cff1eff00|Hitem:9764:929:0:0:0:0:48:0:10|h[Щит оруженосца с печатью защиты]|h|r",
@@ -18505,7 +18505,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798314552,
+            last_update = 1798316586,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10401:927:0:0:0:0:0:0:10|h[Черненые перчатки Братства Справедливости]|h|r",
@@ -19025,7 +19025,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798314562,
+            last_update = 1798316593,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11287:0:0:0:0:0:0:0:10|h[Малый магический жезл]|h|r",
@@ -19285,7 +19285,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:8180:0:0:0:0:0:0:0:10|h[Охотничий лук]|h|r",
                     name = "Охотничий лук",
-                    count = 3,
+                    count = 2,
                 },
             },
         },
