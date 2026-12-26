@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798282563
+ItemStorageDB_LastUpdate = 1798282606
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22648,9 +22648,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 13:44:33",
+        updated_at = "2026-12-26 13:56:46",
         money = 153936,
-        empty = 46,
+        empty = 45,
         location = "Оргриммар",
         items = {
             {
@@ -22747,6 +22747,11 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:13067:0:0:0:0:0:0:0:10|h[Броня гидролиска]|h|r",
                 name = "Броня гидролиска",
                 count = 2,
+            },
+            {
+                link = "|cff0070dd|Hitem:13068:0:0:0:0:0:0:0:10|h[Обсидиановые наголенники]|h|r",
+                name = "Обсидиановые наголенники",
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13071:0:0:0:0:0:0:0:10|h[Латная боевая перчатка Хаку]|h|r",
@@ -23315,7 +23320,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798281865,
+            last_update = 1798282586,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -23845,7 +23850,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798281866,
+            last_update = 1798282587,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
@@ -23875,6 +23880,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13067:0:0:0:0:0:0:0:10|h[Броня гидролиска]|h|r",
                     name = "Броня гидролиска",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13068:0:0:0:0:0:0:0:10|h[Обсидиановые наголенники]|h|r",
+                    name = "Обсидиановые наголенники",
                     count = 1,
                 },
                 {
