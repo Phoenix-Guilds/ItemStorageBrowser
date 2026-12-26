@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798314576
+ItemStorageDB_LastUpdate = 1798315384
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13962,8 +13962,8 @@ ItemStorageDB = {
     },
     {
         name = "Пыляшка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 13:52:00",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-26 22:03:04",
         money = 2157478,
         empty = 73,
         location = "Оргриммар",
@@ -14141,7 +14141,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:16204:0:0:0:0:0:0:0:10|h[Пыль иллюзий]|h|r",
                 name = "Пыль иллюзий",
-                count = 25,
+                count = 10,
             },
             {
                 link = "|cffffffff|Hitem:16206:0:0:0:0:0:0:0:10|h[Арканитовый жезл]|h|r",
@@ -14220,7 +14220,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798282313,
+            last_update = 1798315104,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10978:0:0:0:0:0:0:0:10|h[Малый мерцающий осколок]|h|r",
@@ -14385,7 +14385,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:16204:0:0:0:0:0:0:0:10|h[Пыль иллюзий]|h|r",
                     name = "Пыль иллюзий",
-                    count = 25,
+                    count = 10,
                 },
                 {
                     link = "|cffffffff|Hitem:17034:0:0:0:0:0:0:0:10|h[Семена клена]|h|r",
@@ -14435,7 +14435,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798282314,
+            last_update = 1798315114,
             items = {
                 {
                     link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
