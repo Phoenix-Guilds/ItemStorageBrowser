@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798306213
+ItemStorageDB_LastUpdate = 1798306250
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6303,9 +6303,9 @@ ItemStorageDB = {
     {
         name = "Инженерная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-25 22:25:45",
+        updated_at = "2026-12-26 19:30:50",
         money = 16160,
-        empty = 130,
+        empty = 128,
         location = "Оргриммар",
         items = {
             {
@@ -6336,17 +6336,17 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:10561:0:0:0:0:0:0:0:10|h[Мифриловая обшивка]|h|r",
                 name = "Мифриловая обшивка",
-                count = 20,
+                count = 22,
             },
             {
                 link = "|cffffffff|Hitem:15992:0:0:0:0:0:0:0:10|h[Концентрированное взрывчатое вещество]|h|r",
                 name = "Концентрированное взрывчатое вещество",
-                count = 40,
+                count = 105,
             },
             {
                 link = "|cffffffff|Hitem:15994:0:0:0:0:0:0:0:10|h[Ториевое устройство]|h|r",
                 name = "Ториевое устройство",
-                count = 79,
+                count = 95,
             },
             {
                 link = "|cffffffff|Hitem:16000:0:0:0:0:0:0:0:10|h[Ториевая труба]|h|r",
@@ -6520,7 +6520,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798230332,
+            last_update = 1798306241,
             items = {
                 {
                     link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
@@ -6550,17 +6550,17 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:10561:0:0:0:0:0:0:0:10|h[Мифриловая обшивка]|h|r",
                     name = "Мифриловая обшивка",
-                    count = 20,
+                    count = 22,
                 },
                 {
                     link = "|cffffffff|Hitem:15992:0:0:0:0:0:0:0:10|h[Концентрированное взрывчатое вещество]|h|r",
                     name = "Концентрированное взрывчатое вещество",
-                    count = 40,
+                    count = 105,
                 },
                 {
                     link = "|cffffffff|Hitem:15994:0:0:0:0:0:0:0:10|h[Ториевое устройство]|h|r",
                     name = "Ториевое устройство",
-                    count = 79,
+                    count = 95,
                 },
                 {
                     link = "|cffffffff|Hitem:16000:0:0:0:0:0:0:0:10|h[Ториевая труба]|h|r",
@@ -6735,7 +6735,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798230340,
+            last_update = 1798306245,
             items = {
             },
         },
