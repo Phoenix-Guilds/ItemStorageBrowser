@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798299653
+ItemStorageDB_LastUpdate = 1798300975
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22628,9 +22628,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 17:37:11",
+        updated_at = "2026-12-26 18:02:55",
         money = 153936,
-        empty = 50,
+        empty = 51,
         location = "Оргриммар",
         items = {
             {
@@ -22826,7 +22826,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13114:0:0:0:0:0:0:0:10|h[Поножи Троллегубителя]|h|r",
                 name = "Поножи Троллегубителя",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13115:0:0:0:0:0:0:0:10|h[Оплечье Бараньей стрижки]|h|r",
@@ -23280,7 +23280,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798299413,
+            last_update = 1798299925,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -23455,7 +23455,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13114:0:0:0:0:0:0:0:10|h[Поножи Троллегубителя]|h|r",
                     name = "Поножи Троллегубителя",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13115:0:0:0:0:0:0:0:10|h[Оплечье Бараньей стрижки]|h|r",
@@ -23800,7 +23800,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798299423,
+            last_update = 1798299934,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
