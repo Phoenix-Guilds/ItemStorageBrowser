@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798280405
+ItemStorageDB_LastUpdate = 1798280450
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -19938,9 +19938,9 @@ ItemStorageDB = {
     {
         name = "Травяная",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 13:09:43",
+        updated_at = "2026-12-26 13:20:50",
         money = 475064,
-        empty = 167,
+        empty = 166,
         location = "Оргриммар",
         items = {
             {
@@ -20011,7 +20011,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2452:0:0:0:0:0:0:0:10|h[Скорополох]|h|r",
                 name = "Скорополох",
-                count = 56,
+                count = 106,
             },
             {
                 link = "|cffffffff|Hitem:2453:0:0:0:0:0:0:0:10|h[Синячник]|h|r",
@@ -20091,7 +20091,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3821:0:0:0:0:0:0:0:10|h[Златошип]|h|r",
                 name = "Златошип",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cffffffff|Hitem:39505:0:0:0:0:0:0:0:10|h[Набор виртуозного начертателя]|h|r",
@@ -20170,7 +20170,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798279777,
+            last_update = 1798280444,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -20235,7 +20235,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2452:0:0:0:0:0:0:0:10|h[Скорополох]|h|r",
                     name = "Скорополох",
-                    count = 56,
+                    count = 106,
                 },
                 {
                     link = "|cffffffff|Hitem:2453:0:0:0:0:0:0:0:10|h[Синячник]|h|r",
@@ -20310,7 +20310,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3821:0:0:0:0:0:0:0:10|h[Златошип]|h|r",
                     name = "Златошип",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cffffffff|Hitem:39970:0:0:0:0:0:0:0:10|h[Огнелист]|h|r",
@@ -20365,7 +20365,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798279777,
+            last_update = 1798280445,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
