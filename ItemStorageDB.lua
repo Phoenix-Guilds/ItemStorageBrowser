@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798281137
+ItemStorageDB_LastUpdate = 1798281270
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 13:28:46",
+        updated_at = "2026-12-26 13:34:30",
         money = 72710,
-        empty = 64,
+        empty = 61,
         location = "Оргриммар",
         items = {
             {
@@ -2806,7 +2806,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13079:0:0:0:0:0:0:0:10|h[Щит Торсена]|h|r",
                 name = "Щит Торсена",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13081:0:0:0:0:0:0:0:10|h[Копейный щит Черепа]|h|r",
@@ -2862,6 +2862,11 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:2011:0:0:0:0:0:0:0:10|h[Крученая сабля]|h|r",
                 name = "Крученая сабля",
                 count = 2,
+            },
+            {
+                link = "|cff0070dd|Hitem:2256:0:0:0:0:0:0:0:10|h[Скелетная дубина]|h|r",
+                name = "Скелетная дубина",
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:2299:0:0:0:0:0:0:0:10|h[Горящая секира]|h|r",
@@ -2986,7 +2991,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:9359:0:0:0:0:0:0:0:10|h[Третья нога Вирта]|h|r",
                 name = "Третья нога Вирта",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:935:0:0:0:0:0:0:0:10|h[Короткий меч Ночного Дозора]|h|r",
@@ -3165,7 +3170,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798280919,
+            last_update = 1798281264,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3675,7 +3680,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798280920,
+            last_update = 1798281264,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12975:0:0:0:0:0:0:0:10|h[Топор геолога]|h|r",
@@ -3718,6 +3723,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cff0070dd|Hitem:13079:0:0:0:0:0:0:0:10|h[Щит Торсена]|h|r",
+                    name = "Щит Торсена",
+                    count = 1,
+                },
+                {
                     link = "|cff0070dd|Hitem:13081:0:0:0:0:0:0:0:10|h[Копейный щит Черепа]|h|r",
                     name = "Копейный щит Черепа",
                     count = 1,
@@ -3735,6 +3745,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:1722:0:0:0:0:0:0:0:10|h[Острокаменная кувалда]|h|r",
                     name = "Острокаменная кувалда",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:2256:0:0:0:0:0:0:0:10|h[Скелетная дубина]|h|r",
+                    name = "Скелетная дубина",
                     count = 1,
                 },
                 {
@@ -3756,6 +3771,11 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:890:0:0:0:0:0:0:0:10|h[Крученый посох певчего]|h|r",
                     name = "Крученый посох певчего",
                     count = 2,
+                },
+                {
+                    link = "|cff0070dd|Hitem:9359:0:0:0:0:0:0:0:10|h[Третья нога Вирта]|h|r",
+                    name = "Третья нога Вирта",
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:935:0:0:0:0:0:0:0:10|h[Короткий меч Ночного Дозора]|h|r",
