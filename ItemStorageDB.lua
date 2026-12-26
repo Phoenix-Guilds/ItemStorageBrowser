@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798299383
+ItemStorageDB_LastUpdate = 1798299431
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22633,9 +22633,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 15:35:48",
+        updated_at = "2026-12-26 17:37:11",
         money = 153936,
-        empty = 49,
+        empty = 50,
         location = "Оргриммар",
         items = {
             {
@@ -22647,11 +22647,6 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
                 name = "Перчатки Волшебного кулака",
                 count = 2,
-            },
-            {
-                link = "|cff0070dd|Hitem:12978:0:0:0:0:0:0:0:10|h[Пояс вестника шторма]|h|r",
-                name = "Пояс вестника шторма",
-                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:12979:0:0:0:0:0:0:0:10|h[Мертвопламенный плащ]|h|r",
@@ -23290,7 +23285,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798292035,
+            last_update = 1798299413,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -23810,7 +23805,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798292059,
+            last_update = 1798299423,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
@@ -23820,11 +23815,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
                     name = "Перчатки Волшебного кулака",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:12978:0:0:0:0:0:0:0:10|h[Пояс вестника шторма]|h|r",
-                    name = "Пояс вестника шторма",
                     count = 1,
                 },
                 {
