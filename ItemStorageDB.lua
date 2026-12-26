@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798280450
+ItemStorageDB_LastUpdate = 1798280487
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13932,10 +13932,10 @@ ItemStorageDB = {
     },
     {
         name = "Пыляшка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-24 22:06:06",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-26 13:21:27",
         money = 2157478,
-        empty = 78,
+        empty = 75,
         location = "Оргриммар",
         items = {
             {
@@ -14081,12 +14081,12 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:10940:0:0:0:0:0:0:0:10|h[Странная пыль]|h|r",
                 name = "Странная пыль",
-                count = 439,
+                count = 495,
             },
             {
                 link = "|cffffffff|Hitem:11083:0:0:0:0:0:0:0:10|h[Пыль духа]|h|r",
                 name = "Пыль духа",
-                count = 298,
+                count = 393,
             },
             {
                 link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
@@ -14190,7 +14190,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798142732,
+            last_update = 1798280474,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10978:0:0:0:0:0:0:0:10|h[Малый мерцающий осколок]|h|r",
@@ -14335,12 +14335,12 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:10940:0:0:0:0:0:0:0:10|h[Странная пыль]|h|r",
                     name = "Странная пыль",
-                    count = 439,
+                    count = 495,
                 },
                 {
                     link = "|cffffffff|Hitem:11083:0:0:0:0:0:0:0:10|h[Пыль духа]|h|r",
                     name = "Пыль духа",
-                    count = 298,
+                    count = 393,
                 },
                 {
                     link = "|cffffffff|Hitem:11137:0:0:0:0:0:0:0:10|h[Пыль провидения]|h|r",
@@ -14405,7 +14405,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798142741,
+            last_update = 1798280482,
             items = {
                 {
                     link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
