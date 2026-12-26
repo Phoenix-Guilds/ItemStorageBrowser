@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798280144
+ItemStorageDB_LastUpdate = 1798280190
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -12412,10 +12412,10 @@ ItemStorageDB = {
     },
     {
         name = "Ожерельная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-19 23:53:04",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-26 13:16:30",
         money = 13785,
-        empty = 95,
+        empty = 93,
         location = "Оргриммар",
         items = {
             {
@@ -12551,12 +12551,12 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:37823:0:0:0:0:0:0:0:10|h[Драконье колье лютости]|h|r",
                 name = "Драконье колье лютости",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:42338:0:0:0:0:0:0:0:10|h[Нефритовый кинжал-подвеска]|h|r",
                 name = "Нефритовый кинжал-подвеска",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:42339:0:0:0:0:0:0:0:10|h[Ожерелье Кровавого солнца]|h|r",
@@ -12750,7 +12750,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797717166,
+            last_update = 1798280183,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23199:0:0:0:0:0:0:0:10|h[Тотем бури]|h|r",
@@ -12885,12 +12885,12 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:37823:0:0:0:0:0:0:0:10|h[Драконье колье лютости]|h|r",
                     name = "Драконье колье лютости",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:42338:0:0:0:0:0:0:0:10|h[Нефритовый кинжал-подвеска]|h|r",
                     name = "Нефритовый кинжал-подвеска",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:42339:0:0:0:0:0:0:0:10|h[Ожерелье Кровавого солнца]|h|r",
@@ -13085,7 +13085,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797717179,
+            last_update = 1798280184,
             items = {
             },
         },
