@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798315384
+ItemStorageDB_LastUpdate = 1798315805
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -19953,9 +19953,9 @@ ItemStorageDB = {
     {
         name = "Травяная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 17:28:23",
+        updated_at = "2026-12-26 22:10:05",
         money = 475064,
-        empty = 160,
+        empty = 161,
         location = "Оргриммар",
         items = {
             {
@@ -20056,7 +20056,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3369:0:0:0:0:0:0:0:10|h[Могильный мох]|h|r",
                 name = "Могильный мох",
-                count = 5,
+                count = 1,
             },
             {
                 link = "|cffffffff|Hitem:3372:0:0:0:0:0:0:0:10|h[Освинцованная колба]|h|r",
@@ -20096,7 +20096,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3818:0:0:0:0:0:0:0:10|h[Бледнолист]|h|r",
                 name = "Бледнолист",
-                count = 109,
+                count = 59,
             },
             {
                 link = "|cffffffff|Hitem:3819:0:0:0:0:0:0:0:10|h[Морозник]|h|r",
@@ -20190,7 +20190,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798298891,
+            last_update = 1798315726,
             items = {
                 {
                     link = "|cff1eff00|Hitem:13468:0:0:0:0:0:0:0:10|h[Черный лотос]|h|r",
@@ -20285,7 +20285,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3369:0:0:0:0:0:0:0:10|h[Могильный мох]|h|r",
                     name = "Могильный мох",
-                    count = 5,
+                    count = 1,
                 },
                 {
                     link = "|cffffffff|Hitem:36901:0:0:0:0:0:0:0:10|h[Золотой клевер]|h|r",
@@ -20320,7 +20320,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3818:0:0:0:0:0:0:0:10|h[Бледнолист]|h|r",
                     name = "Бледнолист",
-                    count = 109,
+                    count = 59,
                 },
                 {
                     link = "|cffffffff|Hitem:3819:0:0:0:0:0:0:0:10|h[Морозник]|h|r",
@@ -20390,7 +20390,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798298898,
+            last_update = 1798315739,
             items = {
                 {
                     link = "|cffffffff|Hitem:10648:0:0:0:0:0:0:0:10|h[Чистый пергамент]|h|r",
