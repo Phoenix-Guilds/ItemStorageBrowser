@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798281847
+ItemStorageDB_LastUpdate = 1798281873
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22618,9 +22618,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 13:35:16",
+        updated_at = "2026-12-26 13:44:33",
         money = 153936,
-        empty = 49,
+        empty = 46,
         location = "Оргриммар",
         items = {
             {
@@ -22736,7 +22736,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13074:0:0:0:0:0:0:0:10|h[Поножи осколка голема]|h|r",
                 name = "Поножи осколка голема",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13075:0:0:0:0:0:0:0:10|h[Набедренники Мрачнокрылого]|h|r",
@@ -23089,6 +23089,11 @@ ItemStorageDB = {
                 count = 1,
             },
             {
+                link = "|cff0070dd|Hitem:2911:0:0:0:0:0:0:0:10|h[Ремень Келлера]|h|r",
+                name = "Ремень Келлера",
+                count = 2,
+            },
+            {
                 link = "|cff0070dd|Hitem:3020:0:0:0:0:0:0:0:10|h[Шапка терпения]|h|r",
                 name = "Шапка терпения",
                 count = 2,
@@ -23280,7 +23285,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798281309,
+            last_update = 1798281865,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -23810,7 +23815,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798281310,
+            last_update = 1798281866,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
@@ -23840,6 +23845,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13067:0:0:0:0:0:0:0:10|h[Броня гидролиска]|h|r",
                     name = "Броня гидролиска",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13074:0:0:0:0:0:0:0:10|h[Поножи осколка голема]|h|r",
+                    name = "Поножи осколка голема",
                     count = 1,
                 },
                 {
@@ -23921,6 +23931,11 @@ ItemStorageDB = {
                     link = "|cff0070dd|Hitem:2879:0:0:0:0:0:0:0:10|h[Жезл антиподов]|h|r",
                     name = "Жезл антиподов",
                     count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:2911:0:0:0:0:0:0:0:10|h[Ремень Келлера]|h|r",
+                    name = "Ремень Келлера",
+                    count = 2,
                 },
                 {
                     link = "|cff1eff00|Hitem:10331:0:0:0:0:0:0:0:10|h[Алые рукавицы]|h|r",
