@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798292378
+ItemStorageDB_LastUpdate = 1798292505
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -8488,25 +8488,20 @@ ItemStorageDB = {
     {
         name = "Колбасная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-25 22:28:35",
+        updated_at = "2026-12-26 15:41:45",
         money = 0,
-        empty = 176,
+        empty = 178,
         location = "Оргриммар",
         items = {
             {
                 link = "|cffffffff|Hitem:12210:0:0:0:0:0:0:0:10|h[Жареный ящер]|h|r",
                 name = "Жареный ящер",
-                count = 63,
+                count = 50,
             },
             {
                 link = "|cffffffff|Hitem:12212:0:0:0:0:0:0:0:10|h[Похлебка \"Джунгли\"]|h|r",
                 name = "Похлебка \"Джунгли\"",
                 count = 57,
-            },
-            {
-                link = "|cffffffff|Hitem:12213:0:0:0:0:0:0:0:10|h[Десерт из мертвечины]|h|r",
-                name = "Десерт из мертвечины",
-                count = 5,
             },
             {
                 link = "|cffffffff|Hitem:13927:0:0:0:0:0:0:0:10|h[Мощь-рыба в кляре]|h|r",
@@ -8626,7 +8621,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:5477:0:0:0:0:0:0:0:10|h[Похлебка из долгонога]|h|r",
                 name = "Похлебка из долгонога",
-                count = 21,
+                count = 40,
             },
             {
                 link = "|cffffffff|Hitem:5479:0:0:0:0:0:0:0:10|h[Хрустящий хвост ящерицы]|h|r",
@@ -8655,22 +8650,17 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798230501,
+            last_update = 1798292477,
             items = {
                 {
                     link = "|cffffffff|Hitem:12210:0:0:0:0:0:0:0:10|h[Жареный ящер]|h|r",
                     name = "Жареный ящер",
-                    count = 63,
+                    count = 50,
                 },
                 {
                     link = "|cffffffff|Hitem:12212:0:0:0:0:0:0:0:10|h[Похлебка \"Джунгли\"]|h|r",
                     name = "Похлебка \"Джунгли\"",
                     count = 57,
-                },
-                {
-                    link = "|cffffffff|Hitem:12213:0:0:0:0:0:0:0:10|h[Десерт из мертвечины]|h|r",
-                    name = "Десерт из мертвечины",
-                    count = 5,
                 },
                 {
                     link = "|cffffffff|Hitem:13927:0:0:0:0:0:0:0:10|h[Мощь-рыба в кляре]|h|r",
@@ -8790,7 +8780,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:5477:0:0:0:0:0:0:0:10|h[Похлебка из долгонога]|h|r",
                     name = "Похлебка из долгонога",
-                    count = 21,
+                    count = 40,
                 },
                 {
                     link = "|cffffffff|Hitem:5479:0:0:0:0:0:0:0:10|h[Хрустящий хвост ящерицы]|h|r",
@@ -8820,7 +8810,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798230503,
+            last_update = 1798292479,
             items = {
             },
         },
