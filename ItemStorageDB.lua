@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798282527
+ItemStorageDB_LastUpdate = 1798282563
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 13:44:07",
+        updated_at = "2026-12-26 13:56:03",
         money = 72710,
-        empty = 60,
+        empty = 58,
         location = "Оргриммар",
         items = {
             {
@@ -2746,6 +2746,11 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13047:0:0:0:0:0:0:0:10|h[Сучок с Древа Жизни]|h|r",
                 name = "Сучок с Древа Жизни",
+                count = 2,
+            },
+            {
+                link = "|cff0070dd|Hitem:13048:0:0:0:0:0:0:0:10|h[Маячащий чекан]|h|r",
+                name = "Маячащий чекан",
                 count = 2,
             },
             {
@@ -3170,7 +3175,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798281840,
+            last_update = 1798282556,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3680,7 +3685,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798281841,
+            last_update = 1798282557,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12975:0:0:0:0:0:0:0:10|h[Топор геолога]|h|r",
@@ -3720,6 +3725,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13034:0:0:0:0:0:0:0:10|h[Рапира из быстростали]|h|r",
                     name = "Рапира из быстростали",
+                    count = 2,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13048:0:0:0:0:0:0:0:10|h[Маячащий чекан]|h|r",
+                    name = "Маячащий чекан",
                     count = 2,
                 },
                 {
