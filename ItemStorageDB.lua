@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798306395
+ItemStorageDB_LastUpdate = 1798306440
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -7833,9 +7833,9 @@ ItemStorageDB = {
     {
         name = "Кожистая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 15:39:38",
+        updated_at = "2026-12-26 19:34:00",
         money = 324084,
-        empty = 165,
+        empty = 163,
         location = "Оргриммар",
         items = {
             {
@@ -8066,7 +8066,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:4304:0:0:0:0:0:0:0:10|h[Плотная кожа]|h|r",
                 name = "Плотная кожа",
-                count = 690,
+                count = 709,
             },
             {
                 link = "|cffffffff|Hitem:4461:0:0:0:0:0:0:0:10|h[Шкура ящера]|h|r",
@@ -8131,7 +8131,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:8170:0:0:0:0:0:0:0:10|h[Грубая кожа]|h|r",
                 name = "Грубая кожа",
-                count = 443,
+                count = 482,
             },
             {
                 link = "|cffffffff|Hitem:8171:0:0:0:0:0:0:0:10|h[Грубая шкура]|h|r",
@@ -8150,7 +8150,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798292339,
+            last_update = 1798306432,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12607:0:0:0:0:0:0:0:10|h[Сверкающая многоцветная чешуя]|h|r",
@@ -8320,7 +8320,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:4304:0:0:0:0:0:0:0:10|h[Плотная кожа]|h|r",
                     name = "Плотная кожа",
-                    count = 690,
+                    count = 709,
                 },
                 {
                     link = "|cffffffff|Hitem:4461:0:0:0:0:0:0:0:10|h[Шкура ящера]|h|r",
@@ -8375,7 +8375,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:8170:0:0:0:0:0:0:0:10|h[Грубая кожа]|h|r",
                     name = "Грубая кожа",
-                    count = 443,
+                    count = 482,
                 },
                 {
                     link = "|cffffffff|Hitem:8171:0:0:0:0:0:0:0:10|h[Грубая шкура]|h|r",
@@ -8390,7 +8390,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798292365,
+            last_update = 1798306435,
             items = {
                 {
                     link = "|cff1eff00|Hitem:34207:0:0:0:0:0:0:0:10|h[Упрочнения для перчаток]|h|r",
