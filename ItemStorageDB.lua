@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798281662
+ItemStorageDB_LastUpdate = 1798281847
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 13:34:30",
+        updated_at = "2026-12-26 13:44:07",
         money = 72710,
-        empty = 61,
+        empty = 60,
         location = "Оргриммар",
         items = {
             {
@@ -2666,7 +2666,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13024:0:0:0:0:0:0:0:10|h[Сокрушитель Безеля]|h|r",
                 name = "Сокрушитель Безеля",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13025:0:0:0:0:0:0:0:10|h[Ручной молот Мертвого Леса]|h|r",
@@ -3170,7 +3170,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798281264,
+            last_update = 1798281840,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3680,7 +3680,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798281264,
+            last_update = 1798281841,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12975:0:0:0:0:0:0:0:10|h[Топор геолога]|h|r",
@@ -3700,6 +3700,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13016:0:0:0:0:0:0:0:10|h[Убойная алебарда]|h|r",
                     name = "Убойная алебарда",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13024:0:0:0:0:0:0:0:10|h[Сокрушитель Безеля]|h|r",
+                    name = "Сокрушитель Безеля",
                     count = 1,
                 },
                 {
