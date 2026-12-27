@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798393680
+ItemStorageDB_LastUpdate = 1798393725
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22543,9 +22543,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 19:28:32",
+        updated_at = "2026-12-27 19:48:45",
         money = 153936,
-        empty = 50,
+        empty = 51,
         location = "Оргриммар",
         items = {
             {
@@ -22572,11 +22572,6 @@ ItemStorageDB = {
                 link = "|cff0070dd|Hitem:12988:0:0:0:0:0:0:0:10|h[Мундир Звездного зрения]|h|r",
                 name = "Мундир Звездного зрения",
                 count = 2,
-            },
-            {
-                link = "|cff0070dd|Hitem:12997:0:0:0:0:0:0:0:10|h[Рыцарский щит Красной бороды]|h|r",
-                name = "Рыцарский щит Красной бороды",
-                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13005:0:0:0:0:0:0:0:10|h[Покрывало Эми]|h|r",
@@ -23200,7 +23195,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798306105,
+            last_update = 1798393707,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -23725,7 +23720,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798306107,
+            last_update = 1798393716,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
@@ -23735,11 +23730,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
                     name = "Перчатки Волшебного кулака",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:12997:0:0:0:0:0:0:0:10|h[Рыцарский щит Красной бороды]|h|r",
-                    name = "Рыцарский щит Красной бороды",
                     count = 1,
                 },
                 {
