@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798397865
+ItemStorageDB_LastUpdate = 1798398210
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -13953,9 +13953,9 @@ ItemStorageDB = {
     {
         name = "Пыляшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-27 20:56:55",
+        updated_at = "2026-12-27 21:03:30",
         money = 2157478,
-        empty = 75,
+        empty = 76,
         location = "Оргриммар",
         items = {
             {
@@ -14176,7 +14176,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:25843:0:0:0:0:0:0:0:10|h[Жезл из оскверненного железа]|h|r",
                 name = "Жезл из оскверненного железа",
-                count = 8,
+                count = 7,
             },
             {
                 link = "|cffffffff|Hitem:25844:0:0:0:0:0:0:0:10|h[Адамантитовый жезл]|h|r",
@@ -14425,7 +14425,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798397807,
+            last_update = 1798398203,
             items = {
                 {
                     link = "|cffffffff|Hitem:11128:0:0:0:0:0:0:0:10|h[Золотой жезл]|h|r",
@@ -14445,7 +14445,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:25843:0:0:0:0:0:0:0:10|h[Жезл из оскверненного железа]|h|r",
                     name = "Жезл из оскверненного железа",
-                    count = 8,
+                    count = 7,
                 },
                 {
                     link = "|cffffffff|Hitem:25844:0:0:0:0:0:0:0:10|h[Адамантитовый жезл]|h|r",
