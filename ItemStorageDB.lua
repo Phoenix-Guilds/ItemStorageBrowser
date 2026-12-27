@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798390633
+ItemStorageDB_LastUpdate = 1798391222
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10737,10 +10737,10 @@ ItemStorageDB = {
     },
     {
         name = "Мясушко",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 13:41:02",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-27 19:07:02",
         money = 421424,
-        empty = 47,
+        empty = 48,
         location = "Оргриммар",
         items = {
             {
@@ -10959,11 +10959,6 @@ ItemStorageDB = {
                 count = 24,
             },
             {
-                link = "|cffffffff|Hitem:3731:0:0:0:0:0:0:0:10|h[Мясо льва]|h|r",
-                name = "Мясо льва",
-                count = 10,
-            },
-            {
                 link = "|cffffffff|Hitem:43007:0:0:0:0:0:0:0:10|h[Северные пряности]|h|r",
                 name = "Северные пряности",
                 count = 25,
@@ -11065,7 +11060,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798281656,
+            last_update = 1798391111,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11253,11 +11248,6 @@ ItemStorageDB = {
                     count = 250,
                 },
                 {
-                    link = "|cffffffff|Hitem:3731:0:0:0:0:0:0:0:10|h[Мясо льва]|h|r",
-                    name = "Мясо льва",
-                    count = 10,
-                },
-                {
                     link = "|cffffffff|Hitem:43007:0:0:0:0:0:0:0:10|h[Северные пряности]|h|r",
                     name = "Северные пряности",
                     count = 25,
@@ -11355,7 +11345,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798281656,
+            last_update = 1798391213,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
