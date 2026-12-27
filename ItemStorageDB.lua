@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798374383
+ItemStorageDB_LastUpdate = 1798374433
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -23953,9 +23953,9 @@ ItemStorageDB = {
     {
         name = "Ювелирная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 19:27:47",
+        updated_at = "2026-12-27 14:27:13",
         money = 194111,
-        empty = 60,
+        empty = 62,
         location = "Оргриммар",
         items = {
             {
@@ -24236,7 +24236,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:20906:0:0:0:0:0:0:0:10|h[Оплетенное медное кольцо]|h|r",
                 name = "Оплетенное медное кольцо",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:20950:0:0:0:0:0:0:0:10|h[Подвеска Агатового Щита]|h|r",
@@ -24296,7 +24296,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:21932:0:0:0:0:0:0:0:10|h[Тяжелое медное кольцо]|h|r",
                 name = "Тяжелое медное кольцо",
-                count = 3,
+                count = 2,
             },
             {
                 link = "|cff1eff00|Hitem:29159:0:0:0:0:0:0:0:10|h[Светящееся ториевое кольцо]|h|r",
@@ -24360,7 +24360,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798306046,
+            last_update = 1798374414,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -24545,7 +24545,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:20906:0:0:0:0:0:0:0:10|h[Оплетенное медное кольцо]|h|r",
                     name = "Оплетенное медное кольцо",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:20955:0:0:0:0:0:0:0:10|h[Кольцо золотого дракона]|h|r",
@@ -24585,7 +24585,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:21932:0:0:0:0:0:0:0:10|h[Тяжелое медное кольцо]|h|r",
                     name = "Тяжелое медное кольцо",
-                    count = 3,
+                    count = 2,
                 },
                 {
                     link = "|cff1eff00|Hitem:29159:0:0:0:0:0:0:0:10|h[Светящееся ториевое кольцо]|h|r",
@@ -24630,7 +24630,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798306059,
+            last_update = 1798374424,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
