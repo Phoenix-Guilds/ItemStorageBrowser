@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798478770
+ItemStorageDB_LastUpdate = 1798478813
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -8498,9 +8498,9 @@ ItemStorageDB = {
     {
         name = "Колбасная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 15:41:45",
+        updated_at = "2026-12-28 19:26:53",
         money = 0,
-        empty = 178,
+        empty = 177,
         location = "Оргриммар",
         items = {
             {
@@ -8522,6 +8522,11 @@ ItemStorageDB = {
                 link = "|cffffffff|Hitem:17222:0:0:0:0:0:0:0:10|h[Паучья колбаска]|h|r",
                 name = "Паучья колбаска",
                 count = 8,
+            },
+            {
+                link = "|cffffffff|Hitem:21151:0:0:0:0:0:0:0:10|h[Ром Ромси \"Черный ярлык\"]|h|r",
+                name = "Ром Ромси \"Черный ярлык\"",
+                count = 6,
             },
             {
                 link = "|cffffffff|Hitem:22645:0:0:0:0:0:0:0:10|h[Хрустящий паучий десерт]|h|r",
@@ -8660,7 +8665,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798292477,
+            last_update = 1798478805,
             items = {
                 {
                     link = "|cffffffff|Hitem:12210:0:0:0:0:0:0:0:10|h[Жареный ящер]|h|r",
@@ -8681,6 +8686,11 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:17222:0:0:0:0:0:0:0:10|h[Паучья колбаска]|h|r",
                     name = "Паучья колбаска",
                     count = 8,
+                },
+                {
+                    link = "|cffffffff|Hitem:21151:0:0:0:0:0:0:0:10|h[Ром Ромси \"Черный ярлык\"]|h|r",
+                    name = "Ром Ромси \"Черный ярлык\"",
+                    count = 6,
                 },
                 {
                     link = "|cffffffff|Hitem:22645:0:0:0:0:0:0:0:10|h[Хрустящий паучий десерт]|h|r",
@@ -8820,7 +8830,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798292479,
+            last_update = 1798478807,
             items = {
             },
         },
