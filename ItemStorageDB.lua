@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798474370
+ItemStorageDB_LastUpdate = 1798474395
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6758,7 +6758,7 @@ ItemStorageDB = {
     {
         name = "Каменюшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-28 18:12:50",
+        updated_at = "2026-12-28 18:13:15",
         money = 1205311,
         empty = 78,
         location = "Оргриммар",
@@ -7350,7 +7350,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798474355,
+            last_update = 1798474374,
             items = {
                 {
                     link = "|cff1eff00|Hitem:41976:0:0:0:0:0:0:0:10|h[Титановая цепь для оружия]|h|r",
