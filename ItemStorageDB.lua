@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798467651
+ItemStorageDB_LastUpdate = 1798474370
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6757,8 +6757,8 @@ ItemStorageDB = {
     },
     {
         name = "Каменюшка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-28 17:15:36",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-28 18:12:50",
         money = 1205311,
         empty = 78,
         location = "Оргриммар",
@@ -6886,7 +6886,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:23077:0:0:0:0:0:0:0:10|h[Кровавый гранат]|h|r",
                 name = "Кровавый гранат",
-                count = 24,
+                count = 25,
             },
             {
                 link = "|cff1eff00|Hitem:23079:0:0:0:0:0:0:0:10|h[Хризолит]|h|r",
@@ -6896,7 +6896,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:23107:0:0:0:0:0:0:0:10|h[Сумрачный дренит]|h|r",
                 name = "Сумрачный дренит",
-                count = 16,
+                count = 17,
             },
             {
                 link = "|cff1eff00|Hitem:23112:0:0:0:0:0:0:0:10|h[Золотой дренит]|h|r",
@@ -6906,7 +6906,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:23117:0:0:0:0:0:0:0:10|h[Лазурный лунный камень]|h|r",
                 name = "Лазурный лунный камень",
-                count = 42,
+                count = 44,
             },
             {
                 link = "|cff1eff00|Hitem:36917:0:0:0:0:0:0:0:10|h[Кровавый камень]|h|r",
@@ -7095,7 +7095,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798467329,
+            last_update = 1798474315,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18335:0:0:0:0:0:0:0:10|h[Нетронутый черный алмаз]|h|r",
@@ -7220,7 +7220,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:23077:0:0:0:0:0:0:0:10|h[Кровавый гранат]|h|r",
                     name = "Кровавый гранат",
-                    count = 24,
+                    count = 25,
                 },
                 {
                     link = "|cff1eff00|Hitem:23079:0:0:0:0:0:0:0:10|h[Хризолит]|h|r",
@@ -7230,7 +7230,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:23107:0:0:0:0:0:0:0:10|h[Сумрачный дренит]|h|r",
                     name = "Сумрачный дренит",
-                    count = 16,
+                    count = 17,
                 },
                 {
                     link = "|cff1eff00|Hitem:23112:0:0:0:0:0:0:0:10|h[Золотой дренит]|h|r",
@@ -7240,7 +7240,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:23117:0:0:0:0:0:0:0:10|h[Лазурный лунный камень]|h|r",
                     name = "Лазурный лунный камень",
-                    count = 42,
+                    count = 44,
                 },
                 {
                     link = "|cff1eff00|Hitem:36917:0:0:0:0:0:0:0:10|h[Кровавый камень]|h|r",
@@ -7350,7 +7350,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798467330,
+            last_update = 1798474355,
             items = {
                 {
                     link = "|cff1eff00|Hitem:41976:0:0:0:0:0:0:0:10|h[Титановая цепь для оружия]|h|r",
