@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798467593
+ItemStorageDB_LastUpdate = 1798467618
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10758,9 +10758,9 @@ ItemStorageDB = {
     {
         name = "Мясушко",
         realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-28 17:05:56",
+        updated_at = "2026-12-28 17:20:18",
         money = 421424,
-        empty = 48,
+        empty = 47,
         location = "Оргриммар",
         items = {
             {
@@ -11051,7 +11051,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:5503:0:0:0:0:0:0:0:10|h[Мясо моллюска]|h|r",
                 name = "Мясо моллюска",
-                count = 142,
+                count = 163,
             },
             {
                 link = "|cffffffff|Hitem:5504:0:0:0:0:0:0:0:10|h[Пикантное мясо моллюска]|h|r",
@@ -11080,7 +11080,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798466749,
+            last_update = 1798467611,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11335,7 +11335,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:5503:0:0:0:0:0:0:0:10|h[Мясо моллюска]|h|r",
                     name = "Мясо моллюска",
-                    count = 100,
+                    count = 113,
                 },
                 {
                     link = "|cffffffff|Hitem:5504:0:0:0:0:0:0:0:10|h[Пикантное мясо моллюска]|h|r",
@@ -11365,7 +11365,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798466750,
+            last_update = 1798467612,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
@@ -11505,7 +11505,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:5503:0:0:0:0:0:0:0:10|h[Мясо моллюска]|h|r",
                     name = "Мясо моллюска",
-                    count = 42,
+                    count = 50,
                 },
                 {
                     link = "|cffffffff|Hitem:6889:0:0:0:0:0:0:0:10|h[Небольшое яйцо]|h|r",
