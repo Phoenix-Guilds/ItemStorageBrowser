@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798467369
+ItemStorageDB_LastUpdate = 1798467396
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6317,8 +6317,8 @@ ItemStorageDB = {
     },
     {
         name = "Инженерная",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-26 19:30:50",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-28 17:16:36",
         money = 16160,
         empty = 128,
         location = "Оргриммар",
@@ -6376,12 +6376,12 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:20816:0:0:0:0:0:0:0:10|h[Тонкая медная проволока]|h|r",
                 name = "Тонкая медная проволока",
-                count = 28,
+                count = 50,
             },
             {
                 link = "|cffffffff|Hitem:20817:0:0:0:0:0:0:0:10|h[Бронзовая оправа]|h|r",
                 name = "Бронзовая оправа",
-                count = 9,
+                count = 17,
             },
             {
                 link = "|cffffffff|Hitem:21752:0:0:0:0:0:0:0:10|h[Ториевая оправа]|h|r",
@@ -6535,7 +6535,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798306241,
+            last_update = 1798467390,
             items = {
                 {
                     link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
@@ -6590,12 +6590,12 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:20816:0:0:0:0:0:0:0:10|h[Тонкая медная проволока]|h|r",
                     name = "Тонкая медная проволока",
-                    count = 28,
+                    count = 50,
                 },
                 {
                     link = "|cffffffff|Hitem:20817:0:0:0:0:0:0:0:10|h[Бронзовая оправа]|h|r",
                     name = "Бронзовая оправа",
-                    count = 9,
+                    count = 17,
                 },
                 {
                     link = "|cffffffff|Hitem:21752:0:0:0:0:0:0:0:10|h[Ториевая оправа]|h|r",
@@ -6750,7 +6750,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798306245,
+            last_update = 1798467391,
             items = {
             },
         },
