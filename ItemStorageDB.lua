@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798497513
+ItemStorageDB_LastUpdate = 1798497556
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9278,9 +9278,9 @@ ItemStorageDB = {
     {
         name = "Медяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-29 00:01:13",
+        updated_at = "2026-12-29 00:39:16",
         money = 41967,
-        empty = 140,
+        empty = 135,
         location = "Оргриммар",
         items = {
             {
@@ -9291,7 +9291,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:23427:0:0:0:0:0:0:0:10|h[Этерниевая руда]|h|r",
                 name = "Этерниевая руда",
-                count = 7,
+                count = 16,
             },
             {
                 link = "|cff1eff00|Hitem:23447:0:0:0:0:0:0:0:10|h[Этерниевый слиток]|h|r",
@@ -9361,12 +9361,12 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:23424:0:0:0:0:0:0:0:10|h[Руда оскверненного железа]|h|r",
                 name = "Руда оскверненного железа",
-                count = 384,
+                count = 530,
             },
             {
                 link = "|cffffffff|Hitem:23425:0:0:0:0:0:0:0:10|h[Адамантитовая руда]|h|r",
                 name = "Адамантитовая руда",
-                count = 279,
+                count = 375,
             },
             {
                 link = "|cffffffff|Hitem:23445:0:0:0:0:0:0:0:10|h[Слиток оскверненного железа]|h|r",
@@ -9440,7 +9440,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798495258,
+            last_update = 1798497549,
             items = {
                 {
                     link = "|cff1eff00|Hitem:23426:0:0:0:0:0:0:0:10|h[Кориевая руда]|h|r",
@@ -9450,7 +9450,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:23427:0:0:0:0:0:0:0:10|h[Этерниевая руда]|h|r",
                     name = "Этерниевая руда",
-                    count = 7,
+                    count = 16,
                 },
                 {
                     link = "|cff1eff00|Hitem:23447:0:0:0:0:0:0:0:10|h[Этерниевый слиток]|h|r",
@@ -9520,12 +9520,12 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:23424:0:0:0:0:0:0:0:10|h[Руда оскверненного железа]|h|r",
                     name = "Руда оскверненного железа",
-                    count = 384,
+                    count = 530,
                 },
                 {
                     link = "|cffffffff|Hitem:23425:0:0:0:0:0:0:0:10|h[Адамантитовая руда]|h|r",
                     name = "Адамантитовая руда",
-                    count = 279,
+                    count = 375,
                 },
                 {
                     link = "|cffffffff|Hitem:23445:0:0:0:0:0:0:0:10|h[Слиток оскверненного железа]|h|r",
@@ -9600,7 +9600,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798495259,
+            last_update = 1798497551,
             items = {
             },
         },
