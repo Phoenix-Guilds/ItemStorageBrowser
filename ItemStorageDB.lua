@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798465844
+ItemStorageDB_LastUpdate = 1798466010
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17712,10 +17712,10 @@ ItemStorageDB = {
     },
     {
         name = "Стартовая",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-27 22:35:56",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-28 15:53:30",
         money = 28852,
-        empty = 101,
+        empty = 102,
         location = "Оргриммар",
         items = {
             {
@@ -18046,7 +18046,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:3291:0:0:0:0:0:0:0:10|h[Короткие штаны предков]|h|r",
                 name = "Короткие штаны предков",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff1eff00|Hitem:3313:1892:0:0:0:0:0:0:10|h[Парадная кожаная портупея]|h|r",
@@ -18425,7 +18425,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798403711,
+            last_update = 1798465933,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10401:927:0:0:0:0:0:0:10|h[Черненые перчатки Братства Справедливости]|h|r",
@@ -18670,7 +18670,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:3291:0:0:0:0:0:0:0:10|h[Короткие штаны предков]|h|r",
                     name = "Короткие штаны предков",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff1eff00|Hitem:3313:1892:0:0:0:0:0:0:10|h[Парадная кожаная портупея]|h|r",
@@ -18890,7 +18890,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798403735,
+            last_update = 1798465970,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11304:0:0:0:0:0:0:0:10|h[Тонкий длинный лук]|h|r",
