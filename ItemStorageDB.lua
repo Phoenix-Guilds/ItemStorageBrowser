@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798467050
+ItemStorageDB_LastUpdate = 1798467077
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2577,10 +2577,10 @@ ItemStorageDB = {
     },
     {
         name = "Дробяшка",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-27 19:48:00",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-28 17:11:17",
         money = 72710,
-        empty = 59,
+        empty = 58,
         location = "Оргриммар",
         items = {
             {
@@ -2611,7 +2611,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:12983:0:0:0:0:0:0:0:10|h[Дубина Ракзура]|h|r",
                 name = "Дубина Ракзура",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:12989:0:0:0:0:0:0:0:10|h[Укус горгульи]|h|r",
@@ -3175,7 +3175,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798393655,
+            last_update = 1798467071,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3205,7 +3205,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:12983:0:0:0:0:0:0:0:10|h[Дубина Ракзура]|h|r",
                     name = "Дубина Ракзура",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:12989:0:0:0:0:0:0:0:10|h[Укус горгульи]|h|r",
@@ -3685,7 +3685,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798393674,
+            last_update = 1798467071,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12975:0:0:0:0:0:0:0:10|h[Топор геолога]|h|r",
