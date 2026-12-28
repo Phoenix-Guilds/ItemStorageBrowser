@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798494401
+ItemStorageDB_LastUpdate = 1798494679
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22598,9 +22598,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-28 20:06:39",
+        updated_at = "2026-12-28 23:51:19",
         money = 153936,
-        empty = 48,
+        empty = 47,
         location = "Оргриммар",
         items = {
             {
@@ -22851,7 +22851,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13127:0:0:0:0:0:0:0:10|h[Корона северного разбойника]|h|r",
                 name = "Корона северного разбойника",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13128:0:0:0:0:0:0:0:10|h[Шлем Большого Берга]|h|r",
@@ -23265,7 +23265,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798481117,
+            last_update = 1798494672,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -23795,7 +23795,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798481191,
+            last_update = 1798494673,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
@@ -23860,7 +23860,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13127:0:0:0:0:0:0:0:10|h[Корона северного разбойника]|h|r",
                     name = "Корона северного разбойника",
-                    count = 1,
+                    count = 2,
                 },
                 {
                     link = "|cff0070dd|Hitem:13129:0:0:0:0:0:0:0:10|h[Поножи Огненной Гривы]|h|r",
