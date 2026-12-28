@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798495197
+ItemStorageDB_LastUpdate = 1798495233
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10767,10 +10767,10 @@ ItemStorageDB = {
     },
     {
         name = "Мясушко",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-28 17:20:18",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-29 00:00:33",
         money = 421424,
-        empty = 47,
+        empty = 46,
         location = "Оргриммар",
         items = {
             {
@@ -10801,7 +10801,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:12202:0:0:0:0:0:0:0:10|h[Мясо тигра]|h|r",
                 name = "Мясо тигра",
-                count = 330,
+                count = 332,
             },
             {
                 link = "|cffffffff|Hitem:12203:0:0:0:0:0:0:0:10|h[Красное волчье мясо]|h|r",
@@ -11051,7 +11051,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:5470:0:0:0:0:0:0:0:10|h[Хвост рокочущей ящерицы]|h|r",
                 name = "Хвост рокочущей ящерицы",
-                count = 198,
+                count = 203,
             },
             {
                 link = "|cffffffff|Hitem:5471:0:0:0:0:0:0:0:10|h[Оленина]|h|r",
@@ -11090,7 +11090,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798467611,
+            last_update = 1798495223,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11375,7 +11375,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798467612,
+            last_update = 1798495227,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
@@ -11400,7 +11400,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:12202:0:0:0:0:0:0:0:10|h[Мясо тигра]|h|r",
                     name = "Мясо тигра",
-                    count = 30,
+                    count = 32,
                 },
                 {
                     link = "|cffffffff|Hitem:12203:0:0:0:0:0:0:0:10|h[Красное волчье мясо]|h|r",
@@ -11511,6 +11511,11 @@ ItemStorageDB = {
                     link = "|cffffffff|Hitem:4655:0:0:0:0:0:0:0:10|h[Мясо гигантского моллюска]|h|r",
                     name = "Мясо гигантского моллюска",
                     count = 23,
+                },
+                {
+                    link = "|cffffffff|Hitem:5470:0:0:0:0:0:0:0:10|h[Хвост рокочущей ящерицы]|h|r",
+                    name = "Хвост рокочущей ящерицы",
+                    count = 5,
                 },
                 {
                     link = "|cffffffff|Hitem:5503:0:0:0:0:0:0:0:10|h[Мясо моллюска]|h|r",
