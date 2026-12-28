@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798420547
+ItemStorageDB_LastUpdate = 1798465651
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -19142,10 +19142,10 @@ ItemStorageDB = {
     },
     {
         name = "Сумчатая",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-28 03:15:47",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-28 15:47:31",
         money = 45,
-        empty = 102,
+        empty = 29,
         location = "Оргриммар",
         items = {
             {
@@ -19166,7 +19166,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:21841:0:0:0:0:0:0:0:10|h[Сумка из ткани Пустоты]|h|r",
                 name = "Сумка из ткани Пустоты",
-                count = 58,
+                count = 133,
             },
             {
                 link = "|cff1eff00|Hitem:30745:0:0:0:0:0:0:0:10|h[Тяжелый ящик с инструментами]|h|r",
@@ -19201,11 +19201,11 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3914:0:0:0:0:0:0:0:10|h[Заплечный мешок подмастерья]|h|r",
                 name = "Заплечный мешок подмастерья",
-                count = 3,
+                count = 1,
             },
         },
         bank = {
-            last_update = 1798388173,
+            last_update = 1797556287,
             items = {
                 {
                     link = "|cff0070dd|Hitem:23775:0:0:0:0:0:0:0:10|h[Титановый ящик с инструментами]|h|r",
@@ -19225,7 +19225,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:21841:0:0:0:0:0:0:0:10|h[Сумка из ткани Пустоты]|h|r",
                     name = "Сумка из ткани Пустоты",
-                    count = 11,
+                    count = 94,
                 },
                 {
                     link = "|cff1eff00|Hitem:30745:0:0:0:0:0:0:0:10|h[Тяжелый ящик с инструментами]|h|r",
@@ -19260,17 +19260,17 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3914:0:0:0:0:0:0:0:10|h[Заплечный мешок подмастерья]|h|r",
                     name = "Заплечный мешок подмастерья",
-                    count = 3,
+                    count = 1,
                 },
             },
         },
         bags = {
-            last_update = 1798388203,
+            last_update = 1798465617,
             items = {
                 {
                     link = "|cff1eff00|Hitem:21841:0:0:0:0:0:0:0:10|h[Сумка из ткани Пустоты]|h|r",
                     name = "Сумка из ткани Пустоты",
-                    count = 47,
+                    count = 39,
                 },
                 {
                     link = "|cff1eff00|Hitem:41599:0:0:0:0:0:0:0:10|h[Сумка из ледяной ткани]|h|r",
