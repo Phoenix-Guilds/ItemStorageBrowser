@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798495292
+ItemStorageDB_LastUpdate = 1798495359
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -6317,8 +6317,8 @@ ItemStorageDB = {
     },
     {
         name = "Инженерная",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-28 17:16:36",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-29 00:02:39",
         money = 16160,
         empty = 128,
         location = "Оргриммар",
@@ -6486,7 +6486,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:4377:0:0:0:0:0:0:0:10|h[Тяжелое взрывчатое вещество]|h|r",
                 name = "Тяжелое взрывчатое вещество",
-                count = 36,
+                count = 37,
             },
             {
                 link = "|cffffffff|Hitem:4382:0:0:0:0:0:0:0:10|h[Бронзовый каркас]|h|r",
@@ -6535,7 +6535,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798467390,
+            last_update = 1798495339,
             items = {
                 {
                     link = "|cffffffff|Hitem:10498:0:0:0:0:0:0:0:10|h[Шлицевой гироинструмент]|h|r",
@@ -6700,7 +6700,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:4377:0:0:0:0:0:0:0:10|h[Тяжелое взрывчатое вещество]|h|r",
                     name = "Тяжелое взрывчатое вещество",
-                    count = 36,
+                    count = 37,
                 },
                 {
                     link = "|cffffffff|Hitem:4382:0:0:0:0:0:0:0:10|h[Бронзовый каркас]|h|r",
@@ -6750,7 +6750,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798467391,
+            last_update = 1798495354,
             items = {
             },
         },
