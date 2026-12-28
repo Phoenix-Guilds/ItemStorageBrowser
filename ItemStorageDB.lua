@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798495162
+ItemStorageDB_LastUpdate = 1798495197
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -8498,7 +8498,7 @@ ItemStorageDB = {
     {
         name = "Колбасная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-28 19:26:53",
+        updated_at = "2026-12-28 23:59:57",
         money = 0,
         empty = 177,
         location = "Оргриммар",
@@ -8526,7 +8526,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:21151:0:0:0:0:0:0:0:10|h[Ром Ромси \"Черный ярлык\"]|h|r",
                 name = "Ром Ромси \"Черный ярлык\"",
-                count = 6,
+                count = 9,
             },
             {
                 link = "|cffffffff|Hitem:22645:0:0:0:0:0:0:0:10|h[Хрустящий паучий десерт]|h|r",
@@ -8665,7 +8665,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798478805,
+            last_update = 1798495189,
             items = {
                 {
                     link = "|cffffffff|Hitem:12210:0:0:0:0:0:0:0:10|h[Жареный ящер]|h|r",
@@ -8690,7 +8690,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:21151:0:0:0:0:0:0:0:10|h[Ром Ромси \"Черный ярлык\"]|h|r",
                     name = "Ром Ромси \"Черный ярлык\"",
-                    count = 6,
+                    count = 9,
                 },
                 {
                     link = "|cffffffff|Hitem:22645:0:0:0:0:0:0:0:10|h[Хрустящий паучий десерт]|h|r",
@@ -8830,7 +8830,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798478807,
+            last_update = 1798495191,
             items = {
             },
         },
