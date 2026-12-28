@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798478118
+ItemStorageDB_LastUpdate = 1798478172
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -20387,8 +20387,8 @@ ItemStorageDB = {
     },
     {
         name = "Царапучка",
-        realm = "Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-28 17:06:36",
+        realm = "ProxyEU Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-28 19:16:12",
         money = 14656,
         empty = 96,
         location = "Оргриммар",
@@ -20411,7 +20411,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:4402:0:0:0:0:0:0:0:10|h[Малая пламенная железа]|h|r",
                 name = "Малая пламенная железа",
-                count = 38,
+                count = 39,
             },
             {
                 link = "|cffffffff|Hitem:5635:0:0:0:0:0:0:0:10|h[Острый коготь]|h|r",
@@ -20425,7 +20425,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798466790,
+            last_update = 1798478144,
             items = {
                 {
                     link = "|cffffffff|Hitem:1288:0:0:0:0:0:0:0:10|h[Большая ядовитая железа]|h|r",
@@ -20445,7 +20445,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:4402:0:0:0:0:0:0:0:10|h[Малая пламенная железа]|h|r",
                     name = "Малая пламенная железа",
-                    count = 38,
+                    count = 39,
                 },
                 {
                     link = "|cffffffff|Hitem:5635:0:0:0:0:0:0:0:10|h[Острый коготь]|h|r",
@@ -20460,7 +20460,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798466791,
+            last_update = 1798478167,
             items = {
             },
         },
