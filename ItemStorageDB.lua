@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798466728
+ItemStorageDB_LastUpdate = 1798466756
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10737,8 +10737,8 @@ ItemStorageDB = {
     },
     {
         name = "Мясушко",
-        realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-27 19:07:02",
+        realm = "Sirus x5 - 3.3.5a+",
+        updated_at = "2026-12-28 17:05:56",
         money = 421424,
         empty = 48,
         location = "Оргриммар",
@@ -10846,12 +10846,12 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:2674:0:0:0:0:0:0:0:10|h[Крабовое мясо]|h|r",
                 name = "Крабовое мясо",
-                count = 9,
+                count = 14,
             },
             {
                 link = "|cffffffff|Hitem:2675:0:0:0:0:0:0:0:10|h[Клешня краба]|h|r",
                 name = "Клешня краба",
-                count = 32,
+                count = 35,
             },
             {
                 link = "|cffffffff|Hitem:27439:0:0:0:0:0:0:0:10|h[Разъяренный речной рак]|h|r",
@@ -10921,7 +10921,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3404:0:0:0:0:0:0:0:10|h[Крыло канюка]|h|r",
                 name = "Крыло канюка",
-                count = 131,
+                count = 134,
             },
             {
                 link = "|cffffffff|Hitem:34736:0:0:0:0:0:0:0:10|h[Кусок мяса мамонта]|h|r",
@@ -11060,7 +11060,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798391111,
+            last_update = 1798466749,
             items = {
                 {
                     link = "|cff9d9d9d|Hitem:23355:0:0:0:0:0:0:0:10|h[Ядовитое мясо зловепря]|h|r",
@@ -11150,7 +11150,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2675:0:0:0:0:0:0:0:10|h[Клешня краба]|h|r",
                     name = "Клешня краба",
-                    count = 32,
+                    count = 35,
                 },
                 {
                     link = "|cffffffff|Hitem:27439:0:0:0:0:0:0:0:10|h[Разъяренный речной рак]|h|r",
@@ -11345,7 +11345,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798391213,
+            last_update = 1798466750,
             items = {
                 {
                     link = "|cffffffff|Hitem:1015:0:0:0:0:0:0:0:10|h[Постный волчий бок]|h|r",
@@ -11415,7 +11415,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:2674:0:0:0:0:0:0:0:10|h[Крабовое мясо]|h|r",
                     name = "Крабовое мясо",
-                    count = 9,
+                    count = 14,
                 },
                 {
                     link = "|cffffffff|Hitem:27674:0:0:0:0:0:0:0:10|h[Плоть опустошителя]|h|r",
@@ -11430,7 +11430,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3404:0:0:0:0:0:0:0:10|h[Крыло канюка]|h|r",
                     name = "Крыло канюка",
-                    count = 31,
+                    count = 34,
                 },
                 {
                     link = "|cffffffff|Hitem:34736:0:0:0:0:0:0:0:10|h[Кусок мяса мамонта]|h|r",
