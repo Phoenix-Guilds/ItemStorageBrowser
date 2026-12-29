@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798541675
+ItemStorageDB_LastUpdate = 1798542046
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17783,9 +17783,9 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-28 18:36:26",
+        updated_at = "2026-12-29 13:00:46",
         money = 28852,
-        empty = 86,
+        empty = 87,
         location = "Оргриммар",
         items = {
             {
@@ -18121,11 +18121,6 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:3199:20319:0:0:0:0:851:0:10|h[Грозный Убийца со знаком орла]|h|r",
                 name = "Грозный Убийца со знаком орла",
-                count = 1,
-            },
-            {
-                link = "|cff1eff00|Hitem:3287:0:0:0:0:0:0:0:10|h[Племенные штаны]|h|r",
-                name = "Племенные штаны",
                 count = 1,
             },
             {
@@ -18540,7 +18535,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798475743,
+            last_update = 1798541828,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10401:927:0:0:0:0:0:0:10|h[Черненые перчатки Братства Справедливости]|h|r",
@@ -18773,11 +18768,6 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
-                    link = "|cff1eff00|Hitem:3287:0:0:0:0:0:0:0:10|h[Племенные штаны]|h|r",
-                    name = "Племенные штаны",
-                    count = 1,
-                },
-                {
                     link = "|cff1eff00|Hitem:3291:0:0:0:0:0:0:0:10|h[Короткие штаны предков]|h|r",
                     name = "Короткие штаны предков",
                     count = 1,
@@ -18995,7 +18985,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798475759,
+            last_update = 1798542039,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11304:0:0:0:0:0:0:0:10|h[Тонкий длинный лук]|h|r",
