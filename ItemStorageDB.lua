@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798586569
+ItemStorageDB_LastUpdate = 1798586599
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22663,9 +22663,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-29 11:49:32",
+        updated_at = "2026-12-30 01:23:19",
         money = 153936,
-        empty = 49,
+        empty = 48,
         location = "Оргриммар",
         items = {
             {
@@ -22861,7 +22861,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13114:0:0:0:0:0:0:0:10|h[Поножи Троллегубителя]|h|r",
                 name = "Поножи Троллегубителя",
-                count = 1,
+                count = 2,
             },
             {
                 link = "|cff0070dd|Hitem:13115:0:0:0:0:0:0:0:10|h[Оплечье Бараньей стрижки]|h|r",
@@ -23330,7 +23330,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798537649,
+            last_update = 1798586584,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
@@ -23860,7 +23860,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798537765,
+            last_update = 1798586591,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
@@ -23900,6 +23900,11 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13110:0:0:0:0:0:0:0:10|h[Портупея волчьего страха]|h|r",
                     name = "Портупея волчьего страха",
+                    count = 1,
+                },
+                {
+                    link = "|cff0070dd|Hitem:13114:0:0:0:0:0:0:0:10|h[Поножи Троллегубителя]|h|r",
+                    name = "Поножи Троллегубителя",
                     count = 1,
                 },
                 {
