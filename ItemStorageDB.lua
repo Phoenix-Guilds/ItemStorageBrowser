@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798540360
+ItemStorageDB_LastUpdate = 1798540389
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -5743,7 +5743,7 @@ ItemStorageDB = {
     {
         name = "Извечка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-29 11:39:27",
+        updated_at = "2026-12-29 12:33:09",
         money = 899680,
         empty = 94,
         location = "Оргриммар",
@@ -5986,7 +5986,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:7070:0:0:0:0:0:0:0:10|h[Первородная вода]|h|r",
                 name = "Первородная вода",
-                count = 285,
+                count = 288,
             },
             {
                 link = "|cffffffff|Hitem:7075:0:0:0:0:0:0:0:10|h[Ядро земли]|h|r",
@@ -6030,7 +6030,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798497354,
+            last_update = 1798540382,
             items = {
                 {
                     link = "|cff0070dd|Hitem:9719:0:0:0:0:0:0:0:10|h[Сломанный клинок героев]|h|r",
@@ -6230,7 +6230,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:7070:0:0:0:0:0:0:0:10|h[Первородная вода]|h|r",
                     name = "Первородная вода",
-                    count = 285,
+                    count = 288,
                 },
                 {
                     link = "|cffffffff|Hitem:7075:0:0:0:0:0:0:0:10|h[Ядро земли]|h|r",
@@ -6270,7 +6270,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798537158,
+            last_update = 1798540384,
             items = {
                 {
                     link = "|cff0070dd|Hitem:36784:0:0:0:0:0:0:0:10|h[Слеза Сирены]|h|r",
