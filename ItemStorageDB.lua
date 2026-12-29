@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798586927
+ItemStorageDB_LastUpdate = 1798586961
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -24098,9 +24098,9 @@ ItemStorageDB = {
     {
         name = "Ювелирная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-29 11:50:33",
+        updated_at = "2026-12-30 01:29:21",
         money = 194111,
-        empty = 64,
+        empty = 63,
         location = "Оргриммар",
         items = {
             {
@@ -24301,6 +24301,11 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:11984:0:0:0:0:0:847:0:10|h[Кобальтовое кольцо со знаком орла]|h|r",
                 name = "Кобальтовое кольцо со знаком орла",
+                count = 1,
+            },
+            {
+                link = "|cff1eff00|Hitem:11986:0:0:0:0:0:768:0:10|h[Таллиевое кольцо со знаком совы]|h|r",
+                name = "Таллиевое кольцо со знаком совы",
                 count = 1,
             },
             {
@@ -24505,7 +24510,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798537819,
+            last_update = 1798586951,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -24643,6 +24648,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cff1eff00|Hitem:11986:0:0:0:0:0:768:0:10|h[Таллиевое кольцо со знаком совы]|h|r",
+                    name = "Таллиевое кольцо со знаком совы",
+                    count = 1,
+                },
+                {
                     link = "|cff1eff00|Hitem:11995:0:0:0:0:0:932:0:10|h[Кольцо из слоновой кости со знаком гориллы]|h|r",
                     name = "Кольцо из слоновой кости со знаком гориллы",
                     count = 1,
@@ -24775,7 +24785,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798537828,
+            last_update = 1798586955,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
