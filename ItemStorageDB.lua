@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798586125
+ItemStorageDB_LastUpdate = 1798586218
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9613,11 +9613,16 @@ ItemStorageDB = {
     {
         name = "Мензурочка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-28 23:57:40",
+        updated_at = "2026-12-30 01:16:58",
         money = 343571,
-        empty = 92,
+        empty = 90,
         location = "Оргриммар",
         items = {
+            {
+                link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
+                name = "Эликсир \"Кошачий глаз\"",
+                count = 5,
+            },
             {
                 link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
                 name = "Крохотный флакон с лечебным зельем",
@@ -9626,7 +9631,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:12190:0:0:0:0:0:0:0:10|h[Зелье спокойного сна]|h|r",
                 name = "Зелье спокойного сна",
-                count = 32,
+                count = 36,
             },
             {
                 link = "|cffffffff|Hitem:13443:0:0:0:0:0:0:0:10|h[Большой флакон с зельем маны]|h|r",
@@ -9766,7 +9771,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3385:0:0:0:0:0:0:0:10|h[Маленький флакон с зельем маны]|h|r",
                 name = "Маленький флакон с зельем маны",
-                count = 75,
+                count = 76,
             },
             {
                 link = "|cffffffff|Hitem:3386:0:0:0:0:0:0:0:10|h[Эликсир излечения]|h|r",
@@ -9801,7 +9806,7 @@ ItemStorageDB = {
             {
                 link = "|cffffffff|Hitem:3827:0:0:0:0:0:0:0:10|h[Зелье маны]|h|r",
                 name = "Зелье маны",
-                count = 135,
+                count = 142,
             },
             {
                 link = "|cffffffff|Hitem:3829:0:0:0:0:0:0:0:10|h[Масло льда]|h|r",
@@ -9919,6 +9924,11 @@ ItemStorageDB = {
                 count = 10,
             },
             {
+                link = "|cffffffff|Hitem:8956:0:0:0:0:0:0:0:10|h[Воспламеняющая смесь]|h|r",
+                name = "Воспламеняющая смесь",
+                count = 2,
+            },
+            {
                 link = "|cffffffff|Hitem:9030:0:0:0:0:0:0:0:10|h[Приводящее в сознание зелье]|h|r",
                 name = "Приводящее в сознание зелье",
                 count = 2,
@@ -9950,12 +9960,17 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798495048,
+            last_update = 1798586206,
             items = {
+                {
+                    link = "|cffffffff|Hitem:10592:0:0:0:0:0:0:0:10|h[Эликсир \"Кошачий глаз\"]|h|r",
+                    name = "Эликсир \"Кошачий глаз\"",
+                    count = 5,
+                },
                 {
                     link = "|cffffffff|Hitem:12190:0:0:0:0:0:0:0:10|h[Зелье спокойного сна]|h|r",
                     name = "Зелье спокойного сна",
-                    count = 32,
+                    count = 36,
                 },
                 {
                     link = "|cffffffff|Hitem:13447:0:0:0:0:0:0:0:10|h[Эликсир мудрецов]|h|r",
@@ -10148,6 +10163,11 @@ ItemStorageDB = {
                     count = 10,
                 },
                 {
+                    link = "|cffffffff|Hitem:8956:0:0:0:0:0:0:0:10|h[Воспламеняющая смесь]|h|r",
+                    name = "Воспламеняющая смесь",
+                    count = 2,
+                },
+                {
                     link = "|cffffffff|Hitem:9030:0:0:0:0:0:0:0:10|h[Приводящее в сознание зелье]|h|r",
                     name = "Приводящее в сознание зелье",
                     count = 2,
@@ -10175,7 +10195,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798495055,
+            last_update = 1798586212,
             items = {
                 {
                     link = "|cffffffff|Hitem:118:0:0:0:0:0:0:0:10|h[Крохотный флакон с лечебным зельем]|h|r",
@@ -10245,7 +10265,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3385:0:0:0:0:0:0:0:10|h[Маленький флакон с зельем маны]|h|r",
                     name = "Маленький флакон с зельем маны",
-                    count = 75,
+                    count = 76,
                 },
                 {
                     link = "|cffffffff|Hitem:34440:0:0:0:0:0:0:0:10|h[Зелье безумного алхимика]|h|r",
@@ -10255,7 +10275,7 @@ ItemStorageDB = {
                 {
                     link = "|cffffffff|Hitem:3827:0:0:0:0:0:0:0:10|h[Зелье маны]|h|r",
                     name = "Зелье маны",
-                    count = 135,
+                    count = 142,
                 },
                 {
                     link = "|cffffffff|Hitem:3928:0:0:0:0:0:0:0:10|h[Большой флакон с лечебным зельем]|h|r",
