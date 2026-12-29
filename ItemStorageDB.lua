@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798578176
+ItemStorageDB_LastUpdate = 1798579026
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -2578,9 +2578,9 @@ ItemStorageDB = {
     {
         name = "Дробяшка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-29 11:46:13",
+        updated_at = "2026-12-29 23:17:06",
         money = 72710,
-        empty = 59,
+        empty = 61,
         location = "Оргриммар",
         items = {
             {
@@ -2821,7 +2821,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13081:0:0:0:0:0:0:0:10|h[Копейный щит Черепа]|h|r",
                 name = "Копейный щит Черепа",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:13082:0:0:0:0:0:0:0:10|h[Кулачный щит Горного склона]|h|r",
@@ -2996,7 +2996,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:934:0:0:0:0:0:0:0:10|h[Жнец Сталвана]|h|r",
                 name = "Жнец Сталвана",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:9359:0:0:0:0:0:0:0:10|h[Третья нога Вирта]|h|r",
@@ -3180,7 +3180,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798537565,
+            last_update = 1798578989,
             items = {
                 {
                     link = "|cff0070dd|Hitem:1203:0:0:0:0:0:0:0:10|h[Эгида Штормграда]|h|r",
@@ -3550,7 +3550,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:934:0:0:0:0:0:0:0:10|h[Жнец Сталвана]|h|r",
                     name = "Жнец Сталвана",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:9359:0:0:0:0:0:0:0:10|h[Третья нога Вирта]|h|r",
@@ -3690,7 +3690,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798537567,
+            last_update = 1798579019,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12975:0:0:0:0:0:0:0:10|h[Топор геолога]|h|r",
@@ -3745,11 +3745,6 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13059:0:0:0:0:0:0:0:10|h[Каменный ворон]|h|r",
                     name = "Каменный ворон",
-                    count = 1,
-                },
-                {
-                    link = "|cff0070dd|Hitem:13081:0:0:0:0:0:0:0:10|h[Копейный щит Черепа]|h|r",
-                    name = "Копейный щит Черепа",
                     count = 1,
                 },
                 {
