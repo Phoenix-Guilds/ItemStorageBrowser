@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798538555
+ItemStorageDB_LastUpdate = 1798538621
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -9113,9 +9113,9 @@ ItemStorageDB = {
     {
         name = "Ларец",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-18 22:16:00",
+        updated_at = "2026-12-29 12:03:41",
         money = 3254,
-        empty = 94,
+        empty = 93,
         location = "Оргриммар",
         items = {
             {
@@ -9136,7 +9136,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:4633:0:0:0:0:0:0:0:10|h[Тяжелый бронзовый сейф]|h|r",
                 name = "Тяжелый бронзовый сейф",
-                count = 18,
+                count = 19,
             },
             {
                 link = "|cff1eff00|Hitem:4634:0:0:0:0:0:0:0:10|h[Железный сейф]|h|r",
@@ -9195,7 +9195,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1797624951,
+            last_update = 1798040232,
             items = {
                 {
                     link = "|cff1eff00|Hitem:31952:0:0:0:0:0:0:0:10|h[Кориевый сейф]|h|r",
@@ -9275,8 +9275,13 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1797624954,
+            last_update = 1798538586,
             items = {
+                {
+                    link = "|cff1eff00|Hitem:4633:0:0:0:0:0:0:0:10|h[Тяжелый бронзовый сейф]|h|r",
+                    name = "Тяжелый бронзовый сейф",
+                    count = 1,
+                },
             },
         },
     },
