@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798586599
+ItemStorageDB_LastUpdate = 1798586927
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17798,9 +17798,9 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-29 13:00:46",
+        updated_at = "2026-12-30 01:28:47",
         money = 28852,
-        empty = 87,
+        empty = 86,
         location = "Оргриммар",
         items = {
             {
@@ -17840,6 +17840,11 @@ ItemStorageDB = {
             },
             {
                 link = "|cff1eff00|Hitem:14168:931:0:0:0:0:757:0:10|h[Перчатки пирата со знаком совы]|h|r",
+                name = "Перчатки пирата со знаком совы",
+                count = 1,
+            },
+            {
+                link = "|cff1eff00|Hitem:14168:931:0:0:0:0:759:0:10|h[Перчатки пирата со знаком совы]|h|r",
                 name = "Перчатки пирата со знаком совы",
                 count = 1,
             },
@@ -18550,7 +18555,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798541828,
+            last_update = 1798586912,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10401:927:0:0:0:0:0:0:10|h[Черненые перчатки Братства Справедливости]|h|r",
@@ -19000,7 +19005,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798542039,
+            last_update = 1798586920,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11304:0:0:0:0:0:0:0:10|h[Тонкий длинный лук]|h|r",
@@ -19010,6 +19015,11 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:14124:0:0:0:0:0:843:0:10|h[Ритуальные перчатки со знаком орла]|h|r",
                     name = "Ритуальные перчатки со знаком орла",
+                    count = 1,
+                },
+                {
+                    link = "|cff1eff00|Hitem:14168:931:0:0:0:0:759:0:10|h[Перчатки пирата со знаком совы]|h|r",
+                    name = "Перчатки пирата со знаком совы",
                     count = 1,
                 },
                 {
