@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798540224
+ItemStorageDB_LastUpdate = 1798540261
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -10298,9 +10298,9 @@ ItemStorageDB = {
     {
         name = "Мушкетон",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-29 00:40:39",
+        updated_at = "2026-12-29 12:31:01",
         money = 14062,
-        empty = 92,
+        empty = 91,
         location = "Оргриммар",
         items = {
             {
@@ -10514,6 +10514,11 @@ ItemStorageDB = {
                 count = 1,
             },
             {
+                link = "|cffffffff|Hitem:5051:0:0:0:0:0:0:0:10|h[Пещерная крыса]|h|r",
+                name = "Пещерная крыса",
+                count = 1,
+            },
+            {
                 link = "|cffffffff|Hitem:5075:0:0:0:0:0:0:0:10|h[Кровавые осколки]|h|r",
                 name = "Кровавые осколки",
                 count = 22,
@@ -10540,7 +10545,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798497629,
+            last_update = 1798540255,
             items = {
                 {
                     link = "|cff0070dd|Hitem:18770:0:0:0:0:0:0:0:10|h[Зачарованная ториевая броня]|h|r",
@@ -10743,6 +10748,11 @@ ItemStorageDB = {
                     count = 1,
                 },
                 {
+                    link = "|cffffffff|Hitem:5051:0:0:0:0:0:0:0:10|h[Пещерная крыса]|h|r",
+                    name = "Пещерная крыса",
+                    count = 1,
+                },
+                {
                     link = "|cffffffff|Hitem:5075:0:0:0:0:0:0:0:10|h[Кровавые осколки]|h|r",
                     name = "Кровавые осколки",
                     count = 22,
@@ -10770,7 +10780,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798497631,
+            last_update = 1798540256,
             items = {
                 {
                     link = "|cff1eff00|Hitem:4369:0:0:0:0:0:0:0:10|h[Смертоносный мушкетон]|h|r",
