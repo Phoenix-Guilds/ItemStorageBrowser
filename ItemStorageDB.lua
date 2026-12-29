@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798537772
+ItemStorageDB_LastUpdate = 1798537833
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -24053,9 +24053,9 @@ ItemStorageDB = {
     {
         name = "Ювелирная",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-27 14:27:13",
+        updated_at = "2026-12-29 11:50:33",
         money = 194111,
-        empty = 62,
+        empty = 64,
         location = "Оргриммар",
         items = {
             {
@@ -24086,7 +24086,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:13084:0:0:0:0:0:0:0:10|h[Калейдоскопическая цепь]|h|r",
                 name = "Калейдоскопическая цепь",
-                count = 4,
+                count = 3,
             },
             {
                 link = "|cff0070dd|Hitem:13085:0:0:0:0:0:0:0:10|h[Колье Горизонта]|h|r",
@@ -24231,7 +24231,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:2951:0:0:0:0:0:0:0:10|h[Кольцо побегов]|h|r",
                 name = "Кольцо побегов",
-                count = 4,
+                count = 3,
             },
             {
                 link = "|cff0070dd|Hitem:30804:0:0:0:0:0:0:0:10|h[Бронзовое кольцо силы]|h|r",
@@ -24460,7 +24460,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798374414,
+            last_update = 1798537819,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12985:0:0:0:0:0:0:0:10|h[Кольцо защиты]|h|r",
@@ -24580,7 +24580,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:2951:0:0:0:0:0:0:0:10|h[Кольцо побегов]|h|r",
                     name = "Кольцо побегов",
-                    count = 4,
+                    count = 3,
                 },
                 {
                     link = "|cff0070dd|Hitem:30804:0:0:0:0:0:0:0:10|h[Бронзовое кольцо силы]|h|r",
@@ -24730,7 +24730,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798374424,
+            last_update = 1798537828,
             items = {
                 {
                     link = "|cff0070dd|Hitem:11302:0:0:0:0:0:0:0:10|h[Сила Утера]|h|r",
@@ -24745,7 +24745,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:13084:0:0:0:0:0:0:0:10|h[Калейдоскопическая цепь]|h|r",
                     name = "Калейдоскопическая цепь",
-                    count = 4,
+                    count = 3,
                 },
                 {
                     link = "|cff0070dd|Hitem:13085:0:0:0:0:0:0:0:10|h[Колье Горизонта]|h|r",
