@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798742321
+ItemStorageDB_LastUpdate = 1798742666
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -22658,9 +22658,9 @@ ItemStorageDB = {
     {
         name = "Шмоточка",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-30 01:23:19",
+        updated_at = "2026-12-31 20:44:26",
         money = 153936,
-        empty = 48,
+        empty = 49,
         location = "Оргриммар",
         items = {
             {
@@ -22686,7 +22686,7 @@ ItemStorageDB = {
             {
                 link = "|cff0070dd|Hitem:12988:0:0:0:0:0:0:0:10|h[Мундир Звездного зрения]|h|r",
                 name = "Мундир Звездного зрения",
-                count = 2,
+                count = 1,
             },
             {
                 link = "|cff0070dd|Hitem:12994:0:0:0:0:0:0:0:10|h[Рукавицы Торбии]|h|r",
@@ -23325,7 +23325,7 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798586584,
+            last_update = 1798742648,
             items = {
                 {
                     link = "|cff0070dd|Hitem:10328:0:0:0:0:0:0:0:10|h[Алый нагрудник]|h|r",
@@ -23350,7 +23350,7 @@ ItemStorageDB = {
                 {
                     link = "|cff0070dd|Hitem:12988:0:0:0:0:0:0:0:10|h[Мундир Звездного зрения]|h|r",
                     name = "Мундир Звездного зрения",
-                    count = 2,
+                    count = 1,
                 },
                 {
                     link = "|cff0070dd|Hitem:13005:0:0:0:0:0:0:0:10|h[Покрывало Эми]|h|r",
@@ -23855,7 +23855,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798586591,
+            last_update = 1798742658,
             items = {
                 {
                     link = "|cff0070dd|Hitem:12977:0:0:0:0:0:0:0:10|h[Перчатки Волшебного кулака]|h|r",
