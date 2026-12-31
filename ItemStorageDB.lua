@@ -1,4 +1,4 @@
-ItemStorageDB_LastUpdate = 1798628160
+ItemStorageDB_LastUpdate = 1798735512
 ItemStorageDB = {
     {
         name = "Бумажная",
@@ -17798,9 +17798,9 @@ ItemStorageDB = {
     {
         name = "Стартовая",
         realm = "ProxyEU Sirus x5 - 3.3.5a+",
-        updated_at = "2026-12-30 01:41:26",
+        updated_at = "2026-12-31 18:45:12",
         money = 28852,
-        empty = 91,
+        empty = 93,
         location = "Оргриммар",
         items = {
             {
@@ -17811,11 +17811,6 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:11304:0:0:0:0:0:0:0:10|h[Тонкий длинный лук]|h|r",
                 name = "Тонкий длинный лук",
-                count = 1,
-            },
-            {
-                link = "|cff1eff00|Hitem:14090:0:0:0:0:0:1012:0:10|h[Бисерные брюки со знаком кита]|h|r",
-                name = "Бисерные брюки со знаком кита",
                 count = 1,
             },
             {
@@ -18336,7 +18331,7 @@ ItemStorageDB = {
             {
                 link = "|cff1eff00|Hitem:6511:1892:0:0:0:0:0:0:10|h[Одеяние подмастерья]|h|r",
                 name = "Одеяние подмастерья",
-                count = 3,
+                count = 2,
             },
             {
                 link = "|cff1eff00|Hitem:6538:1892:0:0:0:0:846:0:10|h[Ивовое одеяние со знаком орла]|h|r",
@@ -18550,16 +18545,11 @@ ItemStorageDB = {
             },
         },
         bank = {
-            last_update = 1798587675,
+            last_update = 1798735367,
             items = {
                 {
                     link = "|cff1eff00|Hitem:10401:927:0:0:0:0:0:0:10|h[Черненые перчатки Братства Справедливости]|h|r",
                     name = "Черненые перчатки Братства Справедливости",
-                    count = 1,
-                },
-                {
-                    link = "|cff1eff00|Hitem:14090:0:0:0:0:0:1012:0:10|h[Бисерные брюки со знаком кита]|h|r",
-                    name = "Бисерные брюки со знаком кита",
                     count = 1,
                 },
                 {
@@ -18875,7 +18865,7 @@ ItemStorageDB = {
                 {
                     link = "|cff1eff00|Hitem:6511:1892:0:0:0:0:0:0:10|h[Одеяние подмастерья]|h|r",
                     name = "Одеяние подмастерья",
-                    count = 3,
+                    count = 2,
                 },
                 {
                     link = "|cff1eff00|Hitem:6538:1892:0:0:0:0:846:0:10|h[Ивовое одеяние со знаком орла]|h|r",
@@ -19030,7 +19020,7 @@ ItemStorageDB = {
             },
         },
         bags = {
-            last_update = 1798587677,
+            last_update = 1798735421,
             items = {
                 {
                     link = "|cff1eff00|Hitem:11304:0:0:0:0:0:0:0:10|h[Тонкий длинный лук]|h|r",
